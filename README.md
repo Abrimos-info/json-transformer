@@ -23,3 +23,14 @@ npm install
 ## Data
 
 Data should be streamed into script as JSON lines, one valid JSON object per line.
+
+## Clasificación UNSPSC de Guatecompras
+
+Las transformaciones `guatecompras` y `guatecompras_ocds_items` asignan código UNSPSC inferido a los
+ítems que no lo traen y marcan medicamentos. Detalle en `herramientas/guatecompras_unspsc/README.md`.
+
+## Pruebas
+
+```
+npm test
+```

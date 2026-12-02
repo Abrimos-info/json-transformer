@@ -4,6 +4,7 @@ const es = require('event-stream');
 const commandLineArgs = require('command-line-args');
 const countries = require('iso-3166-1-alpha-2');
 const { transliterate, slugify } = require('transliteration');
+const { clasificarItem, codigoOficial, ETIQUETA_VERSION: UNSPSC_VERSION } = require('./lib/unspsc');
 
 const optionDefinitions = [
     { name: 'transform', alias: 't', type: String },
@@ -184,6 +185,27 @@ function guatecomprasTransform(obj) {
 		    c.dateSigned = c.dateSigned.replace(' ', '');
 	    }
 	} );
+    }
+
+    // Clasificación UNSPSC inferida para ítems sin código y marca de medicamento (lib/unspsc.js).
+    // El código oficial nunca se sobrescribe. isMedicine solo va en los ítems que son medicamento.
+    // hasMedicines y medicinesVersion van en todos los procesos: indican que se evaluó y con qué versión.
+    if(obj.tender?.items?.length > 0) {
+        let hasMedicines = false;
+        obj.tender.items.map( item => {
+            const r = clasificarItem(item);
+            if(r.classification) {
+                item.classification = r.classification;
+                item.classificationInferred = r.classificationInferred;
+            }
+            if(r.isMedicine) {
+                item.isMedicine = r.isMedicine;
+                hasMedicines = true;
+            }
+            else delete item.isMedicine;
+        } );
+        obj.tender.hasMedicines = hasMedicines;
+        obj.tender.medicinesVersion = UNSPSC_VERSION;
     }
     return obj;
 }
@@ -1006,9 +1028,12 @@ function guatecomprasOCDSItemsTransform(obj) {
     if(release.tender && release.tender.items && release.tender.items.length > 0) {
         let date = release.tender.datePublished;
         release.tender.items.map( (item, index) => {
+            // Clasificación UNSPSC inferida y marca de medicamento (lib/unspsc.js)
+            const oficial = codigoOficial(item);
+            const clasif = clasificarItem(item);
             let itemObj = {
                 item_key: release.ocid + '-' + (item.id ?? index),
-                id: (item.classification)? item.classification.id : item.id,
+                id: (oficial !== null)? item.classification.id : (clasif.classification?.id ?? item.id),
                 description: item.description,
                 quantity: item.quantity,
                 unit: item.unit.name,
@@ -1026,9 +1051,14 @@ function guatecomprasOCDSItemsTransform(obj) {
                 minBidUnitPrice: null,
                 supplier: null
             }
-            if(item.classification) itemObj.classification = 'UNSPSC';
+            if(oficial !== null) itemObj.classification = 'UNSPSC';
+            else if(clasif.classification) {
+                itemObj.classification = 'UNSPSC_inferred';
+                itemObj.classificationInferred = clasif.classificationInferred;
+            }
             else itemObj.classification = '-';
-            
+            if(clasif.isMedicine) itemObj.isMedicine = clasif.isMedicine;
+
             if(item.attributes && item.attributes.length > 0) {
                 itemObj.attributes = {}
                 item.attributes.map( attr => {

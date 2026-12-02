@@ -1,0 +1,26 @@
+{
+  "version": "unspsc-v1",
+  "generado": "2026-12-01",
+  "fuente": "guatecompras_ocds, tender.items, exportado con exportar_items.py",
+  "anios_entrenamiento": [
+    2018,
+    2019,
+    2024,
+    2025,
+    2026
+  ],
+  "umbral_consenso": 0.8,
+  "niveles": [
+    8,
+    6,
+    4,
+    2
+  ],
+  "definicion_medicamento": "código UNSPSC del segmento 51 o atributo 'forma farmacéutica'",
+  "llaves": {
+    "n": 51672,
+    "p": 51658
+  },
+  "items_sin_codigo_valido_considerados": 2335976,
+  "validacion": "v1.validacion.txt (generar_lookup.py --validar)"
+}

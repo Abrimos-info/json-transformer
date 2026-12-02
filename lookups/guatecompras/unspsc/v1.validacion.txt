@@ -1,0 +1,24 @@
+llaves: norm 323711, norm2 322307
+
+== validación a ciegas, umbral 0.8
+
+ prueba 2019: 7339 ítems, cobertura 82.8%, acierto al nivel asignado 96.28%, acierto de segmento 98.72%
+   nivel 8: 69.9% de los ítems, acierto 96.35%
+   nivel 6: 6.7% de los ítems, acierto 95.75%
+   nivel 4: 4.0% de los ítems, acierto 96.23%
+   nivel 2: 2.2% de los ítems, acierto 95.62%
+   medicamento por proceso, sin mirar el código: recall 98.74%, precisión 99.44% (tp=705 fp=4 fn=9)
+
+ prueba 2024: 27424 ítems, cobertura 71.9%, acierto al nivel asignado 95.40%, acierto de segmento 97.19%
+   nivel 8: 65.0% de los ítems, acierto 95.58%
+   nivel 6: 3.5% de los ítems, acierto 93.64%
+   nivel 4: 1.7% de los ítems, acierto 91.38%
+   nivel 2: 1.7% de los ítems, acierto 96.38%
+   medicamento por proceso, sin mirar el código: recall 99.52%, precisión 99.82% (tp=4967 fp=9 fn=24)
+
+ prueba 2025: 54980 ítems, cobertura 74.3%, acierto al nivel asignado 96.22%, acierto de segmento 97.71%
+   nivel 8: 67.4% de los ítems, acierto 96.38%
+   nivel 6: 3.2% de los ítems, acierto 93.73%
+   nivel 4: 1.7% de los ítems, acierto 93.99%
+   nivel 2: 2.0% de los ítems, acierto 96.79%
+   medicamento por proceso, sin mirar el código: recall 99.59%, precisión 99.80% (tp=11200 fp=23 fn=46)
