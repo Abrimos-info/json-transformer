@@ -26,8 +26,8 @@ from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comun import codigo_valido, es_prueba, leer, norm, norm2, senal_farma, tiene_ff, valores_atributos  # noqa: E402
 
-ENTRENA = (2018, 2019, 2024, 2025, 2026)
-PRUEBA = (2019, 2024, 2025)
+ENTRENA = (2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
+PRUEBA = (2019, 2022, 2024, 2025)
 TODOS = tuple(range(2017, 2027))
 UMBRAL = 0.8
 NIVELES = (8, 6, 4, 2)

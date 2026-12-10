@@ -39,7 +39,7 @@ test('atributo de forma farmacéutica con código de otro segmento es medicament
         description: 'PEMBROLIZUMAB', classification: { scheme: 'UNSPSC', id: '12352203' },
         attributes: [{ name: 'Forma farmacéutica', value: 'Forma farmacéutica: Solución inyectable' }]
     });
-    assert.deepStrictEqual(r.isMedicine, { value: true, methods: ['dosageForm'], version: 'unspsc-v1' });
+    assert.deepStrictEqual(r.isMedicine, { value: true, methods: ['dosageForm'], version: 'unspsc-v2' });
 });
 
 test('descripción que coincide con una propiedad de Object no rompe', () => {

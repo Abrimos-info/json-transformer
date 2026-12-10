@@ -41,7 +41,7 @@
 "id": "43211513"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -95,7 +95,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -141,10 +141,10 @@
 "id": "50101538"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9933,
-"support": 750,
+"confidence": 0.9938,
+"support": 807,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -217,10 +217,10 @@
 "id": "50171707"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 584,
+"support": 649,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -673,10 +673,10 @@
 "id": "50112002"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 522,
+"support": 569,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -707,10 +707,10 @@
 "id": "50121539"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9906,
-"support": 213,
+"confidence": 0.9917,
+"support": 241,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -741,7 +741,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -791,7 +791,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -841,7 +841,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -1000,7 +1000,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -1092,7 +1092,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 3,
@@ -1103,7 +1103,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -1174,10 +1174,10 @@
 "id": "31201610"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8289,
-"support": 713,
+"confidence": 0.8262,
+"support": 725,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -1208,7 +1208,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -1258,10 +1258,10 @@
 "id": "15101500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 1.0,
-"support": 26,
+"support": 28,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -1317,7 +1317,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -1390,7 +1390,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "31132002"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -1509,7 +1522,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -1538,7 +1551,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -1571,10 +1584,10 @@
 "id": "51151908"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 456,
+"support": 457,
 "method": "dictionary",
 "originalId": "0"
 },
@@ -1583,7 +1596,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -1914,10 +1927,10 @@
 "id": "51101507"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 242,
+"support": 245,
 "method": "dictionary",
 "originalId": "0"
 },
@@ -1926,7 +1939,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -2081,7 +2094,7 @@
 "id": "46171505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -2136,7 +2149,7 @@
 "id": "20102305"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -2196,7 +2209,7 @@
 "dosageForm",
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -2267,7 +2280,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9737,
 "support": 38,
@@ -2347,10 +2360,10 @@
 "id": "50161814"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9605,
-"support": 1821,
+"confidence": 0.9597,
+"support": 1934,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -2381,10 +2394,10 @@
 "id": "50221001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 1.0,
-"support": 316,
+"confidence": 0.9971,
+"support": 344,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -2436,7 +2449,7 @@
 "id": "42291607"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 8,
@@ -2650,7 +2663,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 19,
@@ -2730,7 +2743,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -2780,10 +2793,10 @@
 "id": "31201502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8887,
-"support": 665,
+"confidence": 0.8833,
+"support": 677,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -3049,7 +3062,7 @@
 "id": "43211500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 1.0,
 "support": 16,
@@ -3192,7 +3205,7 @@
 "id": "82121503"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -3356,7 +3369,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -3389,10 +3402,10 @@
 "id": "30161801"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8033,
-"support": 61,
+"confidence": 0.8088,
+"support": 68,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -3550,13 +3563,13 @@
 "esperado": {
 "classification": {
 "scheme": "UNSPSC",
-"id": "80131503"
+"id": "80131500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
-"level": 8,
-"confidence": 0.8333,
-"support": 6,
+"version": "unspsc-v2",
+"level": 6,
+"confidence": 0.8889,
+"support": 9,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -3587,7 +3600,7 @@
 "id": "42271903"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 855,
@@ -3642,10 +3655,10 @@
 "id": "12352120"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9979,
-"support": 467,
+"support": 469,
 "method": "dictionary",
 "originalId": "0"
 },
@@ -3655,7 +3668,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -3751,7 +3764,7 @@
 "id": "72141003"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9538,
 "support": 65,
@@ -3783,7 +3796,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "23281602"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -3831,10 +3857,10 @@
 "id": "14111500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.9973,
-"support": 2574,
+"confidence": 0.9969,
+"support": 2613,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -3928,7 +3954,7 @@
 "id": "44121622"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -3966,7 +3992,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -4014,20 +4040,7 @@
 "id": "0"
 }
 },
-"esperado": {
-"classification": {
-"scheme": "UNSPSC",
-"id": "27110000"
-},
-"classificationInferred": {
-"version": "unspsc-v1",
-"level": 4,
-"confidence": 0.8571,
-"support": 7,
-"method": "dictionary",
-"originalId": "0"
-}
-}
+"esperado": {}
 },
 {
 "item": {
@@ -4055,7 +4068,7 @@
 "dosageForm",
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -4105,7 +4118,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -4348,10 +4361,10 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 65,
+"support": 66,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -4403,10 +4416,10 @@
 "id": "44121619"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9768,
-"support": 431,
+"confidence": 0.9772,
+"support": 438,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -4431,20 +4444,7 @@
 "id": "0"
 }
 },
-"esperado": {
-"classification": {
-"scheme": "UNSPSC",
-"id": "31201600"
-},
-"classificationInferred": {
-"version": "unspsc-v1",
-"level": 6,
-"confidence": 1.0,
-"support": 3,
-"method": "dictionary",
-"originalId": "0"
-}
-}
+"esperado": {}
 },
 {
 "item": {
@@ -4567,7 +4567,7 @@
 "id": "51131709"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -4579,7 +4579,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -4612,7 +4612,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -4733,7 +4733,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -4871,7 +4871,7 @@
 "id": "42142717"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -5051,10 +5051,10 @@
 "id": "44120000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
-"confidence": 0.8304,
-"support": 1409,
+"confidence": 0.8315,
+"support": 1430,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -5173,7 +5173,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 4,
@@ -5185,7 +5185,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5218,7 +5218,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5289,7 +5289,7 @@
 "id": "51142106"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -5300,7 +5300,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5350,7 +5350,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5383,7 +5383,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5412,7 +5412,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 5,
@@ -5445,7 +5445,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5474,7 +5474,7 @@
 "id": "51140000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
 "confidence": 1.0,
 "support": 20,
@@ -5485,7 +5485,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5514,7 +5514,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 13,
@@ -5525,7 +5525,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5583,7 +5583,7 @@
 "id": "51181517"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -5595,7 +5595,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5624,10 +5624,10 @@
 "id": "50401806"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8677,
-"support": 2086,
+"confidence": 0.8706,
+"support": 2195,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -5704,7 +5704,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -5951,7 +5951,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -6290,7 +6290,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -6520,7 +6520,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -6633,7 +6633,7 @@
 "id": "42321506"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -6755,7 +6755,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 15,
@@ -6788,7 +6788,7 @@
 "id": "51101834"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 163,
@@ -6800,7 +6800,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -6921,7 +6921,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -7013,7 +7013,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 4,
@@ -7025,7 +7025,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -7079,10 +7079,10 @@
 "id": "23271806"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9756,
-"support": 123,
+"confidence": 0.976,
+"support": 125,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -7138,7 +7138,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -7188,7 +7188,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 142,
@@ -7199,7 +7199,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -7354,7 +7354,7 @@
 "id": "41102911"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -7669,7 +7669,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -7860,7 +7860,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "60106207"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -7887,7 +7900,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -7941,7 +7954,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -8108,7 +8121,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -8204,7 +8217,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -8279,10 +8292,10 @@
 "id": "41121500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.9,
-"support": 80,
+"confidence": 0.9048,
+"support": 84,
 "method": "dictionary"
 }
 }
@@ -8333,7 +8346,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9896,
 "support": 96,
@@ -8387,10 +8400,10 @@
 "id": "56000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
-"confidence": 0.9444,
-"support": 36,
+"confidence": 0.9487,
+"support": 39,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -8509,7 +8522,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.8,
 "support": 5,
@@ -8521,7 +8534,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -8780,7 +8793,7 @@
 "id": "30102006"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9412,
 "support": 34,
@@ -8965,7 +8978,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -9090,7 +9103,7 @@
 "id": "41116010"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -9173,10 +9186,10 @@
 "id": "44101500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.9602,
-"support": 502,
+"confidence": 0.9605,
+"support": 506,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -9417,10 +9430,10 @@
 "id": "39121011"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9338,
-"support": 1631,
+"confidence": 0.9337,
+"support": 1659,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -9522,7 +9535,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -9614,7 +9627,7 @@
 "id": "42181501"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -9647,7 +9660,7 @@
 "id": "56101700"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 0.8,
 "support": 5,
@@ -9681,7 +9694,7 @@
 "id": "42321506"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -9786,7 +9799,7 @@
 "id": "44103103"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -9820,7 +9833,7 @@
 "id": "50201706"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -9946,7 +9959,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 2,
@@ -9957,7 +9970,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -10263,7 +10276,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -10313,7 +10326,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -10346,10 +10359,10 @@
 "id": "41116004"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 486,
+"support": 488,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -10401,7 +10414,7 @@
 "id": "42321506"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -10435,10 +10448,10 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 6,
+"support": 9,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -10511,7 +10524,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -10708,10 +10721,10 @@
 "id": "10151606"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9269,
-"support": 834,
+"confidence": 0.9329,
+"support": 909,
 "method": "dictionary"
 }
 }
@@ -10741,10 +10754,10 @@
 "id": "14111704"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9982,
-"support": 570,
+"confidence": 0.9966,
+"support": 584,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -10842,7 +10855,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -10871,7 +10884,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -10925,7 +10938,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -10975,7 +10988,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -11025,7 +11038,7 @@
 "id": "42181501"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -11062,10 +11075,10 @@
 "id": "50404106"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9823,
-"support": 1130,
+"confidence": 0.9831,
+"support": 1245,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -11121,7 +11134,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -11171,7 +11184,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -11305,10 +11318,10 @@
 "id": "51102211"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9885,
-"support": 696,
+"confidence": 0.9886,
+"support": 702,
 "method": "dictionary",
 "originalId": "0"
 },
@@ -11317,7 +11330,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -11576,7 +11589,7 @@
 "id": "23271400"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 1.0,
 "support": 4,
@@ -11610,7 +11623,7 @@
 "id": "41000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 4,
@@ -11669,7 +11682,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 4,
@@ -11681,7 +11694,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -11710,7 +11723,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -11764,7 +11777,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -11856,7 +11869,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -11906,7 +11919,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -11935,7 +11948,7 @@
 "id": "42271506"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -11968,7 +11981,7 @@
 "id": "20143002"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -12157,7 +12170,7 @@
 "id": "50111515"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -12451,10 +12464,10 @@
 "id": "56101702"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8931,
-"support": 1010,
+"confidence": 0.8909,
+"support": 1027,
 "method": "dictionary"
 }
 }
@@ -12576,7 +12589,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -12698,7 +12711,7 @@
 "id": "90101603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -12891,7 +12904,7 @@
 "id": "51101611"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -12903,7 +12916,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -12953,7 +12966,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -13028,10 +13041,10 @@
 "id": "50221001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 1.0,
-"support": 316,
+"confidence": 0.9971,
+"support": 344,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -13242,7 +13255,7 @@
 "id": "40171708"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -13536,7 +13549,7 @@
 "id": "51151801"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 16,
@@ -13548,7 +13561,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -13598,7 +13611,7 @@
 "id": "27112309"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -13737,10 +13750,10 @@
 "id": "56101502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8681,
-"support": 144,
+"confidence": 0.8725,
+"support": 149,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -13771,10 +13784,10 @@
 "id": "11141601"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9392,
-"support": 411,
+"confidence": 0.9396,
+"support": 414,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -13805,10 +13818,10 @@
 "id": "56101703"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8571,
-"support": 182,
+"confidence": 0.8594,
+"support": 192,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -13868,7 +13881,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -13939,7 +13952,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -13968,7 +13981,7 @@
 "id": "51102301"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -13980,7 +13993,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -14093,7 +14106,7 @@
 "id": "30161903"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -14127,7 +14140,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -14223,7 +14236,7 @@
 "id": "86131502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -14257,7 +14270,7 @@
 "id": "42231701"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -14421,7 +14434,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -14751,7 +14764,7 @@
 "id": "41000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 14,
@@ -14785,7 +14798,7 @@
 "id": "15121902"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -14970,7 +14983,7 @@
 "id": "42201708"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.875,
 "support": 8,
@@ -15389,7 +15402,7 @@
 "id": "40101703"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 30,
@@ -15423,10 +15436,10 @@
 "id": "44101500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.9602,
-"support": 502,
+"confidence": 0.9605,
+"support": 506,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -15520,7 +15533,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -15553,7 +15566,7 @@
 "id": "51141919"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -15565,7 +15578,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -15619,10 +15632,10 @@
 "id": "56101504"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9972,
-"support": 705,
+"support": 718,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -15674,7 +15687,7 @@
 "id": "42291627"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -15709,7 +15722,7 @@
 "dosageForm",
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -15780,7 +15793,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 0.8387,
 "support": 31,
@@ -15792,7 +15805,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -15947,7 +15960,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -16043,10 +16056,10 @@
 "id": "43211507"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.907,
-"support": 129,
+"confidence": 0.9008,
+"support": 131,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -16077,7 +16090,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -16127,7 +16140,7 @@
 "id": "51111717"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -16138,7 +16151,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -16284,10 +16297,10 @@
 "id": "50192401"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9987,
-"support": 785,
+"confidence": 0.9988,
+"support": 854,
 "method": "dictionary"
 }
 }
@@ -16418,7 +16431,7 @@
 "id": "27112819"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -16569,7 +16582,7 @@
 "id": "41121706"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 8,
@@ -16749,10 +16762,10 @@
 "id": "30181505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9895,
-"support": 191,
+"confidence": 0.9849,
+"support": 199,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -16971,7 +16984,7 @@
 "id": "72140000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
 "confidence": 1.0,
 "support": 7,
@@ -17051,7 +17064,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -17080,7 +17093,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -17176,7 +17189,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -17209,7 +17222,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -17385,7 +17398,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 3,
@@ -17397,7 +17410,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -17426,7 +17439,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -17560,7 +17573,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 5,
@@ -17571,7 +17584,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -17625,7 +17638,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -17771,10 +17784,10 @@
 "id": "51141502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9958,
-"support": 473,
+"support": 474,
 "method": "dictionary",
 "originalId": "0"
 },
@@ -17783,7 +17796,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -17900,7 +17913,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -18074,20 +18087,7 @@
 "id": "0"
 }
 },
-"esperado": {
-"classification": {
-"scheme": "UNSPSC",
-"id": "60106207"
-},
-"classificationInferred": {
-"version": "unspsc-v1",
-"level": 8,
-"confidence": 1.0,
-"support": 1,
-"method": "dictionary",
-"originalId": "0"
-}
-}
+"esperado": {}
 },
 {
 "item": {
@@ -18114,7 +18114,7 @@
 "id": "14111704"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -18211,7 +18211,7 @@
 "id": "44101501"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -18245,7 +18245,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -18324,7 +18324,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -18353,10 +18353,10 @@
 "id": "56101703"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9608,
-"support": 587,
+"confidence": 0.9615,
+"support": 597,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -18454,7 +18454,7 @@
 "id": "51131607"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -18466,7 +18466,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -18495,10 +18495,10 @@
 "id": "31371301"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8787,
-"support": 445,
+"confidence": 0.8677,
+"support": 461,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -18550,7 +18550,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 2,
@@ -18561,7 +18561,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -18674,7 +18674,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -18686,7 +18686,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -18761,7 +18761,7 @@
 "id": "93131607"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -18841,7 +18841,7 @@
 "id": "42312005"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9858,
 "support": 492,
@@ -18875,7 +18875,7 @@
 "id": "42271607"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 16,
@@ -19039,7 +19039,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 9,
@@ -19050,7 +19050,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -19100,7 +19100,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 6,
@@ -19111,7 +19111,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -19186,7 +19186,7 @@
 "id": "78102203"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 7,
@@ -19325,7 +19325,7 @@
 "id": "53102710"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -19380,7 +19380,7 @@
 "id": "85111602"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 175,
@@ -19480,7 +19480,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -19612,7 +19612,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "43000000"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 2,
+"confidence": 0.8,
+"support": 35,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -19681,7 +19694,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -19714,10 +19727,10 @@
 "id": "41104402"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8421,
-"support": 57,
+"confidence": 0.8525,
+"support": 61,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -19773,7 +19786,7 @@
 "id": "42152601"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -19853,7 +19866,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -19978,7 +19991,7 @@
 "id": "11101713"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -20138,7 +20151,7 @@
 "id": "85121807"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 5,
@@ -20201,7 +20214,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -20213,7 +20226,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -20242,10 +20255,10 @@
 "id": "78100000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
-"confidence": 0.8424,
-"support": 165,
+"confidence": 0.8294,
+"support": 170,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -20276,7 +20289,7 @@
 "id": "50101538"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 4,
@@ -20310,7 +20323,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -20410,7 +20423,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -20421,7 +20434,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -20563,7 +20576,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -20605,10 +20618,10 @@
 "id": "93131608"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9455,
-"support": 404,
+"confidence": 0.9364,
+"support": 409,
 "method": "dictionary"
 }
 }
@@ -20638,10 +20651,10 @@
 "id": "93131608"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9455,
-"support": 404,
+"confidence": 0.9364,
+"support": 409,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -20714,7 +20727,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9907,
 "support": 108,
@@ -21130,7 +21143,7 @@
 "id": "14111509"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -21206,7 +21219,7 @@
 "id": "42311506"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -21349,7 +21362,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -21420,7 +21433,7 @@
 "id": "51181509"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 5,
@@ -21432,7 +21445,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -21620,7 +21633,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -21670,7 +21683,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -21703,7 +21716,7 @@
 "id": "81111808"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -21875,7 +21888,7 @@
 "id": "51141534"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.8333,
 "support": 6,
@@ -21886,7 +21899,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -22062,7 +22075,7 @@
 "id": "41000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 5,
@@ -22137,7 +22150,7 @@
 "id": "85111612"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 171,
@@ -22170,7 +22183,7 @@
 "id": "51181752"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -22182,7 +22195,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -22211,7 +22224,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -22261,7 +22274,7 @@
 "id": "51101912"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 22,
@@ -22273,7 +22286,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -22327,7 +22340,7 @@
 "id": "44111510"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -22411,7 +22424,7 @@
 "id": "44121506"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -22625,7 +22638,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -22654,7 +22667,7 @@
 "id": "46171503"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -22688,7 +22701,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 12,
@@ -22700,7 +22713,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -22733,7 +22746,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -22854,7 +22867,7 @@
 "id": "51181707"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -22866,7 +22879,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -22916,10 +22929,10 @@
 "id": "31160000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
-"confidence": 0.8333,
-"support": 6,
+"confidence": 0.8571,
+"support": 7,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -22950,7 +22963,7 @@
 "id": "42291627"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -23159,7 +23172,7 @@
 "id": "51111717"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -23171,7 +23184,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -23313,7 +23326,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 28,
@@ -23325,7 +23338,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -23354,7 +23367,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -23366,7 +23379,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -23399,7 +23412,7 @@
 "id": "50201712"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -23454,7 +23467,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -23465,7 +23478,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -23498,7 +23511,7 @@
 "id": "51201809"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -23510,7 +23523,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -23694,7 +23707,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -23748,7 +23761,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -23777,7 +23790,7 @@
 "id": "95111502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 7,
@@ -23811,7 +23824,7 @@
 "id": "47131824"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -23887,10 +23900,10 @@
 "id": "72101507"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8611,
-"support": 36,
+"confidence": 0.8,
+"support": 40,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -23946,7 +23959,7 @@
 "id": "39000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 2,
@@ -24198,7 +24211,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -24596,10 +24609,10 @@
 "id": "30111601"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 46,
+"support": 48,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -24721,7 +24734,19 @@
 }
 ]
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "50131701"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary"
+}
+}
 },
 {
 "item": {
@@ -24943,7 +24968,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "81101513"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 0.8,
+"support": 5,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -24987,10 +25025,10 @@
 "id": "50101538"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9714,
-"support": 105,
+"confidence": 0.9824,
+"support": 170,
 "method": "dictionary"
 }
 }
@@ -25056,7 +25094,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "81101513"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -25102,7 +25153,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "30111505"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -25402,7 +25466,7 @@
 "id": "56100000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
 "confidence": 0.8,
 "support": 15,
@@ -25633,7 +25697,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 8,
@@ -25645,7 +25709,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -25674,7 +25738,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -25707,7 +25771,7 @@
 "id": "41000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 2,
@@ -25745,10 +25809,10 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9853,
-"support": 68,
+"confidence": 0.9859,
+"support": 71,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -25779,7 +25843,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9375,
 "support": 32,
@@ -25790,7 +25854,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -25819,7 +25883,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9884,
 "support": 86,
@@ -25830,7 +25894,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -25859,7 +25923,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -25909,7 +25973,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -26001,7 +26065,7 @@
 "id": "53131502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 77,
@@ -26202,7 +26266,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 2,
@@ -26214,7 +26278,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -26264,7 +26328,7 @@
 "id": "51111821"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -26275,7 +26339,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -26304,7 +26368,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 7,
@@ -26316,7 +26380,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -26350,7 +26414,7 @@
 "dosageForm",
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -26379,7 +26443,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -26450,7 +26514,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 9,
@@ -26488,7 +26552,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -26584,7 +26648,7 @@
 "id": "53102305"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 4,
@@ -26663,10 +26727,10 @@
 "id": "44000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
-"confidence": 0.8,
-"support": 5,
+"confidence": 0.8333,
+"support": 6,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -26701,7 +26765,7 @@
 "id": "41000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 9,
@@ -26781,7 +26845,7 @@
 "id": "42181501"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -26836,10 +26900,10 @@
 "id": "30111601"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9534,
-"support": 1759,
+"confidence": 0.9531,
+"support": 1834,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -27000,10 +27064,10 @@
 "id": "80131500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.9023,
-"support": 215,
+"confidence": 0.9009,
+"support": 232,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -27097,10 +27161,10 @@
 "id": "43211508"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8668,
-"support": 2470,
+"confidence": 0.8644,
+"support": 2514,
 "method": "dictionary"
 }
 }
@@ -27208,7 +27272,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "93141602"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 2,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -27256,10 +27333,10 @@
 "id": "23161607"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8061,
-"support": 98,
+"confidence": 0.8137,
+"support": 102,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -27596,7 +27673,7 @@
 "id": "51191602"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -27608,7 +27685,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -27637,7 +27714,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 9,
@@ -27675,7 +27752,7 @@
 "id": "51121807"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -27687,7 +27764,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -27720,7 +27797,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 302,
@@ -27732,7 +27809,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -27807,7 +27884,7 @@
 "id": "53121603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -27841,7 +27918,7 @@
 "id": "11101713"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -27917,10 +27994,10 @@
 "id": "15121520"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 18,
+"support": 21,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -27951,7 +28028,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -28123,7 +28200,7 @@
 "id": "53131606"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -28376,7 +28453,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -28535,10 +28612,10 @@
 "id": "46171501"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9916,
-"support": 239,
+"confidence": 0.9917,
+"support": 240,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -28611,7 +28688,7 @@
 "id": "81101513"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -28813,7 +28890,7 @@
 "id": "42204002"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 31,
@@ -29136,7 +29213,7 @@
 "id": "50131704"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 5,
@@ -29295,7 +29372,7 @@
 "id": "30111508"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -29461,7 +29538,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "27112819"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -29798,7 +29888,19 @@
 }
 ]
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "50171551"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary"
+}
+}
 },
 {
 "item": {
@@ -29825,7 +29927,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -29871,10 +29973,10 @@
 "id": "50221102"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9973,
-"support": 4812,
+"confidence": 0.9975,
+"support": 5186,
 "method": "dictionary"
 }
 }
@@ -29900,10 +30002,10 @@
 "id": "50151513"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9803,
-"support": 711,
+"confidence": 0.9825,
+"support": 800,
 "method": "dictionary"
 }
 }
@@ -29950,10 +30052,10 @@
 "id": "10151523"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9843,
-"support": 447,
+"confidence": 0.9836,
+"support": 487,
 "method": "dictionary"
 }
 }
@@ -29983,10 +30085,10 @@
 "id": "50221102"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9973,
-"support": 4812,
+"confidence": 0.9975,
+"support": 5186,
 "method": "dictionary"
 }
 }
@@ -30012,7 +30114,7 @@
 "id": "60141302"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -30045,7 +30147,7 @@
 "id": "51181815"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 66,
@@ -30056,7 +30158,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30085,10 +30187,10 @@
 "id": "12162201"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 571,
+"support": 575,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30097,7 +30199,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30126,10 +30228,10 @@
 "id": "42292101"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 175,
+"support": 177,
 "method": "dictionary"
 }
 }
@@ -30172,10 +30274,10 @@
 "id": "51142403"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 348,
+"support": 350,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30184,7 +30286,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30209,10 +30311,10 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
-"support": 255,
+"support": 256,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30221,7 +30323,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30250,10 +30352,10 @@
 "id": "51142145"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 284,
+"support": 292,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30262,7 +30364,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30291,10 +30393,10 @@
 "id": "51171908"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 574,
+"support": 576,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30303,7 +30405,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30332,7 +30434,7 @@
 "id": "51181506"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 6606,
@@ -30344,7 +30446,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30373,10 +30475,10 @@
 "id": "51181606"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 150,
+"support": 151,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30385,7 +30487,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30414,10 +30516,10 @@
 "id": "50131701"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9092,
-"support": 2841,
+"confidence": 0.9104,
+"support": 2968,
 "method": "dictionary"
 }
 }
@@ -30447,10 +30549,10 @@
 "id": "51121705"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1474,
+"support": 1480,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30459,7 +30561,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30520,7 +30622,19 @@
 }
 ]
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "21101906"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary"
+}
+}
 },
 {
 "item": {
@@ -30564,7 +30678,7 @@
 "id": "51181822"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 435,
@@ -30576,7 +30690,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30618,10 +30732,10 @@
 "id": "50101538"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9714,
-"support": 105,
+"confidence": 0.9824,
+"support": 170,
 "method": "dictionary"
 }
 }
@@ -30647,10 +30761,10 @@
 "id": "42201810"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9727,
-"support": 549,
+"confidence": 0.9728,
+"support": 551,
 "method": "dictionary"
 }
 }
@@ -30676,10 +30790,10 @@
 "id": "51102211"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9885,
-"support": 696,
+"confidence": 0.9886,
+"support": 702,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30688,7 +30802,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30713,10 +30827,10 @@
 "id": "51111716"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1538,
+"support": 1546,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30725,7 +30839,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30750,10 +30864,10 @@
 "id": "51142207"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8103,
-"support": 8597,
+"confidence": 0.8092,
+"support": 8612,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30762,7 +30876,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30787,7 +30901,7 @@
 "id": "42271903"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 855,
@@ -30816,10 +30930,10 @@
 "id": "42131604"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8484,
-"support": 409,
+"confidence": 0.8491,
+"support": 411,
 "method": "dictionary"
 }
 }
@@ -30849,10 +30963,10 @@
 "id": "41116010"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 60,
+"support": 61,
 "method": "dictionary"
 }
 }
@@ -30882,10 +30996,10 @@
 "id": "51102702"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 997,
+"support": 1007,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30894,7 +31008,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30923,10 +31037,10 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
-"support": 255,
+"support": 256,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -30935,7 +31049,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -30964,7 +31078,7 @@
 "id": "51191805"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -30975,7 +31089,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31017,10 +31131,10 @@
 "id": "85111602"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1545,
+"support": 1578,
 "method": "dictionary"
 }
 }
@@ -31071,10 +31185,10 @@
 "id": "51191602"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 447,
+"support": 457,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -31083,7 +31197,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31112,10 +31226,10 @@
 "id": "42231803"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 798,
+"support": 800,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -31124,7 +31238,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31170,10 +31284,10 @@
 "id": "51102326"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 3317,
+"support": 3339,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -31182,7 +31296,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31207,10 +31321,10 @@
 "id": "51201803"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 247,
+"support": 261,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -31218,7 +31332,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31264,10 +31378,10 @@
 "id": "42312201"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8995,
-"support": 5086,
+"confidence": 0.8999,
+"support": 5106,
 "method": "dictionary"
 }
 }
@@ -31297,10 +31411,10 @@
 "id": "50101634"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8077,
-"support": 1305,
+"confidence": 0.8217,
+"support": 1408,
 "method": "dictionary"
 }
 }
@@ -31326,7 +31440,7 @@
 "id": "85121610"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 39,
@@ -31359,10 +31473,10 @@
 "id": "41116010"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 60,
+"support": 61,
 "method": "dictionary"
 }
 }
@@ -31409,7 +31523,7 @@
 "id": "51181834"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 59,
@@ -31420,7 +31534,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31445,7 +31559,7 @@
 "id": "51142937"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9945,
 "support": 183,
@@ -31457,7 +31571,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31486,7 +31600,7 @@
 "id": "42201841"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.931,
 "support": 58,
@@ -31536,10 +31650,10 @@
 "id": "51131516"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 684,
+"support": 685,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -31548,7 +31662,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31573,7 +31687,7 @@
 "id": "42295134"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 17,
@@ -31623,10 +31737,10 @@
 "id": "31201503"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8798,
-"support": 391,
+"confidence": 0.8771,
+"support": 407,
 "method": "dictionary"
 }
 }
@@ -31694,7 +31808,7 @@
 "id": "42272213"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 87,
@@ -31727,7 +31841,7 @@
 "id": "12161808"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.8889,
 "support": 45,
@@ -31756,10 +31870,10 @@
 "id": "51121705"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1474,
+"support": 1480,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -31768,7 +31882,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31839,7 +31953,7 @@
 "id": "42293108"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 9,
@@ -31872,7 +31986,7 @@
 "id": "42144101"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 143,
@@ -31905,10 +32019,10 @@
 "id": "51142200"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 1.0,
-"support": 886,
+"support": 892,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -31917,7 +32031,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31946,10 +32060,10 @@
 "id": "51101518"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 76,
+"support": 77,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -31958,7 +32072,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -31977,7 +32091,19 @@
 }
 ]
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "72101507"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary"
+}
+}
 },
 {
 "item": {
@@ -32004,10 +32130,10 @@
 "id": "42142609"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9219,
-"support": 2767,
+"confidence": 0.9223,
+"support": 2806,
 "method": "dictionary"
 }
 }
@@ -32050,10 +32176,10 @@
 "id": "42231803"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 917,
+"support": 928,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -32062,7 +32188,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32087,10 +32213,10 @@
 "id": "51111717"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1450,
+"support": 1472,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -32099,7 +32225,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32128,10 +32254,10 @@
 "id": "44103103"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9982,
-"support": 11504,
+"support": 11716,
 "method": "dictionary"
 }
 }
@@ -32157,10 +32283,10 @@
 "id": "50112002"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 351,
+"support": 388,
 "method": "dictionary"
 }
 }
@@ -32228,10 +32354,10 @@
 "id": "50101538"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9948,
-"support": 386,
+"confidence": 0.9899,
+"support": 395,
 "method": "dictionary"
 }
 }
@@ -32261,10 +32387,10 @@
 "id": "41122703"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9814,
-"support": 377,
+"confidence": 0.9815,
+"support": 378,
 "method": "dictionary"
 }
 }
@@ -32294,7 +32420,7 @@
 "id": "51141500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 1.0,
 "support": 241,
@@ -32306,7 +32432,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32331,7 +32457,7 @@
 "id": "51191905"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 10,
@@ -32343,7 +32469,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32368,10 +32494,10 @@
 "id": "51131701"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 3728,
+"support": 3762,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -32380,7 +32506,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32405,10 +32531,10 @@
 "id": "50171707"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 584,
+"support": 649,
 "method": "dictionary"
 }
 }
@@ -32451,10 +32577,10 @@
 "id": "51121819"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1468,
+"support": 1497,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -32463,7 +32589,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32492,7 +32618,7 @@
 "id": "41116134"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 107,
@@ -32521,10 +32647,10 @@
 "id": "51121818"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 590,
+"support": 592,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -32533,7 +32659,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32634,10 +32760,10 @@
 "id": "85121807"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 39,
+"support": 40,
 "method": "dictionary"
 }
 }
@@ -32663,7 +32789,7 @@
 "id": "51121614"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 371,
@@ -32675,7 +32801,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32717,10 +32843,10 @@
 "id": "51111802"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 3487,
+"support": 3703,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -32729,7 +32855,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32792,7 +32918,7 @@
 "id": "51111722"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 71,
@@ -32804,7 +32930,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32829,10 +32955,10 @@
 "id": "51201809"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1065,
+"support": 1067,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -32841,7 +32967,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32870,10 +32996,10 @@
 "id": "51121705"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1474,
+"support": 1480,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -32882,7 +33008,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -32911,7 +33037,7 @@
 "id": "42221504"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 48,
@@ -32965,10 +33091,10 @@
 "id": "51101572"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9861,
-"support": 794,
+"confidence": 0.9863,
+"support": 801,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -32977,7 +33103,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -33002,7 +33128,7 @@
 "id": "42295134"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 9,
@@ -33035,10 +33161,10 @@
 "id": "41116011"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 176,
+"support": 179,
 "method": "dictionary"
 }
 }
@@ -33085,7 +33211,7 @@
 "id": "42151503"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 699,
@@ -33139,7 +33265,7 @@
 "id": "42151623"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 28,
@@ -33210,10 +33336,10 @@
 "id": "42221503"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 498,
+"support": 499,
 "method": "dictionary"
 }
 }
@@ -33298,10 +33424,10 @@
 "id": "42142902"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9423,
-"support": 1127,
+"confidence": 0.9415,
+"support": 1128,
 "method": "dictionary"
 }
 }
@@ -33344,10 +33470,10 @@
 "id": "41110000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
-"confidence": 0.9604,
-"support": 379,
+"confidence": 0.9607,
+"support": 382,
 "method": "dictionary"
 }
 }
@@ -33394,10 +33520,10 @@
 "id": "85101502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 65,
+"support": 66,
 "method": "dictionary"
 }
 }
@@ -33448,10 +33574,10 @@
 "id": "85121603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 22049,
+"support": 22067,
 "method": "dictionary"
 }
 }
@@ -33494,10 +33620,10 @@
 "id": "51131712"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 81,
+"support": 90,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -33506,7 +33632,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -33535,10 +33661,10 @@
 "id": "41116004"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9932,
-"support": 148,
+"confidence": 0.9933,
+"support": 150,
 "method": "dictionary"
 }
 }
@@ -33564,10 +33690,10 @@
 "id": "41116010"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 337,
+"support": 341,
 "method": "dictionary"
 }
 }
@@ -33614,10 +33740,10 @@
 "id": "10151504"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8468,
-"support": 3962,
+"confidence": 0.8399,
+"support": 4448,
 "method": "dictionary"
 }
 }
@@ -33647,7 +33773,7 @@
 "id": "53111601"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9138,
 "support": 116,
@@ -33680,10 +33806,10 @@
 "id": "41115807"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1,
+"support": 2,
 "method": "dictionary"
 }
 }
@@ -33709,7 +33835,7 @@
 "id": "51121709"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 585,
@@ -33720,7 +33846,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -33762,10 +33888,10 @@
 "id": "51101570"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9808,
-"support": 574,
+"confidence": 0.9809,
+"support": 577,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -33774,7 +33900,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -33803,7 +33929,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 103,
@@ -33853,10 +33979,10 @@
 "id": "42000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
-"confidence": 0.979,
-"support": 857,
+"confidence": 0.9769,
+"support": 866,
 "method": "dictionary"
 }
 }
@@ -33886,10 +34012,10 @@
 "id": "85121603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 22049,
+"support": 22067,
 "method": "dictionary"
 }
 }
@@ -33940,10 +34066,10 @@
 "id": "41112224"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 14,
+"support": 15,
 "method": "dictionary"
 }
 }
@@ -33986,10 +34112,10 @@
 "id": "50110000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
 "confidence": 1.0,
-"support": 2912,
+"support": 3143,
 "method": "dictionary"
 }
 }
@@ -34015,10 +34141,10 @@
 "id": "41000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
-"confidence": 0.9375,
-"support": 1871,
+"confidence": 0.9376,
+"support": 1874,
 "method": "dictionary"
 }
 }
@@ -34044,10 +34170,10 @@
 "id": "42231803"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 798,
+"support": 800,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -34056,7 +34182,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -34081,7 +34207,7 @@
 "id": "47131502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -34110,7 +34236,7 @@
 "id": "42292103"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 153,
@@ -34139,10 +34265,10 @@
 "id": "51101551"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9702,
-"support": 771,
+"confidence": 0.9705,
+"support": 779,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -34151,7 +34277,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -34180,10 +34306,10 @@
 "id": "42171905"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9887,
-"support": 617,
+"support": 618,
 "method": "dictionary"
 }
 }
@@ -34213,10 +34339,10 @@
 "id": "40101903"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 420,
+"support": 421,
 "method": "dictionary"
 }
 }
@@ -34246,10 +34372,10 @@
 "id": "51101582"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 339,
+"support": 340,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -34258,7 +34384,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -34325,10 +34451,10 @@
 "id": "31211500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.8874,
-"support": 3063,
+"confidence": 0.8821,
+"support": 3171,
 "method": "dictionary"
 }
 }
@@ -34354,10 +34480,10 @@
 "id": "85121609"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 116,
+"support": 117,
 "method": "dictionary"
 }
 }
@@ -34387,7 +34513,7 @@
 "id": "42181502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 64,
@@ -34416,10 +34542,10 @@
 "id": "31211904"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9888,
-"support": 714,
+"support": 715,
 "method": "dictionary"
 }
 }
@@ -34445,7 +34571,7 @@
 "id": "40172808"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -34478,7 +34604,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 66,
@@ -34507,10 +34633,10 @@
 "id": "46181703"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.84,
-"support": 25,
+"confidence": 0.8462,
+"support": 26,
 "method": "dictionary"
 }
 }
@@ -34561,10 +34687,10 @@
 "id": "31201500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.9966,
-"support": 295,
+"confidence": 0.9967,
+"support": 302,
 "method": "dictionary"
 }
 }
@@ -34611,10 +34737,10 @@
 "id": "50101538"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.846,
-"support": 1052,
+"confidence": 0.8543,
+"support": 1139,
 "method": "dictionary"
 }
 }
@@ -34640,10 +34766,10 @@
 "id": "42231801"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 48,
+"support": 49,
 "method": "dictionary"
 }
 }
@@ -34673,10 +34799,10 @@
 "id": "42312201"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8995,
-"support": 5086,
+"confidence": 0.8999,
+"support": 5106,
 "method": "dictionary"
 }
 }
@@ -34723,10 +34849,10 @@
 "id": "42231803"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 299,
+"support": 302,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -34734,7 +34860,7 @@
 "methods": [
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -34763,10 +34889,10 @@
 "id": "31211908"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 16,
+"support": 17,
 "method": "dictionary"
 }
 }
@@ -34796,7 +34922,7 @@
 "id": "51140000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
 "confidence": 1.0,
 "support": 22,
@@ -34807,7 +34933,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -34836,10 +34962,10 @@
 "id": "42131702"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 364,
+"support": 370,
 "method": "dictionary"
 }
 }
@@ -34865,10 +34991,10 @@
 "id": "51161606"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9957,
-"support": 231,
+"support": 233,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -34876,7 +35002,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -34956,10 +35082,10 @@
 "id": "51101551"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9702,
-"support": 771,
+"confidence": 0.9705,
+"support": 779,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -34968,7 +35094,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -34993,7 +35119,7 @@
 "id": "51161705"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 565,
@@ -35005,7 +35131,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -35055,10 +35181,10 @@
 "id": "85121603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 22049,
+"support": 22067,
 "method": "dictionary"
 }
 }
@@ -35088,10 +35214,10 @@
 "id": "51121809"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9995,
-"support": 1929,
+"support": 1933,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -35100,7 +35226,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -35129,10 +35255,10 @@
 "id": "43191511"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 117,
+"support": 118,
 "method": "dictionary"
 }
 }
@@ -35158,7 +35284,7 @@
 "id": "10151701"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 2,
@@ -35191,10 +35317,10 @@
 "id": "46191505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9744,
-"support": 39,
+"confidence": 0.975,
+"support": 40,
 "method": "dictionary"
 }
 }
@@ -35224,10 +35350,10 @@
 "id": "85121603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 22049,
+"support": 22067,
 "method": "dictionary"
 }
 }
@@ -35253,10 +35379,10 @@
 "id": "50101538"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9897,
-"support": 582,
+"confidence": 0.99,
+"support": 602,
 "method": "dictionary"
 }
 }
@@ -35282,10 +35408,10 @@
 "id": "50171548"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9637,
-"support": 716,
+"confidence": 0.9657,
+"support": 787,
 "method": "dictionary"
 }
 }
@@ -35311,7 +35437,7 @@
 "id": "85101502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -35344,10 +35470,10 @@
 "id": "42131604"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8484,
-"support": 409,
+"confidence": 0.8491,
+"support": 411,
 "method": "dictionary"
 }
 }
@@ -35373,10 +35499,10 @@
 "id": "71121512"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 73,
+"support": 75,
 "method": "dictionary"
 }
 }
@@ -35402,10 +35528,10 @@
 "id": "70151604"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 142,
+"support": 171,
 "method": "dictionary"
 }
 }
@@ -35431,7 +35557,7 @@
 "id": "85121502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 87,
@@ -35464,7 +35590,7 @@
 "id": "42271709"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 623,
@@ -35544,10 +35670,10 @@
 "id": "25170000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
 "confidence": 1.0,
-"support": 3290,
+"support": 3382,
 "method": "dictionary"
 }
 }
@@ -35573,10 +35699,10 @@
 "id": "12161603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9951,
-"support": 410,
+"confidence": 0.9916,
+"support": 478,
 "method": "dictionary"
 }
 }
@@ -35602,7 +35728,7 @@
 "id": "51141500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 1.0,
 "support": 241,
@@ -35614,7 +35740,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -35639,10 +35765,10 @@
 "id": "51161705"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 556,
+"support": 557,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -35651,7 +35777,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -35676,10 +35802,10 @@
 "id": "10191509"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9704,
-"support": 270,
+"confidence": 0.9672,
+"support": 274,
 "method": "dictionary"
 }
 }
@@ -35747,7 +35873,7 @@
 "id": "41116004"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 26,
@@ -35776,10 +35902,10 @@
 "id": "50190000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
-"confidence": 0.9086,
-"support": 3667,
+"confidence": 0.9118,
+"support": 3912,
 "method": "dictionary"
 }
 }
@@ -35826,10 +35952,10 @@
 "id": "51201503"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1651,
+"support": 1666,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -35838,7 +35964,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -35884,10 +36010,10 @@
 "id": "41121804"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 122,
+"support": 132,
 "method": "dictionary"
 }
 }
@@ -35917,10 +36043,10 @@
 "id": "41116010"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 684,
+"support": 685,
 "method": "dictionary"
 }
 }
@@ -35946,7 +36072,7 @@
 "id": "51131802"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1322,
@@ -35958,7 +36084,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -36004,10 +36130,10 @@
 "id": "41116134"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 16,
+"support": 27,
 "method": "dictionary"
 }
 }
@@ -36058,10 +36184,10 @@
 "id": "42131702"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 364,
+"support": 370,
 "method": "dictionary"
 }
 }
@@ -36088,7 +36214,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -36113,10 +36239,10 @@
 "id": "41103311"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 20,
+"support": 21,
 "method": "dictionary"
 }
 }
@@ -36146,7 +36272,7 @@
 "id": "41116010"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 8,
@@ -36175,10 +36301,10 @@
 "id": "42311500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 0.9873,
-"support": 2595,
+"support": 2603,
 "method": "dictionary"
 }
 }
@@ -36204,10 +36330,10 @@
 "id": "42271903"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9976,
-"support": 418,
+"confidence": 0.9977,
+"support": 427,
 "method": "dictionary"
 }
 }
@@ -36250,10 +36376,10 @@
 "id": "51191602"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9819,
-"support": 2103,
+"confidence": 0.9821,
+"support": 2119,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -36262,7 +36388,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -36291,10 +36417,10 @@
 "id": "42142715"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9982,
-"support": 547,
+"support": 549,
 "method": "dictionary"
 }
 }
@@ -36345,7 +36471,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 248,
@@ -36357,7 +36483,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -36386,10 +36512,10 @@
 "id": "42000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
-"support": 537,
+"support": 538,
 "method": "dictionary"
 }
 }
@@ -36453,10 +36579,10 @@
 "id": "50221102"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9973,
-"support": 4812,
+"confidence": 0.9975,
+"support": 5186,
 "method": "dictionary"
 }
 }
@@ -36486,10 +36612,10 @@
 "id": "50221101"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9707,
-"support": 1296,
+"confidence": 0.9699,
+"support": 1327,
 "method": "dictionary"
 }
 }
@@ -36519,10 +36645,10 @@
 "id": "46181503"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 25,
+"support": 41,
 "method": "dictionary"
 }
 }
@@ -36552,7 +36678,7 @@
 "id": "41116010"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 58,
@@ -36623,10 +36749,10 @@
 "id": "42191807"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9742,
-"support": 310,
+"confidence": 0.9744,
+"support": 313,
 "method": "dictionary"
 }
 }
@@ -36656,10 +36782,10 @@
 "id": "85121605"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 539,
+"support": 545,
 "method": "dictionary"
 }
 }
@@ -36723,10 +36849,10 @@
 "id": "44122107"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9376,
-"support": 657,
+"confidence": 0.9101,
+"support": 690,
 "method": "dictionary"
 }
 }
@@ -36773,7 +36899,7 @@
 "id": "51121611"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 384,
@@ -36785,7 +36911,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -36835,10 +36961,10 @@
 "id": "40170000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
-"confidence": 0.955,
-"support": 400,
+"confidence": 0.9551,
+"support": 401,
 "method": "dictionary"
 }
 }
@@ -36910,7 +37036,7 @@
 "id": "51201810"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 153,
@@ -36922,7 +37048,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -36985,10 +37111,10 @@
 "id": "50101634"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.854,
-"support": 815,
+"confidence": 0.8695,
+"support": 912,
 "method": "dictionary"
 }
 }
@@ -37035,10 +37161,10 @@
 "id": "51191602"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9819,
-"support": 2103,
+"confidence": 0.9821,
+"support": 2119,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -37047,7 +37173,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -37076,7 +37202,7 @@
 "id": "51171503"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 206,
@@ -37088,7 +37214,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -37117,10 +37243,10 @@
 "id": "85121603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 22049,
+"support": 22067,
 "method": "dictionary"
 }
 }
@@ -37150,10 +37276,10 @@
 "id": "42281808"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 333,
+"support": 336,
 "method": "dictionary"
 }
 }
@@ -37179,10 +37305,10 @@
 "id": "51171911"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 643,
+"support": 645,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -37191,7 +37317,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -37237,10 +37363,10 @@
 "id": "50221101"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9707,
-"support": 1296,
+"confidence": 0.9699,
+"support": 1327,
 "method": "dictionary"
 }
 }
@@ -37270,7 +37396,7 @@
 "id": "51181528"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 294,
@@ -37282,7 +37408,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -37307,10 +37433,10 @@
 "id": "46181811"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8208,
-"support": 212,
+"confidence": 0.8241,
+"support": 216,
 "method": "dictionary"
 }
 }
@@ -37374,10 +37500,10 @@
 "id": "42142500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.9933,
-"support": 1800,
+"confidence": 0.9928,
+"support": 1806,
 "method": "dictionary"
 }
 }
@@ -37403,10 +37529,10 @@
 "id": "15101500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.9934,
-"support": 4556,
+"confidence": 0.9936,
+"support": 4872,
 "method": "dictionary"
 }
 }
@@ -37436,10 +37562,10 @@
 "id": "51181517"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 383,
+"support": 384,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -37448,7 +37574,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -37477,7 +37603,7 @@
 "id": "51191905"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 475,
@@ -37489,7 +37615,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -37514,10 +37640,10 @@
 "id": "41116004"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 481,
+"support": 484,
 "method": "dictionary"
 }
 }
@@ -37568,7 +37694,7 @@
 "id": "41110000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
 "confidence": 1.0,
 "support": 9,
@@ -37635,7 +37761,7 @@
 "id": "50201700"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 0.9048,
 "support": 42,
@@ -37668,10 +37794,10 @@
 "id": "85121801"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 116,
+"support": 118,
 "method": "dictionary"
 }
 }
@@ -37697,10 +37823,10 @@
 "id": "42291607"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.999,
-"support": 959,
+"support": 966,
 "method": "dictionary"
 }
 }
@@ -37768,7 +37894,7 @@
 "id": "41121509"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 85,
@@ -37797,10 +37923,10 @@
 "id": "50101634"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.998,
-"support": 1014,
+"confidence": 0.9982,
+"support": 1112,
 "method": "dictionary"
 }
 }
@@ -37843,7 +37969,7 @@
 "id": "41116127"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 20,
@@ -37872,10 +37998,10 @@
 "id": "42271903"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 7,
+"support": 8,
 "method": "dictionary"
 }
 }
@@ -37926,10 +38052,10 @@
 "id": "50221201"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8741,
-"support": 1414,
+"confidence": 0.8787,
+"support": 1525,
 "method": "dictionary"
 }
 }
@@ -37959,10 +38085,10 @@
 "id": "50171707"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 584,
+"support": 649,
 "method": "dictionary"
 }
 }
@@ -37988,10 +38114,10 @@
 "id": "50110000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
 "confidence": 1.0,
-"support": 2912,
+"support": 3143,
 "method": "dictionary"
 }
 }
@@ -38021,10 +38147,10 @@
 "id": "12352203"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 390,
+"support": 393,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -38033,7 +38159,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -38079,10 +38205,10 @@
 "id": "42201830"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.832,
-"support": 125,
+"confidence": 0.8281,
+"support": 128,
 "method": "dictionary"
 }
 }
@@ -38112,7 +38238,7 @@
 "id": "51181706"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 101,
@@ -38124,7 +38250,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -38149,10 +38275,10 @@
 "id": "41121803"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 19,
+"support": 21,
 "method": "dictionary"
 }
 }
@@ -38195,10 +38321,10 @@
 "id": "51211602"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 96,
+"support": 97,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -38207,7 +38333,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -38257,10 +38383,10 @@
 "id": "42142902"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9423,
-"support": 1127,
+"confidence": 0.9415,
+"support": 1128,
 "method": "dictionary"
 }
 }
@@ -38311,10 +38437,10 @@
 "id": "85121603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 22049,
+"support": 22067,
 "method": "dictionary"
 }
 }
@@ -38345,7 +38471,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -38403,7 +38529,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -38496,7 +38622,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -38688,7 +38814,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -39098,7 +39224,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -39203,7 +39329,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -39233,7 +39359,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -39489,7 +39615,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -39540,7 +39666,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -39620,7 +39746,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -39867,7 +39993,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -39964,7 +40090,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -39994,7 +40120,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40195,7 +40321,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40249,7 +40375,7 @@
 "methods": [
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40325,7 +40451,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40375,7 +40501,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40501,7 +40627,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40577,7 +40703,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40628,7 +40754,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40658,7 +40784,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40688,7 +40814,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40718,7 +40844,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40769,7 +40895,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40799,7 +40925,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40850,7 +40976,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40922,7 +41048,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -40994,7 +41120,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -41137,7 +41263,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -41255,7 +41381,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -41544,7 +41670,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -41925,7 +42051,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -41975,7 +42101,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -42101,7 +42227,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -42130,7 +42256,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -42248,7 +42374,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -42278,7 +42404,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -42463,7 +42589,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -42522,7 +42648,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -42556,7 +42682,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -42702,7 +42828,7 @@
 "methods": [
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -42777,7 +42903,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43071,7 +43197,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43100,7 +43226,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43130,7 +43256,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43210,7 +43336,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43282,7 +43408,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43483,7 +43609,7 @@
 "methods": [
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43517,7 +43643,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43551,7 +43677,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43605,7 +43731,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43964,7 +44090,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -43997,7 +44123,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -44051,7 +44177,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -44081,7 +44207,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -44199,7 +44325,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -44317,7 +44443,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -44418,7 +44544,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -44473,7 +44599,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -44503,7 +44629,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -44721,7 +44847,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -44973,7 +45099,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -45003,7 +45129,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -45116,7 +45242,7 @@
 "methods": [
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -45146,7 +45272,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -45197,7 +45323,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -45273,7 +45399,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -45307,7 +45433,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -45475,7 +45601,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -48431,7 +48557,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -48460,7 +48586,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -49320,7 +49446,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -49413,7 +49539,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -49802,7 +49928,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50217,7 +50343,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50247,7 +50373,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50277,7 +50403,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50306,7 +50432,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50340,7 +50466,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50374,7 +50500,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50404,7 +50530,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50438,7 +50564,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50467,7 +50593,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50496,7 +50622,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50530,7 +50656,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50560,7 +50686,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50594,7 +50720,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50628,7 +50754,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50662,7 +50788,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50696,7 +50822,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50725,7 +50851,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50755,7 +50881,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50788,7 +50914,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50818,7 +50944,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50852,7 +50978,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50882,7 +51008,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50912,7 +51038,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50942,7 +51068,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -50972,7 +51098,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51006,7 +51132,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51040,7 +51166,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51074,7 +51200,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51104,7 +51230,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51138,7 +51264,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51171,7 +51297,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51205,7 +51331,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51235,7 +51361,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51269,7 +51395,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51303,7 +51429,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51336,7 +51462,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51366,7 +51492,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51400,7 +51526,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51430,7 +51556,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51463,7 +51589,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51493,7 +51619,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51523,7 +51649,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51548,10 +51674,10 @@
 "id": "51111902"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 135,
+"support": 143,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -51560,7 +51686,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51585,10 +51711,10 @@
 "id": "51111802"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 3487,
+"support": 3703,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -51597,7 +51723,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51622,7 +51748,7 @@
 "id": "51111800"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
 "confidence": 1.0,
 "support": 48,
@@ -51634,7 +51760,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51663,7 +51789,7 @@
 "id": "51181506"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 6606,
@@ -51675,7 +51801,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51704,10 +51830,10 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 0.9986,
-"support": 1418,
+"support": 1425,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -51716,7 +51842,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51741,7 +51867,7 @@
 "id": "51201901"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 196,
@@ -51753,7 +51879,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51778,10 +51904,10 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
-"support": 255,
+"support": 256,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -51790,7 +51916,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51815,7 +51941,7 @@
 "id": "51142943"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 66,
@@ -51827,7 +51953,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51856,10 +51982,10 @@
 "id": "12162201"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 571,
+"support": 575,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -51868,7 +51994,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51893,10 +52019,10 @@
 "id": "51201504"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1157,
+"support": 1175,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -51905,7 +52031,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51930,7 +52056,7 @@
 "id": "51111821"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 313,
@@ -51942,7 +52068,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -51971,7 +52097,7 @@
 "id": "51111618"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 427,
@@ -51983,7 +52109,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52008,10 +52134,10 @@
 "id": "51181704"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9948,
-"support": 580,
+"confidence": 0.9949,
+"support": 584,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52020,7 +52146,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52045,7 +52171,7 @@
 "id": "51211502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 174,
@@ -52057,7 +52183,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52082,10 +52208,10 @@
 "id": "51171911"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 643,
+"support": 645,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52094,7 +52220,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52123,10 +52249,10 @@
 "id": "51181704"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9948,
-"support": 580,
+"confidence": 0.9949,
+"support": 584,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52135,7 +52261,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52164,7 +52290,7 @@
 "id": "12352203"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 252,
@@ -52176,7 +52302,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52201,10 +52327,10 @@
 "id": "51141505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9951,
-"support": 1236,
+"confidence": 0.9952,
+"support": 1239,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52213,7 +52339,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52238,7 +52364,7 @@
 "id": "51171608"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 18,
@@ -52250,7 +52376,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52275,10 +52401,10 @@
 "id": "51142207"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8103,
-"support": 8597,
+"confidence": 0.8092,
+"support": 8612,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52287,7 +52413,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52316,10 +52442,10 @@
 "id": "51121819"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 1468,
+"support": 1497,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52328,7 +52454,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52357,10 +52483,10 @@
 "id": "51171906"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 695,
+"support": 700,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52369,7 +52495,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52398,10 +52524,10 @@
 "id": "51191906"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 411,
+"support": 413,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52410,7 +52536,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52435,7 +52561,7 @@
 "id": "51142937"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 93,
@@ -52447,7 +52573,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52472,7 +52598,7 @@
 "id": "51142502"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.8947,
 "support": 171,
@@ -52484,7 +52610,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52509,10 +52635,10 @@
 "id": "51111802"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 3487,
+"support": 3703,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52521,7 +52647,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52546,10 +52672,10 @@
 "id": "51131603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 207,
+"support": 208,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52558,7 +52684,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52587,7 +52713,7 @@
 "id": "51121743"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 500,
@@ -52599,7 +52725,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52629,7 +52755,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52658,7 +52784,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52688,7 +52814,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52717,7 +52843,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52746,7 +52872,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52771,7 +52897,7 @@
 "id": "51121756"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 175,
@@ -52783,7 +52909,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52808,10 +52934,10 @@
 "id": "51111802"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 3487,
+"support": 3703,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52820,7 +52946,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52849,10 +52975,10 @@
 "id": "51181528"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 3140,
+"support": 3141,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -52861,7 +52987,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52891,7 +53017,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52925,7 +53051,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52958,7 +53084,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -52988,7 +53114,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53022,7 +53148,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53056,7 +53182,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53086,7 +53212,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53120,7 +53246,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53154,7 +53280,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53183,7 +53309,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53213,7 +53339,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53247,7 +53373,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53280,7 +53406,7 @@
 "methods": [
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53305,7 +53431,7 @@
 "id": "51121735"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1551,
@@ -53317,7 +53443,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53351,7 +53477,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53381,7 +53507,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53411,7 +53537,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53441,7 +53567,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53470,7 +53596,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53499,7 +53625,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53533,7 +53659,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53563,7 +53689,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53593,7 +53719,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53622,7 +53748,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53656,7 +53782,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53686,7 +53812,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53720,7 +53846,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53754,7 +53880,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53784,7 +53910,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53809,10 +53935,10 @@
 "id": "51102301"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 853,
+"support": 854,
 "method": "dictionary"
 },
 "isMedicine": {
@@ -53821,7 +53947,7 @@
 "dosageForm",
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53851,7 +53977,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53885,7 +54011,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53915,7 +54041,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53949,7 +54075,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -53983,7 +54109,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54013,7 +54139,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54043,7 +54169,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54073,7 +54199,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54107,7 +54233,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54137,7 +54263,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54170,7 +54296,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54203,7 +54329,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54233,7 +54359,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54263,7 +54389,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54292,7 +54418,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54322,7 +54448,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54352,7 +54478,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54385,7 +54511,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54418,7 +54544,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54448,7 +54574,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54482,7 +54608,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54511,7 +54637,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54545,7 +54671,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54579,7 +54705,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54609,7 +54735,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54643,7 +54769,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54673,7 +54799,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54703,7 +54829,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54732,7 +54858,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54762,7 +54888,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54796,7 +54922,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54830,7 +54956,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54860,7 +54986,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54890,7 +55016,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54920,7 +55046,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54950,7 +55076,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -54984,7 +55110,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55014,7 +55140,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55047,7 +55173,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55077,7 +55203,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55111,7 +55237,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55145,7 +55271,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55175,7 +55301,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55204,7 +55330,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55234,7 +55360,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55264,7 +55390,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55294,7 +55420,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55324,7 +55450,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55354,7 +55480,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55388,7 +55514,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55418,7 +55544,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55448,7 +55574,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55477,7 +55603,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55507,7 +55633,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55537,7 +55663,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55567,7 +55693,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55596,7 +55722,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55626,7 +55752,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55656,7 +55782,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55686,7 +55812,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55716,7 +55842,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55746,7 +55872,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55776,7 +55902,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55809,7 +55935,7 @@
 "methods": [
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55843,7 +55969,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55877,7 +56003,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55907,7 +56033,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55937,7 +56063,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -55970,7 +56096,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56000,7 +56126,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56034,7 +56160,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56064,7 +56190,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56098,7 +56224,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56131,7 +56257,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56161,7 +56287,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56191,7 +56317,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56221,7 +56347,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56251,7 +56377,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56281,7 +56407,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56311,7 +56437,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56341,7 +56467,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56374,7 +56500,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56407,7 +56533,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56441,7 +56567,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56475,7 +56601,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56505,7 +56631,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56535,7 +56661,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56565,7 +56691,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56594,7 +56720,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56624,7 +56750,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56658,7 +56784,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56688,7 +56814,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56717,7 +56843,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56747,7 +56873,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56781,7 +56907,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56811,7 +56937,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56841,7 +56967,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56875,7 +57001,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56909,7 +57035,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56942,7 +57068,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -56972,7 +57098,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57002,7 +57128,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57036,7 +57162,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57070,7 +57196,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57099,7 +57225,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57129,7 +57255,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57159,7 +57285,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57189,7 +57315,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57219,7 +57345,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57249,7 +57375,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57279,7 +57405,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57309,7 +57435,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57339,7 +57465,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57369,7 +57495,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57402,7 +57528,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57436,7 +57562,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57469,7 +57595,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57499,7 +57625,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57529,7 +57655,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57559,7 +57685,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57593,7 +57719,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57622,7 +57748,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57652,7 +57778,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57681,7 +57807,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57711,7 +57837,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57740,7 +57866,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57769,7 +57895,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57803,7 +57929,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57833,7 +57959,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57863,7 +57989,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57893,7 +58019,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57927,7 +58053,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57957,7 +58083,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -57986,7 +58112,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58020,7 +58146,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58050,7 +58176,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58079,7 +58205,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58108,7 +58234,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58142,7 +58268,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58172,7 +58298,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58202,7 +58328,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58235,7 +58361,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58265,7 +58391,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58295,7 +58421,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58329,7 +58455,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58363,7 +58489,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58397,7 +58523,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58427,7 +58553,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58457,7 +58583,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58487,7 +58613,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58517,7 +58643,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58547,7 +58673,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58577,7 +58703,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58606,7 +58732,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58636,7 +58762,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58666,7 +58792,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58696,7 +58822,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58725,7 +58851,7 @@
 "methods": [
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58755,7 +58881,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58785,7 +58911,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58815,7 +58941,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58849,7 +58975,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58878,7 +59004,7 @@
 "methods": [
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58912,7 +59038,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58942,7 +59068,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -58976,7 +59102,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59006,7 +59132,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59036,7 +59162,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59065,7 +59191,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59098,7 +59224,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59128,7 +59254,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59162,7 +59288,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59192,7 +59318,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59222,7 +59348,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59252,7 +59378,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59282,7 +59408,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59316,7 +59442,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59350,7 +59476,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59380,7 +59506,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59413,7 +59539,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59443,7 +59569,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59477,7 +59603,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59507,7 +59633,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59541,7 +59667,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59575,7 +59701,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59605,7 +59731,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59635,7 +59761,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59665,7 +59791,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59695,7 +59821,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59724,7 +59850,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59754,7 +59880,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59784,7 +59910,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59814,7 +59940,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59848,7 +59974,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59882,7 +60008,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59912,7 +60038,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59942,7 +60068,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -59972,7 +60098,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60002,7 +60128,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60032,7 +60158,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60066,7 +60192,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60096,7 +60222,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60126,7 +60252,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60160,7 +60286,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60190,7 +60316,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60220,7 +60346,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60249,7 +60375,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60279,7 +60405,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60312,7 +60438,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60342,7 +60468,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60376,7 +60502,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60410,7 +60536,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60440,7 +60566,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60470,7 +60596,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60500,7 +60626,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60530,7 +60656,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60560,7 +60686,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60594,7 +60720,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60628,7 +60754,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60658,7 +60784,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60688,7 +60814,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60718,7 +60844,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60748,7 +60874,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60782,7 +60908,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60812,7 +60938,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60841,7 +60967,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60871,7 +60997,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60901,7 +61027,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60935,7 +61061,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60965,7 +61091,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -60999,7 +61125,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61029,7 +61155,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61063,7 +61189,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61093,7 +61219,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61122,7 +61248,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61152,7 +61278,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61182,7 +61308,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61211,7 +61337,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61241,7 +61367,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61270,7 +61396,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61304,7 +61430,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61334,7 +61460,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61364,7 +61490,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61394,7 +61520,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61424,7 +61550,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61454,7 +61580,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61488,7 +61614,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61517,7 +61643,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61547,7 +61673,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61580,7 +61706,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61610,7 +61736,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61640,7 +61766,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61670,7 +61796,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61700,7 +61826,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61734,7 +61860,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61764,7 +61890,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61794,7 +61920,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61824,7 +61950,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61854,7 +61980,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61888,7 +62014,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61918,7 +62044,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61948,7 +62074,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -61982,7 +62108,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62012,7 +62138,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62042,7 +62168,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62072,7 +62198,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62102,7 +62228,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62132,7 +62258,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62166,7 +62292,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62196,7 +62322,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62226,7 +62352,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62256,7 +62382,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62285,7 +62411,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62314,7 +62440,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62344,7 +62470,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62378,7 +62504,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62412,7 +62538,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62442,7 +62568,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62476,7 +62602,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62506,7 +62632,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62536,7 +62662,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62566,7 +62692,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62596,7 +62722,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62630,7 +62756,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62664,7 +62790,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62694,7 +62820,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62728,7 +62854,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62762,7 +62888,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62796,7 +62922,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62826,7 +62952,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62856,7 +62982,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62885,7 +63011,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62919,7 +63045,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62949,7 +63075,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -62979,7 +63105,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63009,7 +63135,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63043,7 +63169,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63073,7 +63199,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63103,7 +63229,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63137,7 +63263,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63171,7 +63297,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63201,7 +63327,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63235,7 +63361,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63265,7 +63391,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63294,7 +63420,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63323,7 +63449,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63352,7 +63478,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63381,7 +63507,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63411,7 +63537,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63441,7 +63567,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63471,7 +63597,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63501,7 +63627,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63535,7 +63661,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63568,7 +63694,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63598,7 +63724,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63628,7 +63754,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63658,7 +63784,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63692,7 +63818,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63726,7 +63852,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63756,7 +63882,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63786,7 +63912,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63816,7 +63942,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63846,7 +63972,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63876,7 +64002,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63909,7 +64035,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63939,7 +64065,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -63969,7 +64095,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64002,7 +64128,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64036,7 +64162,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64066,7 +64192,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64096,7 +64222,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64126,7 +64252,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64156,7 +64282,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64186,7 +64312,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64219,7 +64345,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64248,7 +64374,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64278,7 +64404,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64308,7 +64434,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64338,7 +64464,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64372,7 +64498,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64402,7 +64528,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64432,7 +64558,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64462,7 +64588,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64496,7 +64622,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64530,7 +64656,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64559,7 +64685,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64589,7 +64715,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64623,7 +64749,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64653,7 +64779,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64682,7 +64808,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64712,7 +64838,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64745,7 +64871,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64775,7 +64901,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64805,7 +64931,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64835,7 +64961,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64865,7 +64991,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64895,7 +65021,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64925,7 +65051,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64955,7 +65081,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -64985,7 +65111,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65015,7 +65141,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65045,7 +65171,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65075,7 +65201,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65105,7 +65231,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65135,7 +65261,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65165,7 +65291,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65195,7 +65321,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65225,7 +65351,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65259,7 +65385,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65289,7 +65415,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65323,7 +65449,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65357,7 +65483,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65391,7 +65517,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65421,7 +65547,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65451,7 +65577,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65481,7 +65607,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65511,7 +65637,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65545,7 +65671,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65579,7 +65705,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65609,7 +65735,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65639,7 +65765,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65672,7 +65798,7 @@
 "methods": [
 "unspsc51"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65706,7 +65832,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65736,7 +65862,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65766,7 +65892,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65796,7 +65922,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65826,7 +65952,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65856,7 +65982,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65886,7 +66012,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65916,7 +66042,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65946,7 +66072,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -65976,7 +66102,7 @@
 "unspsc51",
 "dosageForm"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -66005,10 +66131,10 @@
 "id": "50171901"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 164,
+"support": 195,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -66039,7 +66165,7 @@
 "id": "93131608"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 25,
@@ -66073,10 +66199,10 @@
 "id": "50101634"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9634,
-"support": 82,
+"confidence": 0.9663,
+"support": 89,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -66128,7 +66254,7 @@
 "id": "51142153"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 432,
@@ -66140,7 +66266,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -66395,7 +66521,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -66478,7 +66604,7 @@
 "id": "44122001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -66717,7 +66843,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -66863,7 +66989,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -67039,7 +67165,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -67131,7 +67257,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -67273,7 +67399,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -67566,10 +67692,10 @@
 "id": "51151908"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 456,
+"support": 457,
 "method": "dictionary",
 "originalId": "0"
 },
@@ -67578,7 +67704,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -67699,10 +67825,10 @@
 "id": "31201616"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8235,
-"support": 17,
+"confidence": 0.8333,
+"support": 18,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -67804,7 +67930,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -67942,7 +68068,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -68042,10 +68168,10 @@
 "id": "12141901"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 14,
+"support": 16,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -68118,7 +68244,7 @@
 "id": "51142001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 48,
@@ -68130,7 +68256,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -68163,10 +68289,10 @@
 "id": "40170000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
-"confidence": 0.8462,
-"support": 13,
+"confidence": 0.8571,
+"support": 14,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -68218,7 +68344,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -68331,10 +68457,10 @@
 "id": "41116004"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9118,
-"support": 703,
+"confidence": 0.9124,
+"support": 708,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -68386,7 +68512,7 @@
 "id": "51111506"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -68398,7 +68524,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -68611,7 +68737,7 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 63,
@@ -68645,7 +68771,7 @@
 "id": "82121504"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -68976,7 +69102,7 @@
 "id": "51131901"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.989,
 "support": 181,
@@ -68988,7 +69114,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -69176,7 +69302,7 @@
 "id": "83111603"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -69256,7 +69382,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -69402,7 +69528,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -69477,7 +69603,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -69531,10 +69657,10 @@
 "id": "51121730"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 426,
+"support": 428,
 "method": "dictionary",
 "originalId": "0"
 },
@@ -69543,7 +69669,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -69576,10 +69702,10 @@
 "id": "51141920"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9955,
-"support": 444,
+"support": 445,
 "method": "dictionary",
 "originalId": "0"
 },
@@ -69588,7 +69714,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -69667,7 +69793,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 5,
@@ -69679,7 +69805,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -69842,7 +69968,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -69871,7 +69997,7 @@
 "id": "53102403"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -70018,7 +70144,7 @@
 "id": "51000000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 2,
 "confidence": 1.0,
 "support": 4,
@@ -70030,7 +70156,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -70084,10 +70210,10 @@
 "id": "52151802"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9726,
-"support": 146,
+"confidence": 0.973,
+"support": 148,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -70181,10 +70307,10 @@
 "id": "52161520"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 98,
+"support": 105,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -70361,10 +70487,10 @@
 "id": "26100000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
-"confidence": 0.8936,
-"support": 47,
+"confidence": 0.88,
+"support": 50,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -70550,10 +70676,10 @@
 "id": "31201500"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 6,
-"confidence": 0.9966,
-"support": 295,
+"confidence": 0.9967,
+"support": 302,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -70626,10 +70752,10 @@
 "id": "50221101"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.8934,
-"support": 591,
+"confidence": 0.8921,
+"support": 621,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -70685,10 +70811,10 @@
 "id": "50101538"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.846,
-"support": 1052,
+"confidence": 0.8543,
+"support": 1139,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -70744,7 +70870,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -70788,7 +70914,20 @@
 "id": "0"
 }
 },
-"esperado": {}
+"esperado": {
+"classification": {
+"scheme": "UNSPSC",
+"id": "48101716"
+},
+"classificationInferred": {
+"version": "unspsc-v2",
+"level": 8,
+"confidence": 1.0,
+"support": 1,
+"method": "dictionary",
+"originalId": "0"
+}
+}
 },
 {
 "item": {
@@ -70819,10 +70958,10 @@
 "id": "42321505"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 4,
+"support": 5,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -70962,7 +71101,7 @@
 "methods": [
 "text"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -71125,7 +71264,7 @@
 "id": "43231512"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 3,
@@ -71419,7 +71558,7 @@
 "id": "80111613"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -71468,20 +71607,7 @@
 "id": "0"
 }
 },
-"esperado": {
-"classification": {
-"scheme": "UNSPSC",
-"id": "31160000"
-},
-"classificationInferred": {
-"version": "unspsc-v1",
-"level": 4,
-"confidence": 0.8026,
-"support": 76,
-"method": "dictionary",
-"originalId": "0"
-}
-}
+"esperado": {}
 },
 {
 "item": {
@@ -71554,7 +71680,7 @@
 "id": "71131312"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -71609,10 +71735,10 @@
 "id": "50131701"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9092,
-"support": 2841,
+"confidence": 0.9104,
+"support": 2968,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -71685,7 +71811,7 @@
 "id": "51140000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
 "confidence": 1.0,
 "support": 2,
@@ -71697,7 +71823,7 @@
 "methods": [
 "dictionary"
 ],
-"version": "unspsc-v1"
+"version": "unspsc-v2"
 }
 }
 },
@@ -71726,10 +71852,10 @@
 "id": "14111704"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
-"confidence": 0.9982,
-"support": 570,
+"confidence": 0.9966,
+"support": 584,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -71894,10 +72020,10 @@
 "id": "42292101"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
-"support": 175,
+"support": 177,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -72112,7 +72238,7 @@
 "id": "72141001"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -72146,7 +72272,7 @@
 "id": "92101501"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 0.9333,
 "support": 15,
@@ -72201,10 +72327,10 @@
 "id": "72140000"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 4,
-"confidence": 0.8947,
-"support": 57,
+"confidence": 0.8358,
+"support": 67,
 "method": "dictionary",
 "originalId": "0"
 }
@@ -72489,7 +72615,7 @@
 "id": "43211513"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
@@ -72502,7 +72628,7 @@
 "id": "43211513"
 },
 "classificationInferred": {
-"version": "unspsc-v1",
+"version": "unspsc-v2",
 "level": 8,
 "confidence": 1.0,
 "support": 1,
