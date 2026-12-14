@@ -1,0 +1,5126 @@
+{
+  "1510": {
+    "desc_igss": "ALCOHOL ETILICO DESNATURALIZADO 88° GL, FRASCO 500 ml",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "1512": {
+    "desc_igss": "PERÓXIDO DE HIDRÓGENO, SOLUCIÓN AL 3%, FRASCO 500 ml.",
+    "unspsc": "12352120",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "1524": {
+    "desc_igss": "TINTURA DE BENJUÍ, SOLUCIÓN 10%, FRASCO 60 ml.",
+    "unspsc": "31211706",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "1536": {
+    "desc_igss": "CLORHEXIDINA GLUCONATO (FÓRMULA 2), SOLUCIÓN 0.05%, GALÓN.",
+    "unspsc": "51102707",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "1551": {
+    "desc_igss": "GLUTARALDEHIDO SOLUCIÓN 2 - 3 %, GALÓN.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6000": {
+    "desc_igss": "AGUJA DESCARTABLE No. 21 G X1 ½\", TRIBISELADA Y SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS,",
+    "unspsc": "42142523",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6001": {
+    "desc_igss": "BATA QUIRÚRGICA IMPERMEABLE, EN TELA DE POLIPROPILENO TRILAMINAR, CON MANGAS REMATADAS CON PUÑOS ELÁSTICOS DE ALGODÓN AJUSTABLES A LA MUÑECA, CON FIJACIÓN AL CUELLO Y CINTURA, TALLA ÚNICA, ESTÉRIL, DESCARTABLE, EMPAQUE INDIVIDUAL",
+    "unspsc": "42131702",
+    "level": 8,
+    "conf": 1.0,
+    "support": 21
+  },
+  "6002": {
+    "desc_igss": "TRÓCAR PARA TÉCNICA DE HASSAN DE 5 - 12 mm, PARA VIDEOCIRUGÍA, CON REDUCIDOR UNIVERSAL INCORPORADO, PUNZÓN ROMO Y SISTEMA DESMONTABLE DE ANCLAJE, CON GRIP, AJUSTABLE Y CÁNULA DE 110 mm DE LARGO. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42290000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 19
+  },
+  "6007": {
+    "desc_igss": "AGUJA DESCARTABLE NO. 23 GX1\", TRIBISELADA Y SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS",
+    "unspsc": "42142523",
+    "level": 8,
+    "conf": 0.8,
+    "support": 5
+  },
+  "6011": {
+    "desc_igss": "GELATINA HIDROSOLUBLE DE CONTACTO PARA ULTRASONOGRAMA, CON DOSIFICADOR INCORPORADO ENVASE DE 500 A 1000 ml.",
+    "unspsc": "42201708",
+    "level": 8,
+    "conf": 0.875,
+    "support": 8
+  },
+  "6018": {
+    "desc_igss": "ALGODÓN ABSORBENTE 100% PURO, ROLLO DE 1 Lb, SIN BLANCO ÓPTICO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.8571,
+    "support": 7
+  },
+  "6020": {
+    "desc_igss": "CATÉTER CENTRAL PERCUTÁNEO DE INSERCIÓN PERIFÉRICA, DE POLIURETANO HIDROFÍLICO UN LUMEN No. 1.9 FR DE 40 A 70 cm DE LARGO, DESCARTABLE EN EMPAQUE INDIVIDUAL, ESTÉRIL Y LIBRE DE PIRÓGENOS, MATERIAL RADIOPACO, CON DILATADOR Y GUÍA HIDROFÍLICA, CON DISPOSITIVO PARA FIJACIÓN A PIEL",
+    "unspsc": "42221503",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6022": {
+    "desc_igss": "DEPRESOR DE LENGUA, DE MADERA PULIDA LIBRE DE ASTILLAS, DE 6\", BOLSA / CAJA DE 100 UNIDADES.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6044": {
+    "desc_igss": "TUBO DE CLORURO DE POLIVINILO CON TRÓCAR PARA TORACOSTOMÍA, No. 10, CON EXTREMO ABIERTO Y AGUJEROS LATERALES, LÍNEA CENTINELA CALIBRADA, RADIOPACA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6045": {
+    "desc_igss": "TUBO DE CLORURO DE POLIVINILO CON TRÓCAR PARA TORACOSTOMÍA, No. 12 FR, CON EXTREMO ABIERTO Y AGUJEROS LATERALES, LÍNEA CENTINELA CALIBRADA, RADIOPACA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "32141016",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6053": {
+    "desc_igss": "RECARGA PARA ENGRAPADORA LÍNEAL CORTANTE DE 75- 80 mm, CON CUCHILLA PROPIA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312012",
+    "level": 0,
+    "conf": 0.0,
+    "support": 12
+  },
+  "6055": {
+    "desc_igss": "CATÉTER INTRAVENOSO No. 24G X 1/2\" CON AGUJA SILICONIZADA Y CÁMARA DE FLUJO TRANSPARENTE, DE TEFLÓN O POLIURETANO, ACOPLE TIPO LUER LOCK, CONTENIDO EN FUNDA PROTECTORA, CÁMARA DE REFLUJO QUE PERMITE APOYO Y MANIPULACIÓN, TAPÓN OBTURADOR NO HERMÉTICO MATERIAL RADIOPACO, LIBRE DE PIRÓGENOS, EMPAQUE INDIVIDUAL,ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42221504",
+    "level": 8,
+    "conf": 0.8333,
+    "support": 6
+  },
+  "6066": {
+    "desc_igss": "CATÉTER INTRAVENOSO No. 16G X 1 3/4\" A 2\" CON AGUJA SILICONIZADA Y CÁMARA DE FLUJO TRANSPARENTE, DE TEFLÓN O POLIURETANO, ACOPLE TIPO LUER LOCK, CONTENIDO EN FUNDA PROTECTORA, CÁMARA DE REFLUJO QUE PERMITE APOYO Y MANIPULACIÓN, TAPÓN OBTURADOR NO HERMÉTICO MATERIAL RADIOPACO DESCARTABLE ESTÉRIL EN EMPAQUE INDIVIDUAL LIBRE DE PIRÓGENOS.",
+    "unspsc": "42221500",
+    "level": 6,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6068": {
+    "desc_igss": "VENDAJE SINTÉTICO DE FIBRA DE VIDRIO O PLÁSTICO DE 5-6\" DE ANCHO X 4-5 yd DE LARGO, EMPAQUE INDIVIDUAL .",
+    "unspsc": "42311505",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6072": {
+    "desc_igss": "COMPRESA DE GASA 12\" X 12\" CUATRO CAPAS REFORZADAS A LO LARGO Y ANCHO, SIN BLANCO ÓPTICO, SIN RESINA, SIN ALMIDÓN, ESTÉRIL, DESCARTABLE, BLANQUEADO A BASE DE H2O2 AL 50%, 100% DE ALGODÓN, CON FILAMENTO RADIOPACO INCORPORADO, ASA DE ALGODÓN REFORZADA.",
+    "unspsc": "42291607",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6080": {
+    "desc_igss": "ESPARADRAPO DE SEDA IMPERMEABLE EN ROLLO DE 2\" X 10 Yd. HIPOALERGÉNICO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6082": {
+    "desc_igss": "ESPARADRAPO DE SEDA IMPERMEABLE , ROLLO DE 3\" X 10 Yd. HIPOALERGÉNICO.",
+    "unspsc": "42310000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6089": {
+    "desc_igss": "MICRONEBULIZADOR CON MICRONIZACIÓN DE 1 A 4 MICRAS, UTILIZABLE EN DISTINTOS ÁNGULOS, CON MASCARILLA Y TUBO CONECTOR UNIVERSAL, PARA USO NEONATAL",
+    "unspsc": "42271802",
+    "level": 0,
+    "conf": 0.0,
+    "support": 6
+  },
+  "6092": {
+    "desc_igss": "EQUIPO PARA VENOCLISIS VENTILADO, CON AGUJA DE 21G X 1 1/2\" O 22G X 1 1/2\", O SIN AGUJA,CON CÁMARA DE GOTEO TRANSPARENTE DE 20 GOTAS/ml, TUBO FLEXIBLE CON CONECTOR MACHO (LUER SLIP) PARA CATÉTER Y REGULADOR DE FLUJO, LONGITUD MÍNIMA DE 190 cm. EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS,",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 0.8,
+    "support": 5
+  },
+  "6095": {
+    "desc_igss": "ESPARADRAPO DE SEDA IMPERMEABLE ROLLO DE 1\" X 10 Yd. HIPOALERGÉNICO.",
+    "unspsc": "42310000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6096": {
+    "desc_igss": "ESPONJA HEMOSTÁTICA, ESTÉRIL, ABSORBIBLE, DE COLÁGENA, DE 5 X 8 cm DOBLE EMPAQUE, INDIVIDUAL, DESCARTABLE",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6112": {
+    "desc_igss": "MASCARILLA QUIRÚRGICA DESCARTABLE, DE TRES CAPAS, CON FILTRO ANTICONTAMINANTE INCORPORADO, CINTAS DE AMARRE, COLOR CELESTE, CAJA DE 50 A 100 UNIDADES",
+    "unspsc": "46182002",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "6114": {
+    "desc_igss": "GASA QUIRÚRGICA GRADO MÉDICO, SIN ALMIDONES, SIN BLANCO ÓPTICO, BLANQUEADO A BASE DE H202 AL 50%, 100% ALGODÓN, TEJIDO PLANO, TIPO V, TRAMA DE 16 A 20, URDIMBRE DE 20 A 24, PESO DE 22.5 A 28.8 G/m2, PIEZA DOBLADA EN FORMA DE ABANICO 36\" X 100 Yd.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6115": {
+    "desc_igss": "JERINGA TRANSPARENTE PARA PERFUSOR, DE 20 O 50 ml, CON LÍNEA INFUSORA TRANSPARENTE INCLUIDA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42142600",
+    "level": 6,
+    "conf": 1.0,
+    "support": 9
+  },
+  "6117": {
+    "desc_igss": "GUANTES QUIRÚRGICOS DE LÁTEX No. 6, ESTÉRIL DESCARTABLE, EMPAQUE DOBLE, CON TALCO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "6118": {
+    "desc_igss": "GUANTES QUIRÚRGICOS DE LÁTEX No. 6 1/2, ESTÉRIL DESCARTABLE, EMPAQUE DOBLE, CON TALCO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6119": {
+    "desc_igss": "GUANTES QUIRÚRGICOS DE LÁTEX No. 7, ESTÉRIL DESCARTABLE, EMPAQUE DOBLE, CON TALCO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6120": {
+    "desc_igss": "GUANTES QUIRÚRGICOS DE LÁTEX No. 7 1/2, ESTÉRIL DESCARTABLE, EMPAQUE DOBLE, CON TALCO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6121": {
+    "desc_igss": "GUANTES QUIRÚRGICOS DE LÁTEX No. 8, ESTÉRIL DESCARTABLE, EMPAQUE DOBLE, CON TALCO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6123": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No 6, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271900",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6126": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 8, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "42271902",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "6127": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 6.5, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "42271900",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6142": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 3.5 CON ESCALA DE cm EN cm, SIN BALÓN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "32141016",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6145": {
+    "desc_igss": "GORRO DESCARTABLE PARA DAMA, IMPERMEABLE, CON BORDE DE ELÁSTICO, TAMAÑO ESTÁNDAR, EMPAQUE CAJA DE 100 HASTA 300 UNIDADES",
+    "unspsc": "42131600",
+    "level": 6,
+    "conf": 0.8,
+    "support": 5
+  },
+  "6146": {
+    "desc_igss": "HISOPO DE MADERA 6\" Ó 15 cm CON PUNTA DE ALGODÓN, NO ESTÉRIL, BOLSA / CAJA 100 UNIDADES",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6147": {
+    "desc_igss": "HOJA DE BISTURÍ No. 10, DE ACERO INOXIDABLE, ESTÉRIL POR RADIACIÓN GAMMA, APIRÓGENA, EMPAQUE LAMINADO, INDIVIDUAL",
+    "unspsc": "42291613",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6148": {
+    "desc_igss": "HOJA DE BISTURÍ No. 20, DE ACERO INOXIDABLE, ESTÉRIL POR RADIACIÓN GAMMA, APIRÓGENA, EMPAQUE LAMINADO, INDIVIDUAL",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6149": {
+    "desc_igss": "HOJA DE BISTURÍ No. 12, DE ACERO INOXIDABLE, ESTÉRIL POR RADIACIÓN GAMMA, APIRÓGENA, EMPAQUE LAMINADO, INDIVIDUAL",
+    "unspsc": "42291613",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6150": {
+    "desc_igss": "HOJA DE BISTURÍ No. 15, DE ACERO INOXIDABLE, ESTÉRIL POR RADIACIÓN GAMMA, APIRÓGENA, EMPAQUE LAMINADO, INDIVIDUAL",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6151": {
+    "desc_igss": "HOJA DE BISTURÍ No. 21, DE ACERO INOXIDABLE, ESTÉRIL POR RADIACIÓN GAMMA, APIRÓGENA, EMPAQUE LAMINADO, INDIVIDUAL",
+    "unspsc": "42291613",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6157": {
+    "desc_igss": "JERINGA DESCARTABLE PARA INSULINA, 1 ml. CON ESCALA 100 UNIDADES, EMPAQUE INDIVIDUAL, ESTÉRIL, CON ÉMBOLO DE HULE, LIBRE DE PIRÓGENOS, 3 PIEZAS, CON AGUJA INCORPORADA No. 29 G X 1/2\" Ó 30 G X 1/2\", TRIBISELADA, Y SILICONIZADA",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "6159": {
+    "desc_igss": "MASCARILLA QUIRÚRGICA DESCARTABLE, ANTIFLUIDOS DE CUATRO CAPAS, CON VISOR INCORPORADO, CINTAS DE AMARRE, COLOR NARANJA, CAJA DE 25 HASTA 50 UNIDADES",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6160": {
+    "desc_igss": "JERINGA DESCARTABLE 3 ml. CON ACOPLE LUER LOCK, EMPAQUE INDIVIDUAL, ESTÉRIL, CON ÉMBOLO DE HULE, CON ESCALA, LIBRE DE PIRÓGENOS, 3 PIEZAS, CON AGUJA No. 22G X 1 1/2\" Ó 24G X 1 1/2\", TRIBISELADA Y SILICONIZADA",
+    "unspsc": "42142600",
+    "level": 6,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6161": {
+    "desc_igss": "JERINGA DESCARTABLE 5 ml. CON ACOPLE LUER LOCK, EMPAQUE INDIVIDUAL, ESTÉRIL, CON ÉMBOLO DE HULE, CON ESCALA, LIBRE DE PIRÓGENOS, 3 PIEZAS, CON AGUJA NO. 21G X 1 1/2\" Ó 22G X 1 1/2\", TRIBISELADA Y SILICONIZADA,",
+    "unspsc": "51142106",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "6162": {
+    "desc_igss": "JERINGA DESCARTABLE 10 ml., CON ACOPLE LUER LOCK, EMPAQUE INDIVIDUAL, ESTÉRIL, CON ESCALA, LIBRE DE PIRÓGENOS, 3 PIEZAS, CON AGUJA NO. 21G X 1 1/2\" Ó 22G X 1 1/2\", TRIBISELADA Y SILICONIZADA",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6173": {
+    "desc_igss": "MEDIA ELÁSTICA DE COMPRESIÓN GRADUADA, 20-30 mmHG, TAMAÑO GRANDE PARA EMBARAZADA, TIPO PANTY.",
+    "unspsc": "53102403",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6174": {
+    "desc_igss": "ESPARADRAPO MICROPOROSO SINTÉTICO, ROLLO DE 1\" X 10 Yd. HIPOALERGÉNICO. LIBRE DE LÁTEX",
+    "unspsc": "42310000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6175": {
+    "desc_igss": "ESPARADRAPO MICROPOROSO SINTÉTICO, ROLLO DE ½\" X 10 Yd. HIPOALERGÉNICO. LIBRE DE LÁTEX",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6176": {
+    "desc_igss": "ESPARADRAPO MICROPOROSO SINTÉTICO , ROLLO DE 2\" X 10 yd. HIPOALERGÉNICO. LIBRE DE LÁTEX",
+    "unspsc": "42310000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6177": {
+    "desc_igss": "ESPARADRAPO MICROPOROSO SINTÉTICO, ROLLO DE 3\" X 10 yd. HIPOALERGÉNICO. LIBRE DE LÁTEX",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6180": {
+    "desc_igss": "CÁNULA DE MAYO PARA ADULTO TIPO GUEDEL No. 8 ( 80mm), DE CLORURO DE POLIVINILO, LIBRE DE LÁTEX, CON REFUERZO EN ÁREA DE MORDIDA PARA EVITAR OCLUSIÓN DE VÍA AÉREA, BORDE REDONDEADO ATRAUMATICO, NO ESTÉRIL, DESCARTABLE",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6181": {
+    "desc_igss": "URINAL DE 1.5 - 2 L. DE CAPACIDAD, DE POLIETILENO DE ALTA DENSIDAD O POLIPROPILENO",
+    "unspsc": "56101809",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6201": {
+    "desc_igss": "APLICADOR DE CLIP ENDOSCÓPICO DE 10 mm, TAMAÑO m/l, CON ROTACIÓN DE 360 GRADOS, CONTENIENDO 16-22 CLIPS DE TITANIO, DESCARTABLE, EMPAQUE INDIVIDUAL, ESTÉRIL",
+    "unspsc": "42000000",
+    "level": 0,
+    "conf": 0.0,
+    "support": 14
+  },
+  "6226": {
+    "desc_igss": "RODILLERA ELÁSTICA ALGODÓN Ó POLIÉSTER CON FILAMENTO DE LÁTEX, CON ORILLA REFORZADA, TAMAÑO PEQUEÑO, EMPAQUE INDIVIDUAL.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6227": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA NO. 4.5 FR, PEDIÁTRICA: CÁNULA EXTERNA SIN BALÓN, CON CINTA DE FIJACIÓN AL CUELLO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42221512",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6236": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 10 FR. CON BALÓN DE 5 -15 cc Y 40 cm LARGO DOS VÍAS, DOS AGUJEROS OPUESTOS , EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6237": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 16 FR. CON BALÓN DE 5 -15 cc Y 40 cm LARGO DOS VÍAS, DOS AGUJEROS OPUESTOS , EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6238": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 18 FR. CON BALÓN DE 5 -15 cc Y 40 cm LARGO DOS VÍAS, DOS AGUJEROS OPUESTOS , EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42142711",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6239": {
+    "desc_igss": "SONDA LEVIN NASOGÁSTRICA DE PVC TRANSPARENTE, No. 14 FR, GRADUADA, DE 48 A 50\" DE LARGO, CON AGUJEROS LATERALES DISTALES, LÍNEA CENTINELA RADIOPACA, PUNTA ATRAUMÁTICA, DESCARTABLE, CONECTOR CONICO INTEGRADO. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.,",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 0.8333,
+    "support": 6
+  },
+  "6240": {
+    "desc_igss": "SONDA LEVIN NASOGÁSTRICA DE PVC TRANSPARENTE, No. 18 FR, GRADUADA, DE 48 A 50\" DE LARGO, CON AGUJEROS LATERALES DISTALES, LÍNEA CENTINELA RADIOPACA, PUNTA ATRAUMÁTICA, DESCARTABLE, CONECTOR CONICO INTEGRADO. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.,",
+    "unspsc": "42231701",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "6241": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN NO. 14 FR. CON BALÓN DE 5-15 cc Y 40 cm LARGO DOS VÍAS, DOS AGUJEROS OPUESTOS , EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6242": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN NO. 22FR. CON BALÓN DE 5-15 cc Y 40 cm LARGO DE DOS VÍAS, DOS AGUJEROS OPUESTOS, EMPAQUE DOBLE, DESCARTABLE, ESTÉRIL.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6243": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 30 FR. CON BALÓN DE 30-50 cc, DOS VÍAS PARA IRRIGACIÓN CONTÍNUA. DESCARTABLE, ESTÉRIL, EMPAQUE DOBLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6246": {
+    "desc_igss": "SONDA LEVIN NASOGÁSTRICA DE PVC TRANSPARENTE, NO. 12 FR, GRADUADA, DE 48 A 50\" DE LARGO, CON AGUJEROS LATERALES DISTALES, LÍNEA CENTINELA RADIOPACA, PUNTA ATRAUMÁTICA, DESCARTABLE, CONECTOR CONICO INTEGRADO. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.,",
+    "unspsc": "42000000",
+    "level": 0,
+    "conf": 0.0,
+    "support": 21
+  },
+  "6247": {
+    "desc_igss": "SONDA LEVIN NASOGÁSTRICA DE PVC TRANSPARENTE NO. 16 FR, GRADUADA, DE 48 A 50\" DE LARGO, CON AGUJEROS LATERALES DISTALES, LÍNEA CENTINELA RADIOPACA, PUNTA ATRAUMÁTICA, DESCARTABLE, CONECTOR CÓNICO INTEGRADO. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.,",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "6249": {
+    "desc_igss": "SONDA NELATON No. 14, DE POLIVINILO, 40cm DE LARGO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6283": {
+    "desc_igss": "TERMÓMETRO CLÍNICO ORAL, ESCALA EN GRADOS CENTÍGRADOS, EMPAQUE PROTECTOR INDIVIDUAL",
+    "unspsc": "42182200",
+    "level": 6,
+    "conf": 0.9286,
+    "support": 14
+  },
+  "6305": {
+    "desc_igss": "VENDA DE GASA DE 2\" X 10 yd CON BORDES REDOBLADOS NO ESTÉRIL 100% ALGODÓN, SIN ALMIDON, NO BLANCO ÓPTICO, BLANQUEADO A BASE DE H2O2 AL 50%, TEJIDO 24 X 20 , TIPO 5, PESO 22.5 - 28.8. X G/M2.",
+    "unspsc": "42311500",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6308": {
+    "desc_igss": "VENDA ELÁSTICA DE 2\" X 5 yd, DE ALGODÓN O POLIÉSTER, CON FILAMENTO DE LÁTEX, GANCHOS METÁLICOS PARA FIJACIÓN, NO EMPAQUE INDIVIDUAL, ESTÉRIL",
+    "unspsc": "42311505",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6310": {
+    "desc_igss": "VENDA ELÁSTICA DE 4\" X 5 yd, DE ALGODÓN O POLIÉSTER, CON FILAMENTO DE LÁTEX, GANCHOS METÁLICOS PARA FIJACIÓN, NO EMPAQUE INDIVIDUAL, ESTÉRIL",
+    "unspsc": "42311500",
+    "level": 6,
+    "conf": 1.0,
+    "support": 4
+  },
+  "6313": {
+    "desc_igss": "VENDA DE YESO DE 2\" X 3 yd, DE FRAGUADO RÁPIDO. VENDAS CUBIERTAS UNIFORMEMENTE POR CAPAS POROSAS DE YESO CALCINADO.(CaSO4 1/2 H20) EMPAQUE INDIVIDUAL, HERMÉTICO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6316": {
+    "desc_igss": "TERMÓMETRO CLÍNICO RECTAL, ESCALA EN GRADOS CENTÍGRADOS, EMPAQUE PROTECTOR INDIVIDUAL",
+    "unspsc": "42182200",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6325": {
+    "desc_igss": "HOJA DE BISTURÍ No. 11, DE ACERO INOXIDABLE, ESTÉRIL POR RADIACIÓN GAMMA, APIRÓGENA, EMPAQUE LAMINADO, INDIVIDUAL",
+    "unspsc": "42291613",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6336": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 24FR. CON BALÓN DE 5-15 cc Y 40 cm LARGO DE DOS VÍAS, DOS AGUJEROS OPUESTOS, EMPAQUE DOBLE, DESCARTABLE, ESTÉRIL.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6345": {
+    "desc_igss": "BOLSA TRANSPARENTE PARA ALIMENTACIÓN PARENTERAL EVA (ETIL-VINIL-ACETATO), CAPACIDAD 2,000 A 3,000 ml, ESCALA GRADUADA DE VOLUMEN, CON MECANISMO LUMINO PROTECTOR , UNI O BICAMERAL, DESCARTABLE, USO MANUAL. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE..",
+    "unspsc": "42281916",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "6346": {
+    "desc_igss": "TINCIÓN DE JONES",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.9091,
+    "support": 11
+  },
+  "6359": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA No. 5 FR: CÁNULA EXTERNA CON BALÓN DE BAJA PRESIÓN, CON ENDOCÁNULA , CON CINTA DE FIJACIÓN AL CUELLO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42222202",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6361": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA No. 6 FR, : CÁNULA EXTERNA CON BALÓN DE BAJA PRESIÓN, CON ENDOCÁNULA , CON CINTA DE FIJACIÓN AL CUELLO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42222202",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6363": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA No. 8 FR, : CÁNULA EXTERNA CON BALÓN DE BAJA PRESIÓN, CON ENDOCÁNULA , CON CINTA DE FIJACIÓN AL CUELLO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 6
+  },
+  "6364": {
+    "desc_igss": "CÁNULA BINASAL PARA OXÍGENO, DE MATERIAL DE SILICÓN CON SOSTENEDOR INCORPORADO PARA ADULTO,EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42271709",
+    "level": 8,
+    "conf": 1.0,
+    "support": 5
+  },
+  "6365": {
+    "desc_igss": "CATÉTER INTRAVENOSO No. 24G X 3/4\" CON AGUJA SILICONIZADA Y CÁMARA DE FLUJO TRANSPARENTE, DE TEFLÓN O POLIURETANO, ACOPLE TIPO LUER LOCK, CONTENIDO EN FUNDA PROTECTORA, CÁMARA DE REFLUJO QUE PERMITE APOYO Y MANIPULACIÓN, TAPÓN OBTURADOR NO HERMÉTICO MATERIAL RADIOPACO, LIBRE DE PIRÓGENOS, EMPAQUE INDIVIDUAL,ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42221614",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6366": {
+    "desc_igss": "TUBO DE CLORURO DE POLIVINILO CON TRÓCAR PARA TORACOSTOMÍA, No. 14 FR. CON EXTREMO ABIERTO Y AGUJEROS LATERALES, LÍNEA CENTINELA CALIBRADA, RADIOPACA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42144101",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6368": {
+    "desc_igss": "SET DE CATÉTER URETERAL TIPO DOBLE \"J\" DE POLIURETANO ALIFÁTICO, No. 6 FR, DE 26 A 28 cm. DE LONGITUD, CON AGUJEROS EN LOS DOS EXTREMOS, RADIOPACO, CON GUÍA TEFLONADA FLEXIBLE DE 125 A 130 cm., CON INTRODUCTOR, CON SUTURA, CON 1 CLAMP, EMPAQUE INDIVIDUAL DOBLE, ESTÉRIL, LIBRE DE PIRÓGENOS.",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 0.8947,
+    "support": 19
+  },
+  "6370": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE TRIPLE LUMEN, DE POLIURETANO HIDROFÍLICO, PEDIÁTRICO, DE 20, 22, 22 G / 5FR DE 8 cm DE LONGITUD, CON GUÍA HIDROFÍLICA, RADIOPACO, CON DISPOSITIVO PARA FIJACIÓN A PIEL, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE. .",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6371": {
+    "desc_igss": "CATÉTER VASCULAR UMBILICAL NO 3.5 FR DE 14 A 16\", TRANSPARENTE, CON ESCALA EN cm A PARTIR DE 5 cm., RADIOPACO, DE TEFLÓN O POLIURETANO, CON PUNTA ROMA, AGUJEROS LATERALES, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6373": {
+    "desc_igss": "TUBO CONECTOR CORRUGADO PARA NEBULIZAR, DE CLORURO DE POLIVINILO, ATÓXICO, TRANSPARENTE, DE 2 m. DE LONGITUD MÍNIMA,",
+    "unspsc": "32151909",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6376": {
+    "desc_igss": "ELECTRODO PARA MONITOR DE SIGNOS VITALES, DESCARTABLE, PARA ADULTO, ADHESIVO DE TIPO MICROPOROSO, LIBRE DE LÁTEX.",
+    "unspsc": "42181702",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6378": {
+    "desc_igss": "ELECTRODO PARA MONITOR DE SIGNOS VITALES, DESCARTABLE, PARA NEONATO, ADHESIVO DE TIPO MICROPOROSO, LIBRE DE LÁTEX.",
+    "unspsc": "39121436",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6379": {
+    "desc_igss": "ELECTRODO PARA MONITOR DE SIGNOS VITALES, DESCARTABLE, PEDIÁTRICO, ADHESIVO DE TIPO MICROPOROSO, LIBRE DE LÁTEX.",
+    "unspsc": "39121436",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6383": {
+    "desc_igss": "BOLSA RECOLECTORA DE POLIETILENO REFORZADO, PARA CIRUGIA ENDOSCOPICA, PARA PUERTO DE 10 mm, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6393": {
+    "desc_igss": "ENGRAPADORA CIRCULAR DE 28 mm, CON YUNQUE FLEXIBLE, DESMONTABLE GRAPAS DE 4.8 mm. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312010",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6394": {
+    "desc_igss": "ENGRAPADORA CIRCULAR DE 31 - 33 mm, CON YUNQUE FLEXIBLE, DESMONTABLE GRAPAS DE 4.8 mm. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312010",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6397": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 26 FR CON BALÓN DE 5-15 cc Y 40 cm LARGO DE DOS VÍAS, DOS AGUJEROS OPUESTOS, EMPAQUE DOBLE, DESCARTABLE, ESTÉRIL.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6407": {
+    "desc_igss": "TIRAS REACTIVAS PARA DETERMINACIÓN DE GLICEMIA CAPILAR,FRASCO DE 50 UNIDADES.",
+    "unspsc": "41110000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 11
+  },
+  "6416": {
+    "desc_igss": "CATÉTER INTRAVENOSO No. 18G X 1 3/4\" A 2\" CON AGUJA SILICONIZADA Y CÁMARA DE FLUJO TRANSPARENTE, DE TEFLÓN O POLIURETANO, ACOPLE TIPO LUER LOCK, CONTENIDO EN FUNDA PROTECTORA, CÁMARA DE REFLUJO QUE PERMITE APOYO Y MANIPULACIÓN, TAPÓN OBTURADOR NO HERMÉTICO MATERIAL RADIOPACO, LIBRE DE PIRÓGENOS, EMPAQUE INDIVIDUAL,ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6418": {
+    "desc_igss": "CATÉTER VASCULAR UMBILICAL No. 5FR X DE 14 A 16\", TRANSPARENTE, CON ESCALA EN CENTÍm A PARTIR DE 5 cm., RADIOPACO, DE TEFLÓN O POLIURETANO, CON PUNTA ROMA, AGUJEROS LATERALES, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6429": {
+    "desc_igss": "SONDA NASOGÁSTRICA DE ALIMENTACION ENTERAL, No. 5 FR DE POLIURETANO, CON LÍNEA CENTINELA RADIOPACA, CON ESCALA DE DISTANCIA,EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 5
+  },
+  "6453": {
+    "desc_igss": "GUATA DE 100% ALGODÓN DE 2\" DE ANCHO X 4 A 6 Yd DE LARGO, TEXTURA SUAVE, SUPERFICIE LISA, GROSOR UNIFORME, DEBE ESTAR ESCRUPULOSAMENTE LIMPIA, LIBRE DE MATERIALES EXTRAÑOS Y/O DEFECTOS.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6454": {
+    "desc_igss": "GUATA DE 100% ALGODÓN DE 4\" DE ANCHO X 4 A 6 Yd DE LARGO, TEXTURA SUAVE, SUPERFICIE LISA, GROSOR UNIFORME, DEBE ESTAR ESCRUPULOSAMENTE LIMPIA, LIBRE DE MATERIALES EXTRAÑOS Y/O DEFECTOS.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6457": {
+    "desc_igss": "GUATA DE 100% ALGODÓN DE 6\" DE ANCHO X 4 A 6 Yd DE LARGO, TEXTURA SUAVE, SUPERFICIE LISA, GROSOR UNIFORME, DEBE ESTAR ESCRUPULOSAMENTE LIMPIA, LIBRE DE MATERIALES EXTRAÑOS Y/O DEFECTOS.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6481": {
+    "desc_igss": "GORRO DESCARTABLE PARA CABALLERO IMPERMEABLE, CON CINTAS DE AMARRE, TAMAÑO ESTÁNDAR, USO QUIRURGICO. EMPAQUE CAJA DE 50 A 100 UNIDADES",
+    "unspsc": "42131611",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "6484": {
+    "desc_igss": "PERILLA DE HULE NO. 2 PARA ASPIRACIÓN DE SECRECIONES DE RECIEN NACIDOS, CON VOLUMEN DE 25 A 30ml.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6485": {
+    "desc_igss": "CATÉTER URINARIO EXTERNO, AUTOADHERIBLE, LIBRE DE LÁTEX, DE SILICÓN, TAMAÑO PEQUEÑO, EMPAQUE INDIVIDUAL, ESTÉRIL.",
+    "unspsc": "42221506",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6501": {
+    "desc_igss": "HUMIDIFICADOR DE OXÍGENO, SISTEMA DE BURBUJA, CON FILTRO EN LÍNEA DE AGUA, ESCALA SEÑALIZADORA DE AGUA, Y ALARMA A DE 4 A 6 PSI., DESCARTABLE.",
+    "unspsc": "40101903",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "6583": {
+    "desc_igss": "CATÉTER INTRAVENOSO No. 14G X 1 3/4\" A 2\" CON AGUJA SILICONIZADA Y CÁMARA DE FLUJO TRANSPARENTE, DE TEFLÓN O POLIURETANO, ACOPLE TIPO LUER LOCK, CONTENIDO EN FUNDA PROTECTORA, CÁMARA DE REFLUJO QUE PERMITE APOYO Y MANIPULACIÓN, TAPÓN OBTURADOR NO HERMÉTICO MATERIAL RADIOPACO. EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42201838",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6584": {
+    "desc_igss": "CATÉTER INTRAVENOSO No. 20G X 1 1/4\" A 1 3/4\" CON AGUJA SILICONIZADA Y CÁMARA DE FLUJO TRANSPARENTE, DE TEFLÓN O POLIURETANO, ACOPLE TIPO LUER LOCK, CONTENIDO EN FUNDA PROTECTORA, CÁMARA DE REFLUJO QUE PERMITE APOYO Y MANIPULACIÓN, TAPÓN OBTURADOR NO HERMÉTICO MATERIAL RADIOPACO, LIBRE DE PIRÓGENOS, EMPAQUE INDIVIDUAL,ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42201838",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6588": {
+    "desc_igss": "MEDIA ELÁSTICA DE COMPRESIÓN GRADUADA 20-30 mmHG, TAMAÑO MEDIANO, HASTA EL MUSLO, CON BANDA DE SUJECIÓN ANTIDESLIZANTE EN EL EXTREMO",
+    "unspsc": "53102403",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6595": {
+    "desc_igss": "MEDIA ELÁSTICA DE COMPRESIÓN GRADUADA 20-30 mmHG TAMAÑO GRANDE HASTA EL MUSLO, CON BANDA DE SUJECIÓN ANTIDESLIZANTE EN EL EXTREMO",
+    "unspsc": "53102403",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6596": {
+    "desc_igss": "MEDIA ELÁSTICA DE COMPRESIÓN GRADUADA 30-40 mmHG TAMAÑO MEDIANO, HASTA EL MUSLO, CON BANDA DE SUJECIÓN ANTIDESLIZANTE EN EL EXTREMO",
+    "unspsc": "53102403",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6602": {
+    "desc_igss": "MEDIA ELÁSTICA DE COMPRESIÓN GRADUADA 30-40 mmHG TAMAÑO GRANDE, HASTA EL MUSLO, CON BANDA DE SUJECIÓN ANTIDESLIZANTE EN EL EXTREMO",
+    "unspsc": "53102403",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6609": {
+    "desc_igss": "BOLSA DE COLOSTOMÍA CON SELLO PROTECTOR DE OSTOMÍA, RECORTABLE DE 60 - 70 mm, DRENABLE, CON MECANISMO DE CIERRE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6612": {
+    "desc_igss": "APÓSITO DE MEMBRANA HIDROCOLOIDE, FINA/ULTRAFINA, DE 4\" X 4\", EMPAQUE INDIVIDUAL, ESTÉRIL",
+    "unspsc": "42311500",
+    "level": 6,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6624": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 12 FR. CON BALÓN DE 5-15 cc Y 40 cm LARGO DOS VÍAS, DOS AGUJEROS OPUESTOS , EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6637": {
+    "desc_igss": "BOLSA PARA RECOLECCIÓN URINARIA, PARA PIERNA DE PACIENTE, CIRCUITO CERRADO Y DRENAJE, VÁLVULA ANTIRREFLUJO, CON CAPACIDAD 600 Ó 750 ml, ESCALA GRADUADA Y BANDAS DE FIJACIÓN, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42142704",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6638": {
+    "desc_igss": "BOLSA PARA RECOLECCIÓN URINARIA PARA CAMA, CIRCUITO CERRADO Y DRENAJE, DISPOSITIVO DE CIERRE, VÁLVULA ANTIRREFLUJO, TUBO DE CONEXIÓN, ESCALA GRADUADA, CAPACIDAD DE 2,000 Ó 3,500 ml. DISPOSITIVO SUJETADOR PARA CAMA. EMPAQUE INDIVIDUAL , ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "6639": {
+    "desc_igss": "SONDA NASOGÁSTRICA DE ALIMENTACION ENTERAL, CON GUÍA, CON PUNTA DE TUNGSTENO, No.6 FR X 40 A 46\" , CON RECUBIERTA INTERNA LUBRICANTE DE HIDRÓMERO HIDROFÍLICO , DE POLIURETANO, CON LÍNEA CENTINELA RADIOPACA, CON ESCALA DE DISTANCIA,EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 0.918,
+    "support": 61
+  },
+  "6641": {
+    "desc_igss": "SONDA NASOGÁSTRICA DE ALIMENTACION ENTERAL, No. 8 FR DE POLIURETANO, CON LÍNEA CENTINELA RADIOPACA, CON ESCALA DE DISTANCIA,EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42231701",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6642": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 2-0, SIN AGUJA, HEBRAS MÚLTIPLES PARA LIGADURA (MÍNIMO 4 HEBRAS POR SOBRE). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6661": {
+    "desc_igss": "EXTRACTOR DE VESÍCULA, DE 5 mm, CON ROTACIÓN DE 360 GRADOS. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42291802",
+    "level": 0,
+    "conf": 0.0,
+    "support": 7
+  },
+  "6672": {
+    "desc_igss": "GEL LUBRICANTE HIDROSOLUBLE CON BACTERIOSTÁTICO, TUBO COLAPSABLE DE 110 A 125 g ESTÉRIL",
+    "unspsc": "12160000",
+    "level": 0,
+    "conf": 0.0,
+    "support": 27
+  },
+  "6673": {
+    "desc_igss": "PINZA GRASPER DE 5 mm, CON ROTACIÓN DE 360 GRADOS. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "27112116",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6674": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) NO. 3-0, SIN AGUJA, HEBRAS MÚLTIPLES PARA LIGADURA (MÍNIMO 4 HEBRAS POR SOBRE). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6735": {
+    "desc_igss": "VENDA DE YESO DE 2\" X DE 4 A 5 yd, DE FRAGUADO RAPIDO. VENDAS CUBIERTAS UNIFORMEMENTE POR CAPAS POROSAS DE YESO CALCINADO (CaSO4 1/2 H20). EMPAQUE INDIVIDUAL, HERMÉTICO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6772": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 1, SIN AGUJA, HEBRAS MÚLTIPLES PARA LIGADURA (MÍNIMO 4 HEBRAS POR SOBRE). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6843": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 0, SIN AGUJA, HEBRAS MÚLTIPLES PARA LIGADURA (MÍNIMO 4 HEBRAS POR SOBRE). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6858": {
+    "desc_igss": "SONDA DE PVC PARA ASPIRACIÓN No. 8 FR, CON VÁLVULA DE CONTROL, SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6859": {
+    "desc_igss": "SISTEMA DE VENOCLISIS PARA BOMBA DE INFUSION MACRO (CASSETTE). EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6895": {
+    "desc_igss": "GLUCONATO DE CLORHEXIDINA SOLUCIÓN CONCENTRADA AL 5%, GALÓN.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6902": {
+    "desc_igss": "CATÉTER INTRAVENOSO No. 22G X 1 A 1 1/4\" CON AGUJA SILICONIZADA Y CÁMARA DE FLUJO TRANSPARENTE, DE TEFLÓN O POLIURETANO, ACOPLE TIPO LUER LOCK, CONTENIDO EN FUNDA PROTECTORA, CÁMARA DE REFLUJO QUE PERMITE APOYO Y MANIPULACIÓN, TAPÓN OBTURADOR NO HERMÉTICO MATERIAL RADIOPACO, LIBRE DE PIRÓGENOS, EMPAQUE INDIVIDUAL,ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6909": {
+    "desc_igss": "MEDIA ELÁSTICA DE COMPRESIÓN GRADUADA 20-30 mmHG, TAMAÑO MEDIANA, HASTA LA RODILLA, CON BANDA DE SUJECIÓN ANTIDESLIZANTE EN EL EXTREMO,",
+    "unspsc": "53102403",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6910": {
+    "desc_igss": "MEDIA ELÁSTICA DE COMPRESIÓN GRADUADA 20-30 mmHG, TAMAÑO GRANDE, HASTA LA RODILLA, CON BANDA DE SUJECIÓN ANTIDESLIZANTE EN EL EXTREMO,",
+    "unspsc": "53102403",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6913": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 20FR. CON BALÓN DE 5-15 cc Y 40 cm LARGO DE DOS VÍAS, DOS AGUJEROS OPUESTOS, EMPAQUE DOBLE, DESCARTABLE, ESTÉRIL.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6915": {
+    "desc_igss": "GUANTE DESCARTABLE DE LÁTEX, NO ESTÉRIL, CON TALCO, CAJA DE 100 UNIDADES, MEDIANO",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6923": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE POLIURETANO HIDROFÍLICO DOBLE LUMEN No. 16 G / 7 FR DE 20 A 30 cm DE LARGO, MATERIAL RADIOPACO, CON DILATADOR Y GUÍA HIDROFÍLICA, CON DISPOSITIVO PARA FIJACIÓN A PIEL, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42221503",
+    "level": 8,
+    "conf": 0.9123,
+    "support": 57
+  },
+  "6929": {
+    "desc_igss": "JERINGA DESCARTABLE 1 ml., CON ACOPLE SLIP TIP/LUER LOCK, CON ÉMBOLO DE HULE, CON ESCALA MILIMÉTRICA, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, 3 PIEZAS, CON AGUJA No. 26 G Ó 27 G X 1/2\" , TRIBISELADA Y SILICONIZADA",
+    "unspsc": "42142609",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6932": {
+    "desc_igss": "SELLO DE HEPARINA, PARA CATÉTER, LIBRE DE PIRÓGENOS, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6933": {
+    "desc_igss": "SENSOR PARA OXIMETRÍA DE PULSO, TAMAÑO ADULTO, DESCARTABLE COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD. .",
+    "unspsc": "42181800",
+    "level": 0,
+    "conf": 0.0,
+    "support": 29
+  },
+  "6934": {
+    "desc_igss": "SENSOR PARA MEDICION DE SATURACIÓN DE OXÍGENO, NEONATAL, COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD. EMPAQUE INDIVIDUAL, DESCARTABLE",
+    "unspsc": "41111900",
+    "level": 0,
+    "conf": 0.0,
+    "support": 17
+  },
+  "6935": {
+    "desc_igss": "SENSOR PARA OXIMETRÍA DE PULSO, TAMAÑO PEDIÁTRICO, DESCARTABLE, COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD.",
+    "unspsc": "40161513",
+    "level": 0,
+    "conf": 0.0,
+    "support": 19
+  },
+  "6936": {
+    "desc_igss": "SONDA DE PVC PARA ASPIRACIÓN NO. 14 FR, CON VÁLVULA DE CONTROL, SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE..",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6937": {
+    "desc_igss": "SONDA DE PVC PARA ASPIRACIÓN NO. 16 FR, CON VÁLVULA DE CONTROL, SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE..",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6939": {
+    "desc_igss": "TRÓCAR 10 -11 mm, CON REDUCIDOR UNIVERSAL INCORPORADO (1 TRÓCAR Y 2 CAMISAS), CON VÁLVULAS DE SEGURIDAD, MATERIAL RADIOLUCENTE, EMPAQUE INDIVIDUAL ESTÉRIL, CON CUCHILLA LONGITUDINAL RETRÁCTIL, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6940": {
+    "desc_igss": "TRÓCAR 12 mm, CON REDUCIDOR UNIVERSAL INCORPORADO (1 TRÓCAR Y 2 CAMISAS) CON VÁLVULAS DE SEGURIDAD, MATERIAL RADIOLUCENTE, EMPAQUE INDIVIDUAL ESTÉRIL, CON CUCHILLA LONGITUDINAL RETRACTIL, DESCARTABLE.",
+    "unspsc": "42291620",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6946": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 2.5, CON ESCALA DE cm EN cm, SIN BALÓN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "32141016",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6947": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 3, CON ESCALA DE cm EN cm, SIN BALÓN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "32141016",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6948": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No 4.5, CON ESCALA DE cm EN cm, SIN BALÓN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "32141016",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6949": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 5, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271902",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6950": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC NO. 5.5, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271900",
+    "level": 6,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6951": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 6, CON ESCALA DE cm EN cm, SIN BALÓN, EMPAQUE INDIVIDUAL,CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271900",
+    "level": 6,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6952": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 7, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE,",
+    "unspsc": "42271902",
+    "level": 0,
+    "conf": 0.0,
+    "support": 2
+  },
+  "6953": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 7.5, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "42271900",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6957": {
+    "desc_igss": "RECARGA CON CUCHILLA PROPIA PARA ENGRAPADORA LÍNEAL CORTANTE DE 55 - 60 mm, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.875,
+    "support": 16
+  },
+  "6958": {
+    "desc_igss": "GUANTE DESCARTABLE DE LÁTEX, NO ESTÉRIL, CON TALCO, CAJA DE 100 UNIDADES, GRANDE",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6966": {
+    "desc_igss": "JERINGA DESCARTABLE 20 ml. SIN AGUJA, CON ACOPLE SLIP TIP, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, 2 PIEZAS",
+    "unspsc": "42142600",
+    "level": 6,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6967": {
+    "desc_igss": "JERINGA DESCARTABLE PARA GASOMETRÍA DE 2-3 ml. EMPACADO AL VACÌO CON HEPARINA O ANTICOAGULANTE Y SELLO DE HULE, EMPAQUE INDIVIDUAL, ESTÉRIL, CON ÉMBOLO DE HULE, CON ESCALA, LIBRE DE PIRÓGENOS, 3 PIEZAS, CON AGUJA NO. 23 G X 1\", TRIBISELADA Y SILICONIZADA",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 6
+  },
+  "6968": {
+    "desc_igss": "GUANTE DESCARTABLE DE LÁTEX, NO ESTÉRIL, CON TALCO, CAJA DE 100 UNIDADES, PEQUEÑO",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6975": {
+    "desc_igss": "MICRONEBULIZADOR CON MICRONIZACIÓN DE 1 A 4 MICRAS, UTILIZABLE EN DISTINTOS ÁNGULOS, CON MASCARILLA Y TUBO CONECTOR UNIVERSAL, PARA USO PEDIÁTRICO",
+    "unspsc": "42271802",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "6980": {
+    "desc_igss": "CÁNULA BINASAL PARA OXÍGENO, DE MATERIAL DE SILICÓN CON SOSTENEDOR INCORPORADO, PARA USO PEDIÁTRICO, EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6981": {
+    "desc_igss": "CÁNULA BINASAL DE CLORURO DE POLIVINILO O DE SILICÓN CON DISEÑO DE PUNTA DE NARIZ CURVADA Y QUE ASEGURE EL FLUJO DE AIRE SUAVE, TAMAÑO NEONATAL. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "6983": {
+    "desc_igss": "SET DE CIRCUITO DE TUBO CORRUGADO PARA VENTILADOR MECÁNICO PARA MODO CPAP NASAL QUE INCLUYA: SET COMPLETO DE CÁNULA BINASAL NASAL NEONATAL/ PEDIÁTRICA, CON SUJETADORES PARA CABEZA Y NARIZ EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "6985": {
+    "desc_igss": "SONDA DE PVC PARA ASPIRACIÓN No. 6 FR, CON VÁLVULA DE CONTROL, SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE..",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6991": {
+    "desc_igss": "DISECTOR CURVO DE 5 mm, CON ROTACIÓN DE 360 GRADOS. EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "42292701",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6999": {
+    "desc_igss": "ZAPATONES DE POLIPROPILENO PARA ÁREA QUIRÚRGICA IMPERMEABLES, CON BANDA ELÁSTICA, TALLA ÚNICA, DESCARTABLES, ANTIDESLIZANTES.",
+    "unspsc": "42241709",
+    "level": 0,
+    "conf": 0.0,
+    "support": 2
+  },
+  "7010": {
+    "desc_igss": "AGUJA DESCARTABLE No. 24G X 1\" TRIBISELADA Y SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7011": {
+    "desc_igss": "AGUJA DESCARTABLE NO. 25G X 5/8\" O 25G X 1\",TRIBISELADA, SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS.",
+    "unspsc": "42142609",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7013": {
+    "desc_igss": "CATÉTER ARTERIAL DE POLIPROPILENO NO. 22 (ADULTO), DE 3 A 5 cm DE LONGITUD, PARA MONITOREO DE PRESIÓN ARTERIAL INVASIVA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "7024": {
+    "desc_igss": "JERINGA DE ASEPTO DE PLÁSTICO. 60 ml, DESCARTABLE CON PERILLA, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, 2 PIEZAS",
+    "unspsc": "42142601",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7043": {
+    "desc_igss": "MINI COMPRESA QUIRÚRGICA DE ALGODÓN (COTONOIDE) DE 1 1/2\" X 1 1/2\" CON HILO GUÍA RADIOPACO, PAQUETE DE 10 A 12 UNIDADES, EMPAQUE DOBLE, ESTÉRIL.",
+    "unspsc": "42311518",
+    "level": 0,
+    "conf": 0.0,
+    "support": 2
+  },
+  "7048": {
+    "desc_igss": "APÓSITO DE MEMBRANA HIDROCOLOIDE, GRUESA, DE 4\" X 4\", EMPAQUE INDIVIDUAL, ESTÉRIL",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7051": {
+    "desc_igss": "GUANTE QUIRGUICO DE LÁTEX, REFORZADO PARA CIRUGIA ORTOPÉDICA No. 6 ½, ESTÉRIL DESCARTABLE, EMPAQUE DOBLE, CON/SIN TALCO",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "7054": {
+    "desc_igss": "GUANTE QUIRÚRGICO DE LÁTEX, REFORZADO PARA CIRUGIA ORTOPÉDICA No. 7, ESTÉRIL DESCARTABLE, EMPAQUE DOBLE, CON/SIN TALCO",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "7055": {
+    "desc_igss": "GUANTE QUIRÚRGICO DE LÁTEX, REFORZADO PARA CIRUGIA ORTOPÉDICA No. 7 ½, ESTÉRIL DESCARTABLE, EMPAQUE DOBLE, CON/SIN TALCO",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7056": {
+    "desc_igss": "GUANTE QUIRÚRGICO DE LÁTEX, REFORZADO PARA CIRUGIA ORTOPÉDICA No. 8, ESTÉRIL DESCARTABLE, EMPAQUE DOBLE, CON/SIN TALCO",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "7063": {
+    "desc_igss": "SISTEMA DE VENOCLISIS PARA BOMBA DE INFUSIÓN MACRO (CASSETTE) FOTOPROTEGIDO . EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42203606",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7078": {
+    "desc_igss": "EQUIPO PARA VENOCLISIS PEDIÁTRICO CON RESERVORIO DE 100 ml. CON ESCALA, CON MICROGOTERO DE 60 MICROGOTAS/ml, VENTILADO, TUBO FLEXIBLE CON CONECTOR MACHO PARA CATÉTER, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7092": {
+    "desc_igss": "CATÉTER CENTRAL PERCUTÁNEO DE INSERCIÓN PERIFÉRICA, DE POLIURETANO HIDROFÍLICO, NO. 7 FR. DE UN LUMEN, DE 40 - 70 cm DE LONGITUD, IMPREGNADO DE ANTISÉPTICO O BACTERICIDA. MATERIAL RADIOPACO, CON GUÍA HIDROFÍLICA, AGUJA, JERINGA , CON DISPOSITIVO DE FIJACIÓN A PIEL, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE. .",
+    "unspsc": "42221500",
+    "level": 6,
+    "conf": 0.8448,
+    "support": 58
+  },
+  "7103": {
+    "desc_igss": "TUBO DE CLORURO DE POLIVINILO CON TRÓCAR PARA TORACOSTOMÍA, NO. 16 FR, CON EXTREMO ABIERTO Y AGUJEROS LATERALES, LÍNEA CENTINELA CALbDA, RADIOPACA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "32141016",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7108": {
+    "desc_igss": "TUBO ENDOBRONQUIAL No. 35 GRADUADO, CON GUÍA, DE DOBLE LUMEN, PARA VENTILACIÓN SELECTIVA DE BRONQUIO IZQUIERDO CON BALÓN RADIOPACO TRAQUEAL Y BRONQUIAL ADAPTADOR DE TUBO A CIRCUITO, LÍNEA RADIOPACA Y PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271912",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "7109": {
+    "desc_igss": "TUBO ENDOBRONQUIAL NO. 35 GRADUADO, CON GUÍA, DE DOBLE LUMEN, PARA VENTILACIÓN SELECTIVA DE BRONQUIO DERECHO CON BALÓN RADIOPACO TRAQUEAL Y BRONQUIAL ADAPTADOR DE TUBO A CIRCUITO, LÍNEA RADIOPACA Y PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271912",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7111": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA: FENESTRADA No. 6 FR: CÁNULA EXTERNA CON BALÓN DE BAJA PRESIÓN, ENDOCÁNULA FENESTRADA, CON CINTA DE FIJACIÓN AL CUELLO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7118": {
+    "desc_igss": "CATÉTER CENTRAL PERCUTÁNEO DE INSERCIÓN PERIFÉRICA, DE POLIURETANO HIDROFÍLICO, No. 9FR. DE UN LUMEN, DE 40 - 70 cm DE LONGITUD, IMPREGNADO DE ANTISÉPTICO O BACTERICIDA. MATERIAL RADIOPACO, CON GUIÍA HIDROFÍLICA, AGUJA, JERINGA , CON DISPOSITIVO DE FIJACIÓN A PIEL,EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE. .",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7119": {
+    "desc_igss": "SONDA DE PVC PARA ASPIRACIÓN No. 10 FR, CON VÁLVULA DE CONTROL, SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE..",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7120": {
+    "desc_igss": "SONDA NASOGÁSTRICA DE ALIMENTACION ENTERAL, CON GUÍA, CON PUNTA DE TUNGSTENO, No.8 FR X 40 A 46\" , CON RECUBIERTA INTERNA LUBRICANTE DE HIDRÓMERO HIDROFÍLICO , DE POLIURETANO, CON LÍNEA CENTINELA RADIOPACA, CON ESCALA DE DISTANCIA,EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 13
+  },
+  "7124": {
+    "desc_igss": "SISTEMA CERRADO DE ASPIRACIÓN DE TUBO ENDOTRAQUEAL 6 FR, SET CONSISTENTE EN : ADAPTADOR EN \"T\" A TUBO ENDOTRAQUEAL, CATÉTER DE ASPIRACIÓN NUMERADO Y COBERTOR TRANSPARENTE, VÁLVULA DE CIERRE DE SUCCIÓN, PUERTO(S) PARA LAVADO(S) DE UNA SOLA VÍA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "7127": {
+    "desc_igss": "BOLSA PARA RECOLEccIÓN URINARIA PARA CAMA, USO PEDIÁTRICO. CIRCUITO CERRADO Y DRENAJE, DISPOSITIVO DE CIERRE, VÁLVULA ANTIRREFLUJO, TUBO DE CONEXIÓN, ESCALA GRADUADA, CAPACIDAD HASTA 1,500 ml. DISPOSITIVO PARA SUJETAR A CAMA. EMPAQUE INDIVIDUAL , ESTÉRIL, DESCARTABLE",
+    "unspsc": "42140000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7133": {
+    "desc_igss": "CAMPO ANTIMICROBIANO YODADO ESTÉRIL, DESCARTABLE 30-35 X 30-35 cm, AUTOADHERIBLE, EMPAQUE INDIVIDUAL.",
+    "unspsc": "42295510",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7143": {
+    "desc_igss": "INTRODUCTOR Y PASA VÁLVULA PARA TUNELIZACIÓN SUBCUTÁNEA DE DERIVACIÓN VENTRICULOPERITONEAL, LONGITUD DE 38 - 44 cm. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42272006",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "7146": {
+    "desc_igss": "TRANSDUCTOR PARA MONITOREO DE PRESIÓN INVASIVA ADAPTABLE A EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "41112110",
+    "level": 8,
+    "conf": 1.0,
+    "support": 8
+  },
+  "7162": {
+    "desc_igss": "SISTEMA DE VENOCLISIS PARA BOMBA DE INFUSION MICRO Y MACRO (CASSETTE). EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7166": {
+    "desc_igss": "SISTEMA CERRADO DE ASPIRACIÓN DE TUBO ENDOTRAQUEAL 16 FR, SET CONSISTENTE EN : ADAPTADOR EN \"T\" A TUBO ENDOTRAQUEAL, CATÉTER DE ASPIRACIÓN NUMERADO Y COBERTOR TRANSPARENTE, VÁLVULA DE CIERRE DE SUccIÓN, PUERTO(S) PARA LAVADO(S) DE UNA SOLA VÍA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271910",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7171": {
+    "desc_igss": "SISTEMA CERRADO DE ASPIRACIÓN DE TUBO ENDOTRAQUEAL 14 FR, SET CONSISTENTE EN : ADAPTADOR EN \"T\" A TUBO ENDOTRAQUEAL, CATÉTER DE ASPIRACIÓN NUMERADO Y COBERTOR TRANSPARENTE, VÁLVULA DE CIERRE DE SUccIÓN, PUERTO(S) PARA LAVADO(S) DE UNA SOLA VÍA, EMPAQUE INDIVIDUAL, ESTÉRIL",
+    "unspsc": "42271910",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7180": {
+    "desc_igss": "CATÉTER CENTRAL PERCUTÁNEO DE INSERCIÓN PERIFÉRICA DE POLIURETANO HIDROFÍLICO, NO. 20G/ 3.5 FR. DE 40 - 70 cm DE LONGITUD. MATERIAL RADIOPACO, CON GUÍA HIDROFÍLICA, CON DILATADOR, AGUJA, JERINGA, DESCARTABLE EN EMPAQUE INDIVIDUAL, ESTÉRIL Y LIBRE DE PIRÓGENOS, CON DISPOSITIVO PARA FIJACIÓN A PIEL",
+    "unspsc": "42221503",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7187": {
+    "desc_igss": "SET DE CATÉTER PARA HEMODIÁLISIS CON CATÉTER 9 FR. X 12 cm DOBLE LUMEN, DE POLIURETANO, RADIOPACO, PARA VASO DE ALTO FLUJO Y BAJA PRESIÓN, CONTIENE: TAPONES DE HEPARINA, JERINGA DE 5 ml, AGUJA INTRODUCTORA 18 G X 7 cm, GUÍA CON PUNTA FLEXIBLE, DILATADOR DE VENA 9 FR X 10 cm. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "7207": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MONOFILAMENTO NO. 0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7208": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO NO. 0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "7209": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO NO. 0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7214": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7218": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (65 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7219": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO, COMPONENTE ANTIBACTERIAL NO. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7220": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO, COMPONENTE ANTIBACTERIAL, No. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (48 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "7230": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 2-0, AGUJA CURVA, 1/2 CIRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (35-36mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "7234": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO NO. 2-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7241": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 2-0, AGUJA CURVA, 5/8 DE CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.5.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm. (USO ENDOSCOPICO)",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7247": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO NO. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (26mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "7248": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (15 -17 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7249": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7251": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7252": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 3-0, AGUJA CURVA, 3/8 CÍRCULO, PUNTA TRIANGULAR CORTE CONVENCIONAL, TRIANGULAR. 2.4.2.3.1. (20.5 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7253": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 5-0, AGUJA CURVA, 3/8 CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR . 2.3.3.3.1. (13 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7256": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO NO. 4-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (16 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7257": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 4-0, AGUJA CURVA, 3/8 CÍRCULO, PUNTA TRIANGULAR CORTE CONVENCIONAL, TRIANGULAR. 2.4.2.3.1. (16 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7262": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 4-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA TRIANGULAR CORTE CONVENCIONAL, TRIANGULAR. 2.4.2.3.1. (20.5 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7263": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 5-0, AGUJA CURVA, 3/8 CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR . 2.3.3.3.1.. (20.5 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7264": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 5-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA TRIANGULAR, REVERSO CORTANTE. 2.3.3.3.1. (16mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7265": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 5-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (DE 13mm - 17 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "7274": {
+    "desc_igss": "SUTURA ABSORBIBLE NATURAL CRÓMICA (CATGUT CROMICO) No. 0 AGUJA CURVA 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7283": {
+    "desc_igss": "SUTURA ABSORBIBLE NATURAL CRÓMICA (CATGUT CROMICO) NO. 1 AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7296": {
+    "desc_igss": "SUTURA ABSORBIBLE NATURAL CRÓMICA (CATGUT CROMICO) No.2-0 AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.1. (26mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7299": {
+    "desc_igss": "SUTURA ABSORBIBLE NATURAL CRÓMICA (CATGUT CROMICO) No. 2-0 AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "7304": {
+    "desc_igss": "SUTURA ABSORBIBLE NATURAL CRÓMICA (CATGUT CROMICO) No. 2-0 AGUJA CURVA, 1/2 CÍRCULO PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1.(40mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7310": {
+    "desc_igss": "SUTURA ABSORBIBLE NATURAL CRÓMICA (CATGUT CROMICO) No. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.1. (26mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "7312": {
+    "desc_igss": "SUTURA ABSORBIBLE NATURAL CRÓMICA (CATGUT CROMICO) No. 4-0 AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (16 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7320": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 4-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA TRIANGULAR, REVERSO CORTANTE, TRIANGULAR. 2.3.3.3.1. (16mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7323": {
+    "desc_igss": "SUTURA ABSORBIBLE NATURAL CRÓMICA (CATGUT CRÓMICO) No. 5-0, AGUJA CURVA, 1/2 CIRCULO, PUNTA CÓNICA, CILÍNDRICA, 2.4.0.1.1. (16 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7354": {
+    "desc_igss": "SUTURA ABSORBIBLE NATURAL SIMPLE (CATGUT SIMPLE) No. 2-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7387": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR. 2.4.5.3.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7396": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (65mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7397": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7402": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) No. 2-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR, 2.3.3.3.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7403": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) No. 2-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA.2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7404": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 2-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7405": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) No. 2-0, DOBLE AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA 2.4.0.1.2. (26mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7408": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 3-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR. 2.3.3.3.1. (24mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 5
+  },
+  "7409": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (25mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7410": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) NO. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA 2.4.0.1.1. (15 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7414": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 4-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR 2.3.3.3.1. (24 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "7415": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 4-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR 2.3.3.3.1. (20.5 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "7418": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) No. 4-0, DOBLE AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA.2.4.0.1.2. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7424": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 5-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR 2.3.3.3.1. (13mm), EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7428": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) No. 5-0, DOBLE AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.3.0.1.2. (13 mm), EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7435": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 6-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR. 2.3.3.3.1. (20.5 mm), EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7436": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 6-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR. 2.3.3.3.1. (11mm), EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7446": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA 2.4.0.1.1. (36 mm) EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7455": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 2-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR 2.3.3.3.1. (26mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "7473": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) No. 4-0, DOBLE AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA 2.4.0.1.2. (15.5 -16.5 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "7474": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) NO. 4-0, DOBLE AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA 2.4.0.1.2. (21mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7479": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO NO. 5-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR .2.3.3.3.1. (20.5 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45cm.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7487": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO)No. 6-0, DOBLE AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.3.0.1.2. (9-10 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "7495": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) No. 7-0, DOBLE AGUJA, 3/8 DE CIRCULO, PUNTA CÓNICA, CILÍNDRICA, 2.3.0.1.2. (8.5 - 9.5 mm) EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 60 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7503": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO NO. 10-0, DOBLE AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA ESPATULADA, ESPATULADA. 2.3.6.4.2. (6.5 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 30 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7513": {
+    "desc_igss": "MASCARILLA NASO BUCAL PEDIÁTRICA PARA USO EN RESUCITADOR MANUAL, TRANSPARENTE, ANATÓMICA. CON BOLSA DE AIRE O GEL TERMOLABIL EN EL BORDE. HIPOALÉRGICO. EMPAQUE INDIVIDUAL, DESCARTABLE",
+    "unspsc": "42271708",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7664": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7671": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7673": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7677": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA , CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7682": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 2-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR 2.3.3.3.1 (26mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7684": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 2-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "7687": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 3-0, AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR 2.3.3.3.1. (25.5 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7691": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA 2.4.0.1.1. (26 mm), EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7696": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 4-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA.2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7716": {
+    "desc_igss": "SUTURA NO ABSORBIBLE NATURAL MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO (SEDA) No. 7-0, DOBLE AGUJA CURVA, 3/8 DE CÍRCULO, PUNTA ESPATULADA, ESPATULADA. 2.3.6.4.2. (7.6 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 45cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7738": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7740": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MONOFILAMENTO NO. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (65 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 120 cm EN ASA.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7750": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO, COMPONENTE ANTIBACTERIAL No. 2-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7761": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7766": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 4-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA 2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7774": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 5-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.1. (16 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7781": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 6-0, CON AGUJA, 1/2 DE CIRCULO, PUNTA CÓNICA, CILÍNDRICA 2.4.0.1.1. (15mm). EMPAQUE INDIVIDUAL, ESTÉRIL Y LIBRE DE PIRÓGENOS. LARGO DE LA HEBRA MÍNIMO DE 65 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "7791": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 7-0, CON DOBLE AGUJA, 3/8 DE CIRCULO, PUNTA ESPATULADA, ESPATULADA 2.3.6.4.2. (6.5 A 7 mm) EN EMPAQUE INDIVIDUAL ESTÉRIL Y LIBRE DE PIRÓGENOS. LARGO DE LA HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7795": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 1, AGUJA CURVA, 1/2 CÍRCULO, PUNTA TRIANGULAR CORTE CONVENCIONAL, TRIANGULAR. 2.4.2.3.1. (36 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7799": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 3-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (20.5 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "23231902",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "7801": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 6-0, CON DOBLE AGUJA CURVA OFTALMICA DE 1/4 DE CIRCULO, PUNTA ESPATULADA, ESPATULADA 2.2.6.4.2. (9 A 9.5 mm) EN EMPAQUE INDIVIDUAL ESTÉRIL Y LIBRE DE PIRÓGENOS. LARGO DE LA HEBRA MÍNIMO 45 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7844": {
+    "desc_igss": "AGUJA PARA BIOPSIA (HEPATICA, RENAL O MAMA), TIPO TRU- CUT, SEMIAUTOMATICA, 20G X 20-22cm, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE, LIBRE DE PIRÓGENOS",
+    "unspsc": "42142504",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7897": {
+    "desc_igss": "BRAZALETE PARA MONITOR DE PRESIÓN ARTERIAL NO INVASIVA, SIN BOLSA, DE 1 O 2 TUBOS, CON CIERRE VELCRO PARA AJUSTE. LIBRE DE LÁTEX. PARA CIRCUNFERENCIA DE BRAZO EXTRAGRANDE (XG) PEDIÁTRICO DESCARTABLE.",
+    "unspsc": "53102508",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "7919": {
+    "desc_igss": "VENDA DE GASA PRELAVADA 100% ALGODÓN TRENZADO, LAMINA DE 6 PLIEGOS, DE 4.5\" X 4.1\", PATRON ACOLCHADO PARA PROTEccION DE HERIDAS Y AREAS CRUENTAS, BORDE REDONDEADO ANTIDESHILANTE, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42311511",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "7928": {
+    "desc_igss": "GUÍA PARA CATÉTER SUBCLAVIO. TAMAÑO 16 FR. METÁLICA, HIDROFÍLICA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42293401",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "7963": {
+    "desc_igss": "CIRCUITO DE TUBO CORRUGADO PARA VENTILADOR, DE CLORURO DE POLIVINILO ATÓXICO, CON PIEZA EN \"Y\", CON ORIFICIO PARA SENSOR DE FLUJO Y TERMÓMETRO. TAMAÑO PEDIÁTRICO. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42272505",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "7965": {
+    "desc_igss": "CIRCUITO DE TUBO CORRUGADO PARA VENTILADOR NEONATAL DE ALTA FRECUENCIA, DE CLORURO DE POLIVINILO ATÓXICO, CON PIEZA EN \"Y\", CON ORIFICIO PARA SENSOR DE FLUJO Y TERMÓMETRO, CON TRAMPA DE AGUA Y CASCADA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8013": {
+    "desc_igss": "SISTEMA CERRADO DE ASPIRACIÓN DE TRAQUEOSTOMÍA 16 FR, CONSISTENTE EN : ADAPTADOR EN \"T\" A CÀNULA DE TRAQUEOSTOMÍA, CATÉTER DE ASPIRACIÓN NUMERADO Y COBERTOR TRANSPARENTE, VÁLVULA DE CIERRE DE SUccIÓN, PUERTO(S) PARA LAVADO(S) DE UNA SOLA VÍA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8035": {
+    "desc_igss": "MASCARILLA PARA OXÍGENO, DE VINILO TRANSPARENTE, CON BOLSA RESERVORIO Y VÁLVULA DE BAJA RESISTENCIA, PARA EVITAR REINHALACIÓN, CLIP DE AJUSTE PARA LA NARIZ, TUBO DE CONEXIÓN DE LONGITUD DE 2.00 m. MÍNIMO, PARA ADULTO, EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8059": {
+    "desc_igss": "SISTEMA CERRADO DE ASPIRACIÓN DE TUBO ENDOTRAQUEAL 10 FR, CONSISTENTE EN : ADAPTADOR EN \"T\" A TUBO ENDOTRAQUEAL, CATÉTER DE ASPIRACIÓN NUMERADO Y COBERTOR TRANSPARENTE, VÁLVULA DE CIERRE DE SUccIÓN, PUERTO(S) PARA LAVADO(S) DE UNA SOLA VÍA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271910",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8077": {
+    "desc_igss": "SET CATÉTER PARA HEMODIÁLISIS DE DOBLE LUMEN DE POLIURETANO LIBRE DE LÁTEX, 12 FR X 20 cm. DE LARGO, CONTENIENDO: 1 GUÍA \"J\" CON MARCAS, 2 DILATADORES DE VENA (8FR X 10cm Y 12FRX 15cm),1 AGUJA INTRODUCTORA 18G X 7 cm., RADIOPACO, PARA ADULTO, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS. DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8082": {
+    "desc_igss": "ALCOHOL Y YODO CON APLICADOR ESTÉRIL DE 6 ml. PARA PREPARACIÓN PREOPARATORIA DE PIEL.",
+    "unspsc": "42141502",
+    "level": 0,
+    "conf": 0.0,
+    "support": 35
+  },
+  "8090": {
+    "desc_igss": "JABÓN DETERGENTE MULTIENZIMÁTICO PARA INSTRUMENTAL. GALÓN CON DOSIFICADOR INTEGRADO.",
+    "unspsc": "42281711",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8091": {
+    "desc_igss": "JABÓN QUIRÚRGICO PARA LAVADO EN SECO. GLUCONATO DE CLORHEXIDINA 1 - 2 % Y ALCOHOL ETÍLICO DE 61 A 70%. FRASCO 500 A 750 ml. DISPENSADOR POR PEDAL, ENVASE INDIVIDUAL.",
+    "unspsc": "51102707",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8092": {
+    "desc_igss": "HIPOCLORITO DE SODIO AL 5% . GALÓN.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "8097": {
+    "desc_igss": "ACIDO TRICLOROACÉTICO AL 50%, ENVASE DE 200 A 300 ml",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8450": {
+    "desc_igss": "SÁBANA IMPERMEABLE PARA MESA QUIRÚRGICA, DE POLIPROPILENO TRILAMINAR, CON ELASTICO EN LA ORILLA. DIMENSIONES 0.60 - 0.70 X 1.70 - 1.80 m. EMPAQUE ESTÉRIL, INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42131701",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8452": {
+    "desc_igss": "SISTEMA CERRADO DE ASPIRACIÓN DE TRAQUEOSTOMÍA 8 FR, SET CONSISTENTE EN : ADAPTADOR EN \"T\" A CÀNULA DE TRAQUEOSTOMÌA, CATÉTER DE ASPIRACIÓN NUMERADO Y COBERTOR TRANSPARENTE, VÁLVULA DE CIERRE DE SUCCIÓN, PUERTO(S) PARA LAVADO(S) DE UNA SOLA VÍA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8453": {
+    "desc_igss": "SISTEMA CERRADO DE ASPIRACIÓN DE TRAQUEOSTOMÍA 14 FR, SET CONSISTENTE EN : ADAPTADOR EN \"T\" A CÀNULA DE TRAQUEOSTOMÌA, CATÉTER DE ASPIRACIÓN NUMERADO Y COBERTOR TRANSPARENTE, VÁLVULA DE CIERRE DE SUccIÓN, PUERTO(S) PARA LAVADO(S) DE UNA SOLA VÍA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8465": {
+    "desc_igss": "MASCARILLA NASO BUCAL NEONATAL PARA USO EN RESUCITADOR MANUAL, TRANSPARENTE, ANATÓMICA. CON BOLSA DE AIRE O GEL TERMOLABIL EN EL BORDE. HIPOALÉRGICO. EMPAQUE INDIVIDUAL, DESCARTABLE",
+    "unspsc": "42271708",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "8466": {
+    "desc_igss": "MASCARILLA PARA VENTILACIÓN NO INVASIVA, PEDIÁTRICA, TRANSPARENTE, ANATÓMICA, CON BOLSA DE AIRE EN EL BORDE. HIPOALÉRGICO. ADAPTABLE A BOLSA DE RESUCITACIÓN. EMPAQUE INDIVIDUAL. DESCARTABLE",
+    "unspsc": "42271708",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8480": {
+    "desc_igss": "CATÉTER VASCULAR UMBILICAL No. 5 FR X DE 14 A 16\", DE DOBLE LUMEN, TRANSPARENTE, CON ESCALA EN CENTÍm A PARTIR DE 5 cm., RADIOPACO, DE TEFLÓN O POLIURETANO, CON PUNTA ROMA, AGUJEROS LATERALES, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "8484": {
+    "desc_igss": "SONDA NASOGÁSTRICA DE ALIMENTACION ENTERAL, CON GUÍA, CON PUNTA DE TUNGSTENO, No.10 FR X 40 A 46\" , CON RECUBIERTA INTERNA LUBRICANTE DE HIDRÓMERO HIDROFÍLICO , DE POLIURETANO, CON LÍNEA CENTINELA RADIOPACA, CON ESCALA DE DISTANCIA,EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 17
+  },
+  "8497": {
+    "desc_igss": "SET DE GASTROSTOMÍA PERCUTANEA DE TRACCIÓN, INCLUYE : 1 TRÓCAR, GUÍA DE INSERCIÓN DE 150 cm DE LONGITUD, 1 TUBO DE ALIMENTACIÓN NO. 20 FR. DE SILICÓN, CON DOS ADAPTORES, PINZA EN ASA, DISPOSITIVO PARA FIJACIÓN A PIEL. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42321507",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8500": {
+    "desc_igss": "CONECTOR DE 6 VÍAS PARA PREPARACIÓN DE NPT, MATERIAL EVA (ETIL-VINIL-ACETATO), PARA MÁQUINA MEZCLADORA, EMPAQUE INDIVIDUAL, ESTÉRIL DESCARTABLE.",
+    "unspsc": "31163103",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8508": {
+    "desc_igss": "ELECTRODO DE RETORNO (PLANCHA) DE 9 A 10 X 12 A 13 cm., CON CABLE Y SISTEMA DE SEGURIDAD PARA DESACTIVACÍON DEL GENERADOR EN CASO DE FALLA DE CONTACTO, DOBLE GEL, PEDIÁTRICO, EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42181904",
+    "level": 0,
+    "conf": 0.0,
+    "support": 5
+  },
+  "8509": {
+    "desc_igss": "ELECTRODO DE RETORNO (PLANCHA) DE 10 A 12 X 17 A 19 cm., CON CABLE Y SISTEMA DE SEGURIDAD PARA DESACTIVACÍON DEL GENERADOR EN CASO DE FALLA DE CONTACTO, DOBLE GEL, PARA ADULTO, EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42181904",
+    "level": 0,
+    "conf": 0.0,
+    "support": 6
+  },
+  "8528": {
+    "desc_igss": "BRAZALETE PARA MONITOR DE PRESIÓN ARTERIAL NO INVASIVA, SIN BOLSA, DE 1 O 2 TUBOS, CON CIERRE VELCRO PARA AJUSTE. LIBRE DE LÁTEX. PARA CIRCUNFERENCIA DE BRAZO GRANDE ADULTO DESCARTABLE.",
+    "unspsc": "53102508",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "8532": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 20 FR. CON BALÓN DE 30-50 cc Y 40 cm LARGO DOS VÍAS, DOS AGUJEROS OPUESTOS , EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8552": {
+    "desc_igss": "ENGRAPADORA LÍNEAL CORTANTE UNIVERSAL PARA VIDEOCIRUGÍA, ACEPTA CARGAS DE 30, 45 Y 60mm. EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "42312000",
+    "level": 6,
+    "conf": 0.8182,
+    "support": 11
+  },
+  "8560": {
+    "desc_igss": "CAMPO ANTIMICROBIANO YODADO ESTÉRIL, DESCARTABLE 55-60 X 60-65 cm, AUTOADHERIBLE, EMPAQUE INDIVIDUAL.",
+    "unspsc": "42295510",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8561": {
+    "desc_igss": "COMPRESA DE GASA 14\" X 14\" CUATRO CAPAS REFORZADAS A LO LARGO Y ANCHO, SIN BLANCO ÓPTICO, SIN RESINA, SIN ALMIDÓN, ESTÉRIL, DESCARTABLE, BLANQUEADO A BASE DE H2O2 AL 50%, 100% DE ALGODÓN, TIPO V, TRAMA DE 16 A 20, URDIMBRE DE 20 A 24, PESO DE 22.5 A 28.8 g/m2, CON FILAMENTO RADIOPACO INCORPORADO, ASA DE ALGODÓN REFORZADO.",
+    "unspsc": "42000000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8565": {
+    "desc_igss": "FIJADOR PARA SONDAS, CON MATERIAL ADHESIVO, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "8569": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 5, CON ESCALA DE cm EN cm, SIN BALÓN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "32141016",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "8573": {
+    "desc_igss": "APÓSITO DE PELÍCULA TRANSPARENTE, AUTOADHESIVO, HIPOALÉRGICA, 6\" X 6\", EMPAQUE INDIVIDUAL, ESTÉRIL,",
+    "unspsc": "42311531",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8577": {
+    "desc_igss": "CONECTOR PARA ADMINISTRACION PARENTERAL, TIPO LUER LOCK, SIN AGUJA NI TAPONES, CON MECANISMO ANTI REFLUJO EN LOS DISPOSITIVOS DE INYEccIÓN, CON SELLO DE SILICÓN HERMÉTICO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "41121815",
+    "level": 0,
+    "conf": 0.0,
+    "support": 15
+  },
+  "8578": {
+    "desc_igss": "CONECTOR PARA ADMINISTRACION PARENTERAL DE DOBLE LUMEN, TIPO LUER LOCK, SIN AGUJA NI TAPONES, MECANISMO ANTI REFLUJO EN LOS DISPOSITIVOS DE INYECCIÓN, CON SELLO DE SILICÓN HERMÉTICO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8580": {
+    "desc_igss": "CONECTOR PARA ADMINISTRACION PARENTERAL DE TRIPLE LUMEN, TIPO LUER LOCK, SIN AGUJA NI TAPONES, CON MECANISMO ANTI REFLUJO EN LOS DISPOSITIVOS DE INYECCIÓN, CON SELLO DE SILICÓN HERMÉTICO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "43223310",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "8581": {
+    "desc_igss": "CONECTOR PARA FRASCO O BOLSA DE SOLUCIÓN INTRAVENOSA, TIPO LUER LOCK, SIN AGUJA NI TAPONES, CON MECANISMO ANTI REFLUJO EN LOS DISPOSITIVOS DE INYEccIÓN, CON SELLO DE SILICÓN HERMÉTICO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42142533",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "8586": {
+    "desc_igss": "APÓSITO DE MEMBRANA HIDROCOLOIDE, GRUESA DE 6\" X 6\", EMPAQUE INDIVIDUAL, ESTÉRIL.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "8587": {
+    "desc_igss": "BOLSA TRANSPARENTE PARA ALIMENTACIÓN PARENTERAL EVA (ETIL-VINIL-ACETATO), CAPACIDAD 2,000 A 3,000 ml, ESCALA GRADUADA DE VOLUMEN, CON MECANISMO LUMINO PROTECTOR , UNI O BICAMERAL, DESCARTABLE, ADAPTABLE A MÁQUINA MEZCLADORA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE..",
+    "unspsc": "42281916",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8588": {
+    "desc_igss": "RECOLECTOR PARA MUESTRA DE ASPIRADO TRAQUEAL, DE 30 A 50 ml., ADAPTABLE A SONDA DE ASPIRACIÓN, O TRAMPA PARA SECRECIONES BRONQUIALES, CON CIERRE DE ROSCA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "41104000",
+    "level": 6,
+    "conf": 0.8571,
+    "support": 7
+  },
+  "8590": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 5.5, CON ESCALA DE cm EN cm, SIN BALÓN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "32141016",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8595": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO EXPANDIBLE No. 5-0, DOBLE AGUJA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.2. (13mm), EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8596": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO EXPANDIBLE No. 6-0, DOBLE AGUJA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.2. (10mm), EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 11
+  },
+  "8600": {
+    "desc_igss": "CAMPO ANTIMICROBIANO YODADO ESTÉRIL, DESCARTABLE DE 33 36 X 50-60 cm, AUTOADHERIBLE, EMPAQUE INDIVIDUAL.",
+    "unspsc": "42295510",
+    "level": 0,
+    "conf": 0.0,
+    "support": 2
+  },
+  "8607": {
+    "desc_igss": "ENGRAPADORA CIRCULAR DE 25 mm, CON YUNQUE FLEXIBLE, DESMONTABLE GRAPAS DE 4.8 mm. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312010",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8609": {
+    "desc_igss": "SET DE EQUIPO DE EPIDURAL CONSISTENTE EN AGUJA EPIDURAL No. 17 G X 3 1/4\" CON PUNTA TIPO TUOHY Y CATÉTER DE NYLON No. 19 G X 100 cm TRANSPARENTE, RADIOPACO, CON PUNTA CERRADA Y ORIFICIOS LATERALES, CON CONECTOR Y TAPÓN DE SEGURIDAD, Y JERINGA DE BAJA RESISTENCIA DE 5 A 10 ml, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42142509",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8615": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 8.5, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271900",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8617": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA No. 9 FR, : CÁNULA EXTERNA CON BALÓN DE BAJA PRESIÓN, CON ENDOCÁNULA , CON CINTA DE FIJACIÓN AL CUELLO, EMPAQUE INDIVIDUAL, ESTÈRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8618": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA NO. 3.5 FR, PEDIÁTRICA: CÁNULA EXTERNA CON BALÓN DE BAJA PRESIÓN, , CON CINTA DE FIJACIÓN AL CUELLO, EMPAQUE INDIVIDUAL, ESTÈRIL, DESCARTABLE.",
+    "unspsc": "42221512",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8619": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA: FENESTRADA No. 7 FR: CÁNULA EXTERNA CON BALÓN DE BAJA PRESIÓN, ENDOCÁNULA FENESTRADA, CON CINTA DE FIJACIÓN AL CUELLO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "8620": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA: FENESTRADA NO. 8 FR: CÁNULA EXTERNA CON BALÓN DE BAJA PRESIÓN, ENDOCÁNULA FENESTRADA, CON CINTA DE FIJACIÓN AL CUELLO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8623": {
+    "desc_igss": "SET PARA TRAQUEOSTOMÍA PERCUTÁNEA No. 8, CON DILATADOR EN \"J\". DILATADOR DE 38 FR, CURVO, RADIOPACO, CUBIERTA HIDROFÍLICA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271906",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "8626": {
+    "desc_igss": "JERINGA DESCARTABLE 50 ml. Ó 60 ml. SIN AGUJA, CON ACOPLE LUER LOCK, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, 2 PIEZAS",
+    "unspsc": "42142609",
+    "level": 8,
+    "conf": 0.8571,
+    "support": 7
+  },
+  "8631": {
+    "desc_igss": "GUÍA PARA CATÉTER SUBCLAVIO. TAMAÑO 18 FR A 21FR. METÁLICA, HIDROFÍLICA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42293401",
+    "level": 8,
+    "conf": 0.95,
+    "support": 20
+  },
+  "8635": {
+    "desc_igss": "SONDA DE PVC PARA ASPIRACIÓN No. 12 FR, CON VÁLVULA DE CONTROL, SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE..",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8638": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 18FR. CON BALÓN DE 30-50 cc Y 40 cm LARGO DOS VÍAS, DOS AGUJEROS OPUESTOS , EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8639": {
+    "desc_igss": "TUBO DE CLORURO DE POLIVINILO CON TRÓCAR PARA TORACOSTOMÍA, No. 28, CON EXTREMO ABIERTO Y AGUJEROS LATERALES, LÍNEA CENTINELA CALbDA, RADIOPACA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42181501",
+    "level": 0,
+    "conf": 0.0,
+    "support": 6
+  },
+  "8644": {
+    "desc_igss": "SET DE CATÉTER CENTRAL PERCUTÁNEO DE INSERCIÓN PERIFÉRICA, DE POLIURETANO HIDROFÍLICO, No. 16G / 5 FR. DE UN LUMEN, DE 40 - 70 cm DE LONGITUD, MATERIAL RADIOPACO, CON GUIÍA HIDROFÍLICA, AGUJA, JERINGA DESCARTABLE, EN EMPAQUE INDIVIDUAL, ESTÉRIL Y LIBRE DE PIRÓGENOS. CON DISPOSITIVO DE FIJACIÓN A PIEL.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 15
+  },
+  "8645": {
+    "desc_igss": "SET DE CATÉTER CENTRAL PERCUTÁNEO DE INSERCIÓN PERIFÉRICA, DE POLIURETANO, HIDROFÍLICO No. 18G / 4 FR. DE UN LUMEN, DE 40 - 70 cm DE LONGITUD, MATERIAL RADIOPACO, CON GUÍA HIDROFÍLICA, AGUJA, JERINGA DESCARTABLE, EN EMPAQUE INDIVIDUAL, ESTÉRIL Y LIBRE DE PIRÓGENOS. CON DISPOSITIVO PARA FIJACIÓN A PIEL.",
+    "unspsc": "42221503",
+    "level": 8,
+    "conf": 0.8,
+    "support": 15
+  },
+  "8646": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE TRIPLE LUMEN, DE POLIURETANO HIDROFÍLICO, PARA ADULTO, (2) LÚMENES No. 18G Y (1) LUMEN 16G / 7FR, DE 20 A 30 cm DE LONGITUD, RADIOPACO, CON DISPOSITIVO PARA FIJACIÓN A PIEL, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE. .",
+    "unspsc": "42201838",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8651": {
+    "desc_igss": "CONECTOR PARA ADMINISTRACION PARENTERAL DE UN LUMEN, TIPO LUER LOCK, SIN AGUJA NI TAPONES, CON MECANISMO ANTI REFLUJO EN LOS DISPOSITIVOS DE INYEccIÓN, CON SELLO DE SILICÓN HERMÉTICO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "43223310",
+    "level": 8,
+    "conf": 0.8,
+    "support": 5
+  },
+  "8656": {
+    "desc_igss": "SET PARA NEUMOTÓRAX QUE INCLUYE COMO MÍNIMO: VÁLVULA DE HEImlICH, CATÉTER INTERCOSTAL NO. 8 FR. DE 16 - 18 cm, RADIOPACO, DE POLIURETANO, AGUJA INTRODUCTORA, TUBO CONECTOR. EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42295134",
+    "level": 8,
+    "conf": 1.0,
+    "support": 9
+  },
+  "8659": {
+    "desc_igss": "SISTEMA CERRADO DE ASPIRACIÓN DE TUBO ENDOTRAQUEAL 8 FR, CONSISTENTE EN : ADAPTADOR EN \"T\" A TUBO ENDOTRAQUEAL CATÉTER DE ASPIRACIÓN NUMERADO Y COBERTOR TRANSPARENTE, VÁLVULA DE CIERRE DE SUccIÓN, PUERTO(S) PARA LAVADO(S) DE UNA SOLA VÍA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271910",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8661": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 4, CON ESCALA DE cm EN cm, SIN BALÓN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "32141016",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8662": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 9, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271902",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8663": {
+    "desc_igss": "TUBO DE CLORURO DE POLIVINILO CON TRÓCAR PARA TORACOSTOMÍA, No. 32, CON EXTREMO ABIERTO Y AGUJEROS LATERALES, LÍNEA CENTINELA CALbDA, RADIOPACA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8674": {
+    "desc_igss": "JABÓN QUIRÚRGICO BACTERICIDA CON GLUCONATO DE CLORHEXIDINA AL 4% CON EMOLIENTE. ACTIVADO POR PEDAL Y DISPENSADOR EN ESPUMA. ENVASE DE 1 L, CON FILTRO Y VÁLVULA DE FLUJO UNIDIRECCIONAL",
+    "unspsc": "51102707",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8680": {
+    "desc_igss": "VENDAJE SINTÉTICO DE FIBRA DE VIDRIO O PLÁSTICO DE 4\" DE ANCHO X 4 A 5 Yd DE LARGO. EMPAQUE INDIVIDUAL HERMÉTICO",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8682": {
+    "desc_igss": "VENDA DE YESO DE 8\" X 4 A 5 Yd, DE FRAGUADO RAPIDO.VENDAS CUBIERTAS UNIFORMEMENTE POR CAPAS POROSAS DE YESO CALCINADO .(CaSO4 1/2 H20) EMPAQUE INDIVIDUAL, HERMÉTICO.",
+    "unspsc": "42241506",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8702": {
+    "desc_igss": "CERA PARA HUESO: A BASE DE CERA DE ABEJA (70%) Y JALEA DE PETROLATO (30%) EMPAQUE DOBLE, ESTÉRIL, LIBRE DE PIRÓGENOS, 2-3 g.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "8715": {
+    "desc_igss": "VENDA DE GASA DE 6\" X 5 Yd CON BORDES REDOBLADOS ESTÉRIL EN EMPAQUE INDIVIDUAL 100% ALGODÓN, SIN ALMIDÓN, NO BLANCO ÓPTICO, TEJIDO 24 X 20, TIPO 5, PESO 22.5 - 28.8. X g/m2",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "8745": {
+    "desc_igss": "RECIPIENTE PARA DESCARTAR MATERIAL PUNZO CORTANTE, CAPACIDAD DE 1LT., COLOR ROJO, DESCARTABLE.",
+    "unspsc": "23201101",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "8767": {
+    "desc_igss": "ELECTRODO ACTIVO MONOPOLAR PARA LÁPIZ DE UNIDAD DE ELECTROCIRUGÍA, CON PUNTA DE ESPÁTULA, (PUNTA DE LÁPIZ DE ELECTROCAUTERIO), LONGITUD DE 16.5 cm, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "39121436",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8774": {
+    "desc_igss": "BRAZALETE PARA MONITOR DE PRESIÓN ARTERIAL NO INVASIVA, SIN BOLSA, DE 1 O 2 TUBOS, CON CIERRE VELCRO PARA AJUSTE. LIBRE DE LÁTEX. PARA CIRCUNFERENCIA DE BRAZO PEQUEÑO (S) PEDIÁTRICO DESCARTABLE.",
+    "unspsc": "41116203",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8775": {
+    "desc_igss": "MICRONEBULIZADOR CON MICRONIZACION DE 1 A 4 MICRAS, UTILIZABLE EN DISTINTOS ANGULOS, CON MASCARILLA Y TUBO CONECTOR UNIVERSAL PARA ADULTO",
+    "unspsc": "42271802",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "8780": {
+    "desc_igss": "CIRCUITO DE TUBO CORRUGADO PARA ANESTESIA (JACKSON REESE) DE CLORURO DE POLIVINILO, ATÓXICO, CON PIEZA EN \"Y\", VÁLVULAS DE ESCAPE. TAMAÑO NEONATAL. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42272200",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8789": {
+    "desc_igss": "SET DE ESPIROMETRIA INCENTIVA, QUE INCLUYA BOQUILLA, TUBO CORRUGADO, ESCALA PARA MEDICION DE VOLUMEN INSPIRADO, CON CAPACIDAD MÍNIMA DE 2,500 cc, DESCARTABLE",
+    "unspsc": "42270000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 4
+  },
+  "8790": {
+    "desc_igss": "SET DE DRENAJE TORACICO (TORACOSTOMÍA), CON RECIPIENTE DE POLICARBÓNATO, DE 2 CÁMARAS, RESISTENTE A QUEBRADURAS, CAPACIDAD RECOLECTORA DE 2000 A 2500 ml, DESCARTABLE, CON CONECTORES PARA DRENAJE Y TRAMPA DE AGUA, CON CIERRE HERMÉTICO. EMPAQUE INDIVIDUAL, ESTÉRIL. LIBRE DE PIRÓGENOS.",
+    "unspsc": "42290000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 2
+  },
+  "8793": {
+    "desc_igss": "SET DE DRENAJE TORÁCICO (TORACOSTOMÍA), CON RECIPIENTE DE POLICARBÓNATO, DE 1 CÁMARA, RESISTENTE A QUEBRADURAS, CAPACIDAD RECOLECTORA DE 1000 A 1250 ml, DESCARTABLE, CON CONECTORES PARA DRENAJE Y TRAMPA DE AGUA, CON CIERRE HERMÉTICO. EMPAQUE INDIVIDUAL, ESTÉRIL. LIBRE DE PIRÓGENOS.",
+    "unspsc": "42295453",
+    "level": 8,
+    "conf": 0.8182,
+    "support": 11
+  },
+  "8795": {
+    "desc_igss": "PROTECTORES DE OJOS PARA FOTOTERAPIA PARA RECIÉN NACIDOS, DESCARTABLES PEQUEÑOS.",
+    "unspsc": "39121719",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8802": {
+    "desc_igss": "BOLSA TRANSPARENTE DE NYLON O POLÍMEROS, DE 10 A 15 cm. DE ANCHO X 2 A 2.20 m. DE LONGITUD, PARA CÁMARA DE VÍDEO CIRUGIA Y CABLE DE FUENTE, EMPAQUE INDIVIDUAL ESTÉRIL.",
+    "unspsc": "42000000",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "8806": {
+    "desc_igss": "MASCARILLA NASO BUCAL PARA VENTILACIÓN MECÁNICA NO INVASIVA, PEQUEÑA, TRANSPARENTE, ANATÓMICA, CON SOPORTE PARA APOYO EN REGIÓN FRONTAL. CON BOLSA DE AIRE O GEL TERMOLÁBIL EN EL BORDE. HIPOALÉRGICO. CON ARNES, EMPAQUE INDIVIDUAL, ESTÉRIL. DESCARTABLE",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "8807": {
+    "desc_igss": "MASCARILLA NASAL PARA VENTILACIÓN MECÁNICA NO INVASIVA , PEQUEÑA, TRANSPARENTE, ANATÓMICA, CON BOLSA DE AIRE O GEL TERMOLÁBIL EN EL BORDE. HIPOALÉRGICO. CON ARNES. EMPAQUE INDIVIDUAL. ESTÉRIL. DESCARTABLE",
+    "unspsc": "42270000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8809": {
+    "desc_igss": "CIRCUITO DE TUBO CORRUGADO PARA ANESTESIA (JACKSON REESE) DE CLORURO DE POLIVINILO, ATÓXICO, CON PIEZA EN \"Y\", VÁLVULAS DE ESCAPE. TAMAÑO PEDIÁTRICO. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42272200",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "8829": {
+    "desc_igss": "CÁNULA DE IRRIGACION-SUccIÓN PARA VIDEOCIRUGÍAA, DE 5 mm, CON ELECTROCAUTERIO, CON PUNTA RETRACTIL DE SEGURIDAD, AISLADA, DE ESPÁTULA O GANCHO, CON CONEXIÓN PARA MANGUERAS, DESCARTABLE, EMPAQUE INDIVIDUAL, ESTÉRIL.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 10
+  },
+  "8832": {
+    "desc_igss": "INSTRUMENTO PARA LIGAR VASOS CON CIRUGÍA ABIERTA, CLIPS DE TITANIO TAMAÑO GRANDE, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE, RECARGABLE",
+    "unspsc": "42290000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 3
+  },
+  "8833": {
+    "desc_igss": "INSTRUMENTO PARA LIGAR VASOS CON CIRUGÍA ABIERTA, CLIPS DE TITANIO TAMAÑO MEDIANO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE, RECARGABLE",
+    "unspsc": "42290000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 2
+  },
+  "8841": {
+    "desc_igss": "SET DE EQUIPO DE EPIDURAL. DESCARTABLE CONSISTENTE EN AGUJA EPIDURAL No. 16 G X 3 1/4\" CON PUNTA TIPO TUOHY Y CATÉTER DE NYLON No. 19 G X 100 cm TRANSPARENTE, RADIOPACO, CON PUNTA CERRADA Y ORIFICIOS LATERALES, CON CONECTOR Y TAPÓN DE SEGURIDAD, Y JERINGA DE BAJA RESISTENCIA DE 5 A 10 ml., EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42142509",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8929": {
+    "desc_igss": "MEDIA ANTIEMBÓLICA DE COMPRESIÓN GRADUADA : TOBILLO 18 mmHG , PANTORRILLA 14 mmHG, MUSLO 10mmHG Y RODILLA 8mmHG,; DE ALGODÓN SIN LÁTEX, BANDA ANTIDESLIZANTE EN EL MUSLO, APERTURA DE INSPEccIÓN EN LOS DEDOS. TALLA PEQUEÑA.",
+    "unspsc": "53102401",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8930": {
+    "desc_igss": "MEDIA ANTIEMBÓLICA DE COMPRESIÓN GRADUADA : TOBILLO 18 mmHG , PANTORRILLA 14 mmHG, MUSLO 10mmHG Y RODILLA 8mmHG; DE ALGODÓN SIN LÁTEX, BANDA ANTIDESLIZANTE EN EL MUSLO, APERTURA DE INSPEccIÓN EN LOS DEDOS. TALLA MEDIANA",
+    "unspsc": "42221503",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8931": {
+    "desc_igss": "MEDIA ANTIEMBÓLICA DE COMPRESIÓN GRADUADA : TOBILLO 18 mmHG , PANTORRILLA 14 mmHG, MUSLO 10mmHG Y RODILLA 8mmHG; DE ALGODÓN SIN LÁTEX, BANDA ANTIDESLIZANTE EN EL MUSLO, APERTURA DE INSPEccIÓN EN LOS DEDOS. TALLA GRANDE",
+    "unspsc": "53102401",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "9710": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MONOFILAMENTO No. 4-0, AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA. 2.4.0.1.1. (15 A 16mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65 cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 6
+  },
+  "9711": {
+    "desc_igss": "JERINGA DESCARTABLE 3 ml. CON ACOPLE LUER LOCK, ESTÉRIL, EMPAQUE INDIVIDUAL, CON ÉMBOLO DE HULE, CON ESCALA, LIBRE DE PIRÓGENOS, 3 PIEZAS, CON AGUJA NO. 25G X 1\", TRIBISELADA Y SILICONIZADA",
+    "unspsc": "42142600",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9712": {
+    "desc_igss": "EQUIPO DE EPIDURAL DESCARTABLE CONSISTENTE EN: AGUJA EPIDURAL No. 18 G CON PUNTA TIPO TUOHY Y CATÉTER DE NYLON NO. 19 G TRANSPARENTE PARA BLOQUEO EPIDURAL, CON CONECTOR Y TAPÓN DE SEGURIDAD, UNA JERINGA DE BAJA RESISTENCIA DE 7 A 10 ml., EMPAQUE INDIVIDUAL, ESTÉRIL.",
+    "unspsc": "42142509",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9715": {
+    "desc_igss": "BANDA CON ALGINATO DE CALCIO , DE 11\" A 13\" X 1\" A 1 1/2\", EMPAQUE INDIVIDUAL, ESTÉRIL.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 16
+  },
+  "9717": {
+    "desc_igss": "COMPRESA DE GASA 18\" X 18\" CUATRO CAPAS REFORZADAS A LO LARGO Y ANCHO, SIN BLANCO ÓPTICO, SIN RESINA, SIN ALMIDÓN, ESTÉRIL, DESCARTABLE, BLANQUEADO A BASE DE H2O2 AL 50%, 100% DE ALGODÓN, TIPO V, TRAMA DE 16 A 20, URDIMBRE DE 20 A 24, PESO DE 22.5 A 28.8 G/M2, CON FILAMENTO RADIOPACO INCORPORADO, ASA DE ALGODÓN REFORZADA.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "9718": {
+    "desc_igss": "MEMBRANA DE REGENERACION EPITELIAL, A BASE DE APIS MELLIFERA AL 72%, DE 10 X 10 cm., ESTÉRIL, EMPAQUE INDIVIDUAL",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9720": {
+    "desc_igss": "PALETA DE PLÁSTICO DE PUNTA EXTENDIDA PARA TOMA DE PAPANICOLAU. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "41104014",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9721": {
+    "desc_igss": "PROTECTORES DE OJOS PARA FOTOTERAPIA PARA RECIÉN NACIDOS, DESCARTABLES MEDIANO.",
+    "unspsc": "39121719",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9726": {
+    "desc_igss": "SET DE MICRONEBULIZADOR Y TUBO CONECTOR CON BOQUILLA PARA NEBULIZACIÓN, EMPAQUE INDIVIDUAL, DESCARTABLE",
+    "unspsc": "42271802",
+    "level": 8,
+    "conf": 1.0,
+    "support": 6
+  },
+  "9727": {
+    "desc_igss": "CÁNULA PARA TRAQUEOSTOMÍA: FENESTRADA No. 7.5 FR: CÁNULA EXTERNA CON BALÓN DE BAJA PRESIÓN, ENDOCÁNULA FENESTRADA, ESTÉRIL, EMPAQUE INDIVIDUAL, DESCARTABLE, CON CINTA DE FIJACIÓN AL CUELLO",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9733": {
+    "desc_igss": "TUBO ENDOBRONQUIAL No. 37 GRADUADO, CON GUÍA, DE DOBLE LUMEN, PARA VENTILACIÓN SELECTIVA DE BRONQUIO IZQUIERDO CON BALÓN RADIOPACO TRAQUEAL Y BRONQUIAL ADAPTADOR DE TUBO A CIRCUITO, LÍNEA RADIOPACA Y PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271912",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "9734": {
+    "desc_igss": "TUBO ENDOBRONQUIAL No. 37 GRADUADO, CON GUÍA, DE DOBLE LUMEN, PARA VENTILACIÓN SELECTIVA DE BRONQUIO DERECHO CON BALÓN RADIOPACO TRAQUEAL Y BRONQUIAL ADAPTADOR DE TUBO A CIRCUITO, LÍNEA RADIOPACA Y PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271912",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9738": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTETICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO No. 1, CON AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA, 2.4.0.1.1. (26 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9742": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO (POLIPROPILENO) NO. 0, DOBLE AGUJA CURVA, 1/2 CÍRCULO, PUNTA CÓNICA, CILÍNDRICA 2.4.0.1.2. (26mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9746": {
+    "desc_igss": "SONDA LEVIN NASOGÁSTRICA DE PVC TRANSPARENTE, No. 8 FR, GRADUADA, DE 40 A 42\" DE LARGO, CON AGUJEROS LATERALES DISTALES, LÍNEA CENTINELA RADIOPACA, PUNTA ATRAUMÁTICA, DESCARTABLE, CONECTOR CONICO INTEGRADO. ESTÉRIL, EMPAQUE INDIVIDUAL,",
+    "unspsc": "42000000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9747": {
+    "desc_igss": "SONDA LEVIN NASOGÁSTRICA DE PVC TRANSPARENTE, No. 6 FR, GRADUADA, DE 34 A 36\" DE LARGO, CON AGUJEROS LATERALES DISTALES, LÍNEA CENTINELA RADIOPACA, PUNTA ATRAUMÁTICA, DESCARTABLE, CONECTOR CONICO INTEGRADO. ESTÉRIL, EMPAQUE INDIVIDUAL,",
+    "unspsc": "42293603",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9748": {
+    "desc_igss": "CATÉTER URINARIO EXTERNO, AUTOADHERIBLE, LIBRE DE LÁTEX, DE SILICÓN, TAMAÑO GRANDE, EMPAQUE INDIVIDUAL.",
+    "unspsc": "42221506",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "9749": {
+    "desc_igss": "CATÉTER URINARIO EXTERNO, AUTOADHERIBLE, LIBRE DE LÁTEX, DE SILICÓN, TAMAÑO MEDIANO, EMPAQUE INDIVIDUAL.",
+    "unspsc": "42221506",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9752": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 24 FR. CON BALÓN DE 30 -50 cc Y 40 cm LARGO,TRES VÍAS, DOS AGUJEROS OPUESTOS EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9753": {
+    "desc_igss": "SONDA FOLEY DE LÁTEXCON RECUBIERTA DE SILICÓN No. 26 FR. CON BALÓN DE 30-50 cc Y 40 cm LARGO, TRES VÍAS, DOS AGUJEROS OPUESTOS EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9754": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 28 FR. CON BALÓN DE 30-50 cc Y 40 cm LARGO,TRES VÍAS, DOS AGUJEROS OPUESTOS EMPAQUE DOBLE, ESTÉRIL LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9761": {
+    "desc_igss": "BOLSA PARA RECOLEccIÓN URINARIA PARA CAMA, CIRCUITO CERRADO Y DRENAJE, DISPOSITIVO DE CIERRE, VÁLVULA ANTIRREFLUJO, TUBO DE CONEXIÓN, ESCALA GRADUADA, CAPACIDAD DE 500 A 1,000 ml. EMPAQUE INDIVIDUAL , ESTÉRIL, DESCARTABLE",
+    "unspsc": "42140000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9764": {
+    "desc_igss": "CATÉTER SUBCLAVIO POLIURETANO HIDROFÍLICO DOBLE LUMEN No. 14G / 7FR, DE 20 A 30 cm DE LARGO, DESCARTABLE EN EMPAQUE INDIVIDUAL, ESTÉRIL Y LIBRE DE PIRÓGENOS, MATERIAL RADIOPACO, CON DILATADOR Y GUÍA HIDROFÍLICA, CON DISPOSITIVO PARA FIJACIÓN A PIEL.",
+    "unspsc": "42221503",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9766": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE TRIPLE LUMEN, DE POLIURETANO HIDROFÍLICO, PEDIÁTRICO, (UN) LUMEN 20 G, (DOS ) LÚMENES 22 G / 5 FR, DE 13 cm DE LONGITUD, CON GUÍA HIDROFÍLICA, DESCARTABLE, RADIOPACO, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, CON DISPOSITIVO PARA FIJACIÓN A PIEL.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9767": {
+    "desc_igss": "TUBO DE CLORURO DE POLIVINILO CON TRÓCAR PARA TORACOSTOMÍA, NO. 8, CON EXTREMO ABIERTO Y AGUJEROS LATERALES, LÍNEA CENTINELA CALbDA, RADIOPACA, ESTÉRIL, EMPAQUE INDIVIDUAL.",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9768": {
+    "desc_igss": "VENDA DE YESO DE 4\" X 4 A 5 yd, DE FRAGUADO RAPIDO. VENDAS CUBIERTAS UNIFORMEMENTE POR CAPAS POROSAS DE YESO CALCINADO (CaSO4 1/2 H20). EMPAQUE INDIVIDUAL, HERMETICO.",
+    "unspsc": "42241506",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9769": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), CON ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA esterilizar EN VAPOR Y GAS DE 7.5 X 21-28 cm",
+    "unspsc": "24111502",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9770": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), CON ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA esterilizar EN VAPOR Y GAS DE 8-12 X 19- 23 cm",
+    "unspsc": "24111502",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "9771": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), SIN PALETÓN, CON ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA esterilizar EN VAPOR Y GAS DE 13-15 X 25-28",
+    "unspsc": "42181501",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "9772": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), CON PALETÓN, SIN ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA ESTERILIZAR EN VAPOR Y GAS DE 18-20 X 28-35 X 4-6 cm.",
+    "unspsc": "24111502",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9774": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), CON PALETÓN, CON ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA ESTERILIZAR EN VAPOR Y GAS DE 20-23 cm X 31-35 cm X 4-6 cm.",
+    "unspsc": "42281916",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "9775": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), CON PALETÓN, SIN ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA ESTERILIZAR EN VAPOR Y GAS DE 30 X 50- 55 X 4-6 cm.",
+    "unspsc": "24111502",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "9776": {
+    "desc_igss": "BOLSA DE PAPEL Y PAPEL GRADO MÉDICO, CON PALETÓN, SIN ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA ESTERILIZAR EN VAPOR Y GAS DE 30-32 X 60- 62 X 10-12 cm.",
+    "unspsc": "24111503",
+    "level": 0,
+    "conf": 0.0,
+    "support": 18
+  },
+  "9777": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), SIN PALETÓN, SIN ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA ESTERILIZAR EN VAPOR Y GAS DE 40-42 X 58-60.",
+    "unspsc": "42281916",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "9778": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), CON PALETÓN, CON ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA esterilizar EN VAPOR Y GAS DE 50-52 X 65-67 X 8-10 cm",
+    "unspsc": "42281916",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "9835": {
+    "desc_igss": "SATIN HEMOSTATICO ABSORBIBLE. DE 5 X 10 cm. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42291607",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9841": {
+    "desc_igss": "GASA NO ADHERENTE, CON CORTE EN \"T\", CON ANTIMICROBIANO. DE 10 X 10 cm. EMPAQUE ESTÉRIL.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 12
+  },
+  "9842": {
+    "desc_igss": "GASA NO ADHERENTE, CON CORTE EN \"T\", CON ANTIMICROBIANO. DE 5 X 5 cm. EMPAQUE ESTÉRIL.",
+    "unspsc": "42000000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9845": {
+    "desc_igss": "SET DE CURACIÓN PEQUEÑO PARA SISTEMA DE PRESIÓN NEGATIVA CONSISTENTE EN: ESPONJA DE POLIURETANO DE 10 X 7.5 X 3.3cm, 1 APÓSITO ADHERIBLE Y 1 REGULADOR DE PRESIÓN NEGATIVA , EMPAQUE ESTÉRIL , DESCARTABLE .",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "9846": {
+    "desc_igss": "SET DE CURACIÓN MEDIANO PARA SISTEMA DE PRESIÓN NEGATIVA, CONSISTENTE EN : 1 ESPONJA DE POLIURETANO DE 18 X 12.5 X 3.3 cm, 2 APÓSITOS ADHERIBLES Y 1 REGULADOR DE PRESIÓN NEGATIVA. EMPAQUE ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "9847": {
+    "desc_igss": "SET DE CURACIÓN GRANDE PARA SISTEMA DE PRESIÓN NEGATIVA, CONSISTENTE EN : 1 ESPONJA DE POLIURETANO DE 26 X 15 X 3.3 cm, 2 APÓSITOS ADHERIBLES Y 1 REGULADOR DE PRESIÓN NEGATIVA.EMPAQUE ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42295451",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9849": {
+    "desc_igss": "SISTEMA DE CURACIÓN ABDOMINAL PARA SISTEMA VAC, CONSISTENTE EN: 2 ESPONJAS DE POLIURETANO PERFORADAS, 1 APÓSITO NO ADHERENTE DE POLIURETANO CON 1 ESPONJA DE POLIURETANO ENCAPSULADA Y 4 APÓSITOS ADHERENTES, Y 1 REGULADOR DE PRESIÓN NEGATIVA. EMPAQUE ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42295451",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9854": {
+    "desc_igss": "SET DE CURACIÓN PEQUEÑO IMPREGNADO DE PLATA PARA SISTEMA DE PRESIÓN NEGATIVA CONSISTENTE EN: 1 ESPONJA DE POLIURETANO IMPREGNADA DE PLATA DE 10 X 7.5 X 3.3 cm, 1 APÓSITO ADHERIBLE Y 1 REGULADOR DE PRESIÓN NEGATIVA. EMPAQUE ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9855": {
+    "desc_igss": "SET DE CURACIÓN MEDIANO, IMPREGNADO DE PLATA PARA SISTEMA PRESIÓN NEGATIVA CONSISTENTE EN: 1 ESPONJA DE POLIURETANO IMPREGNADA DE PLATA DE 18 X 12.5 X 3.3 cm, 2 APÓSITOS ADHERIBLESY 1 REGULADOR DE PRESIÓN NEGATIVA. EMPAQUE ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9865": {
+    "desc_igss": "SET PARA MEDICIÓN DE GASTO CARDÍACO, POR TERMODILUCIÓN,EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 8
+  },
+  "9867": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE DOBLE LUMEN, PEDIÁTRICO DE POLIURETANO HIDROFÍLICO, IMPREGNADO DE MINOCICLINA Y RIFAMPCINA DE 4FR 5 A 8 cm. DE LONGITUD, RADIOPACO, EMPAQUE INDIVIDUAL, CON DISPOSITIVO PARA FIJACIÓN A PIEL, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9868": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE DOBLE LUMEN, PEDIÁTRICO DE POLIURETANO HIDROFÍLICO, IMPREGNADO DE MINOCICLINA Y RIFAMPCINA DE 4FR 12 A 15 cm. DE LONGITUD, RADIOPACO, EMPAQUE INDIVIDUAL, CON DISPOSITIVO PARA FIJACIÓN A PIEL, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9869": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE DOBLE LUMEN, PEDIÁTRICO DE POLIURETANO HIDROFÍLICO, IMPREGNADO DE MINOCICLINA Y RIFAMPCINA DE 5FR 5 A 8 cm. DE LONGITUD, RADIOPACO, EMPAQUE INDIVIDUAL, CON DISPOSITIVO PARA FIJACIÓN A PIEL, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9870": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE DOBLE LUMEN, PEDIÁTRICO DE POLIURETANO HIDROFÍLICO, IMPREGNADO DE MINOCICLINA Y RIFAMPCINA DE 5FR 12 A 15 cm. DE LONGITUD, RADIOPACO, EMPAQUE INDIVIDUAL, CON DISPOSITIVO PARA FIJACIÓN A PIEL EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9871": {
+    "desc_igss": "SISTEMA DE VENOCLISIS PARA BOMBA DE INFUSION MICRO (CASSETTE). EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42000000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9883": {
+    "desc_igss": "INJERTO VASCULAR DE POLITETRAFLUOROETILENO(PTFE), IMPREGNADO DE CARBÓN PROLÍTICO 6 mm X 70 cm. EMPAQUE DOBLE, ESTÉRIL.",
+    "unspsc": "42296006",
+    "level": 8,
+    "conf": 1.0,
+    "support": 5
+  },
+  "9884": {
+    "desc_igss": "INJERTO VASCULAR DE POLITETRAFLUOROETILENO(PTFE), IMPREGNADO DE CARBÓN PROLÍTICO 7 mm X 70 cm. EMPAQUE DOBLE, ESTÉRIL.",
+    "unspsc": "42296006",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "9885": {
+    "desc_igss": "INJERTO VASCULAR DE POLITETRAFLUOROETILENO(PTFE), IMPREGNADO DE CARBÓN PROLÍTICO 8 mm X 70 cm. EMPAQUE DOBLE, ESTÉRIL.",
+    "unspsc": "42296006",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9888": {
+    "desc_igss": "INJERTO VASCULAR DE POLITETRAFLUOROETILENO(PTFE), IMPREGNADO DE CARBÓN PROLÍTICO 6 mm X 40 cm. EMPAQUE DOBLE, ESTÉRIL.",
+    "unspsc": "42296006",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9890": {
+    "desc_igss": "SÁBANA TÉRMICA PARA PEDIATRÍA, ELABORADA CON DOS PLIEGOS DE POLIETILENO TRILAMINAR CON SUPERFICIE NO TRENZADA, CALENTADA POR MECANISMO DE CONVEccIÓN. DESCARTABLE. 63 cm ANCHO, 104 cm LONGITUD.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9891": {
+    "desc_igss": "PIERNERA DE COMPRESIÓN NEUMÁTICA DE TRES CÁMARAS CON CONECTORES PLÁSTICOS, TAMAÑO MEDIANO. PARA BOMBA DE COMPRESIÓN SECUENCIAL.",
+    "unspsc": "42142802",
+    "level": 0,
+    "conf": 0.0,
+    "support": 7
+  },
+  "9892": {
+    "desc_igss": "PIERNERA DE COMPRESIÓN NEUMÁTICA DE TRES CÁMARAS CON CONECTORES PLÁSTICOS, TAMAÑO GRANDE. PARA BOMBA DE COMPRESIÓN SECUENCIAL.",
+    "unspsc": "40161513",
+    "level": 0,
+    "conf": 0.0,
+    "support": 10
+  },
+  "9911": {
+    "desc_igss": "SET DE CATÉTER URETERAL TIPO DOBLE \"J\" DE POLIURETANO ALIFATICO, No.3 FR, DE 10 A 16 cm. DE LONGITUD, CON AGUJEROS EN LOS DOS EXTREMOS, RADIOPACO, CON GUÌA TEFLONADA FLEXIBLE, CON INTRODUCTOR, CON SUTURA, CON 1 CLAMP, EMPAQUE INDIVIDUAL DOBLE, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9912": {
+    "desc_igss": "SET DE CATÉTER URETERAL TIPO DOBLE \"J\" DE POLIURETANO ALIFATICO, NO.5 FR, DE 14 A 16 cm. DE LONGITUD, CON AGUJEROS EN LOS DOS EXTREMOS, RADIOPACO, CON GUÌA TEFLONADA FLEXIBLE, CON INTRODUCTOR, CON SUTURA, CON 1 CLAMP, EMPAQUE INDIVIDUAL DOBLE, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "9925": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO EXPANDIBLE No. 8-0, DOBLE AGUJA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.2. (6.5 mm), EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9942": {
+    "desc_igss": "RECARGA DE 30 mm,CÓDIGO AZUL, CON GRAPAS DE 3.5 mm, CON CUCHILLA PROPIA, PARA ENGRAPADORA LÍNEAL CORTANTE ENDOSCÓPICA UNIVERSAL. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9944": {
+    "desc_igss": "RECARGA DE 45 mm,CÓDIGO AZUL, CON GRAPAS DE 3.5 mm, CON CUCHILLA PROPIA, PARA ENGRAPADORA LÍNEAL CORTANTE ENDOSCÓPICA UNIVERSAL. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9946": {
+    "desc_igss": "RECARGA DE 60 mm,CÓDIGO AZUL, CON GRAPAS DE 3.5 mm, CON CUCHILLA PROPIA, PARA ENGRAPADORA LÍNEAL CORTANTE ENDOSCÓPICA UNIVERSAL. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9947": {
+    "desc_igss": "RECARGA DE 60 mm,CÓDIGO VERDE, CON GRAPAS DE 4.8 mm, CON CUCHILLA PROPIA, PARA ENGRAPADORA LÍNEAL CORTANTE ENDOSCÓPICA UNIVERSAL. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9956": {
+    "desc_igss": "PINZA BIPOLAR MODIFICADA PARA CIRUGÍA ABIERTA, DE PRECISIÓN; DE 16.5 cm DE LONGITUD, PARA SELLADO DE VASOS DE 1 A 7 mm, COMPATIBLE PARA EQUIPO EXISTENTE EN LA UNIDAD. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42291802",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9984": {
+    "desc_igss": "ELECTRODO ACTIVO MONOPOLAR PARA LÁPIZ DE UNIDAD DE ELECTROCIRUGÍA, CON PUNTA DE ESPÁTULA, CON MANGA AISLANTE DEL ELECTRODO, RECUBRIMIENTO DE ELASTÓMERO DE SILICÓN O POLÍMERO HOMÓLOGO. LONGITUD DE 16.5 cm. COMPATIBLE PARA USO EN EQUIPO EXISTENTE EN LA UNIDAD. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42141808",
+    "level": 0,
+    "conf": 0.0,
+    "support": 9
+  },
+  "10656": {
+    "desc_igss": "APLICADOR CON ESPONJA CON YODOFORT 7.5 %, ALCOHOL ISOPROPÍLICO AL 74%, DE 26 ml. EMPAQUE INDIVIDUAL. ESTÉRIL",
+    "unspsc": "42141502",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10679": {
+    "desc_igss": "ESTILETE O GUÍA PARA INTUBACIÓN OROTRAQUEAL, TAMAÑO ADULTO, CON PROTECCION O PUNTA ROMA, FLEXIBLE. DESCARTABLE. EMPAQUE INDIVIDUAL.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "10721": {
+    "desc_igss": "PLANCHA DE GEL DE SILICÓN, DE 10 cm X 10 cm. PARA PRESOTERAPIA DE CICATRICES.",
+    "unspsc": "13102018",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10727": {
+    "desc_igss": "CIRCUITO PARA VENTILADOR DE TRANSPORTE, DESCARTABLE",
+    "unspsc": "42272209",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10730": {
+    "desc_igss": "MASCARILLA ANATOMICA PARA ANESTESIA, INFLABLE, DESCARTABLE, No. 4 , PARA ADULTO, LIBRE DE LÁTEX. NO ESTÉRIL.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10731": {
+    "desc_igss": "MASCARILLA LARÍNGEA DE SILICÓN GRADO MÉDICO, No. 1.5 LIBRE DE LÁTEX, CON AGUJERO AUXILIAR DE VÍA AÉREA, CON ESTILETE. RESISTENTE A PROCESO DE AUTOCLAVE. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10732": {
+    "desc_igss": "MASCARILLA LARÍNGEA DE SILICÓN GRADO MÉDICO, No. 2 LIBRE DE LÁTEX, CON AGUJERO AUXILIAR DE VÍA AÉREA, CON ESTILETE. RESISTENTE A PROCESO DE AUTOCLAVE. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10733": {
+    "desc_igss": "MASCARILLA LARÍNGEA DE SILICÓN GRADO MÉDICO, No. 2.5 LIBRE DE LÁTEX, CON AGUJERO AUXILIAR DE VÍA AÉREA, CON ESTILETE. RESISTENTE A PROCESO DE AUTOCLAVE. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10734": {
+    "desc_igss": "MASCARILLA LARÍNGEA DE SILICÓN GRADO MÉDICO, No. 3 LIBRE DE LÁTEX, CON AGUJERO AUXILIAR DE VÍA AÉREA, CON ESTILETE. RESISTENTE A PROCESO DE AUTOCLAVE. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10735": {
+    "desc_igss": "MASCARILLA LARÍNGEA DE SILICÓN GRADO MÉDICO, No. 3.5 LIBRE DE LÁTEX, CON AGUJERO AUXILIAR DE VÍA AÉREA, CON ESTILETE. RESISTENTE A PROCESO DE AUTOCLAVE. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10736": {
+    "desc_igss": "MASCARILLA LARÍNGEA DE SILICÓN GRADO MÉDICO, No. 4 LIBRE DE LÁTEX, CON AGUJERO AUXILIAR DE VÍA AÉREA, CON ESTILETE. RESISTENTE A PROCESO DE AUTOCLAVE. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10737": {
+    "desc_igss": "MASCARILLA LARÍNGEA DE SILICÓN GRADO MÉDICO, No. 4.5 LIBRE DE LÁTEX, CON AGUJERO AUXILIAR DE VÍA AÉREA, CON ESTILETE. RESISTENTE A PROCESO DE AUTOCLAVE. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10738": {
+    "desc_igss": "DICLOROISOCIANURATO DE SODIO TABLETA 5 g. FRASCO DE 50 Tbs.",
+    "unspsc": "12141901",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "10741": {
+    "desc_igss": "MASCARILLA NASO BUCAL PARA VENTILACIÓN MECÁNICA NO INVASIVA, MEDIANA, TRANSPARENTE, ANATÓMICA, CON SOPORTE PARA APOYO EN REGIÓN FRONTAL. CON BOLSA DE AIRE O GEL TERMOLABIL EN EL BORDE. HIPOALÉRGICO. CON ARNES, EMPAQUE INDIVIDUAL, ESTÉRIL. DESCARTABLE",
+    "unspsc": "42270000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10742": {
+    "desc_igss": "MASCARILLA NASO BUCAL PARA VENTILACIÓN MECÁNICA NO INVASIVA, GRANDE, TRANSPARENTE, ANATÓMICA, CON SOPORTE PARA APOYO EN REGIÓN FRONTAL. CON BOLSA DE AIRE O GEL TERMOLÁBIL EN EL BORDE. HIPOALÉRGICO. CON ARNES, EMPAQUE INDIVIDUAL, ESTÉRIL. DESCARTABLE",
+    "unspsc": "42270000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "14702": {
+    "desc_igss": "MASCARILLA LARÍNGEA DE SILICÓN GRADO MÉDICO, NO. 1 LIBRE DE LÁTEX, CON AGUJERO AUXILIAR DE VÍA AÉREA, CON ESTILETE. RESISTENTE A PROCESO DE AUTOCLAVE. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "14720": {
+    "desc_igss": "APÓSITO DE TELA PROTECTORA, NO TEJIDA, AUTOADHESIVA, HIPOALÉRGICA. ROLLO DE 20 - 30 cm X 8 - 10 m.",
+    "unspsc": "42311531",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "14721": {
+    "desc_igss": "TUBO DE VINIL TRANSPARENTE PARA ASPIRACIÓN DE SECRECIONES, CON ADAPTADORES EN LOS EXTREMOS, 3/16\" DE DIÁMETRO INTERNO Y 72\" DE LONGITUD MÍNIMA.",
+    "unspsc": "42293603",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "14723": {
+    "desc_igss": "UNIDAD DE DRENAJE TORACICO (TORACOSTOMÍA), CON RECIPIENTE DE POLICARBÓNATO, DE 1 CÁMARA, RESISTENTE A QUEBRADURAS, CAPACIDAD RECOLECTORA DE 2000 A 2500 ml, CON CONECTOR PARA DRENAJE, CON CIERRE HERMÉTICO. EMPAQUE INDIVIDUAL, ESTÉRIL. LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42295453",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "14728": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE POLIURETANO HIDROFÍLICO, UN LUMEN NO. 16G/5FR DE 20 A 30cm DE LARGO, MATERIAL RADIOPACO, CON DILATADOR Y GUÍA HIDROFÍLICA, CON DISPOSITIVO PARA FIJACIÓN A PIEL, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42221503",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "14754": {
+    "desc_igss": "ESPECULO VAGINAL DESCARTABLE DE PVC RIGIDO TRANSPARENTE NO ESTÉRIL, TAMAÑO MEDIANO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "14757": {
+    "desc_igss": "AGUJA DESCARTABLE No. 20G X 1 ½\", TRIBISELADA Y SILICONIZADA, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS.",
+    "unspsc": "42142523",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "14788": {
+    "desc_igss": "APÓSITO COLAGENICO CON ALGINATO DE CALCIO , DE 4\" A 6\" X 8\" A 10\", EMPAQUE INDIVIDUAL, ESTÉRIL.",
+    "unspsc": "42311500",
+    "level": 6,
+    "conf": 1.0,
+    "support": 4
+  },
+  "14803": {
+    "desc_igss": "SISTEMA CERRADO DE ASPIRACIÓN DE TRAQUEOSTOMÍA 10 FR, CONSISTENTE EN : ADAPTADOR EN \"T\" A CÁNULA DE TRAQUEOSTOMÍA, CATÉTER DE ASPIRACIÓN NUMERADO Y COBERTOR TRANSPARENTE, VÁLVULA DE CIERRE DE SUCCIÓN, PUERTO(S) PARA LAVADO(S) DE UNA SOLA VÍA, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271904",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "14806": {
+    "desc_igss": "SÁBANA TÉRMICA PARA ADULTO, ELABORADA CON DOS PLIEGOS DE POLIETILENO TRILAMINAR CON SUPERFICIE NO MULTIFILAMENTO TRENZADA, CALENTADA POR MECANISMO DE CONVEccIÓN. DESCARTABLE. 102 cm ANCHO, 165 cm LONGITUD.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15009": {
+    "desc_igss": "APÓSITO CON PARTE CENTRAL ABSORBENTE, ADHESIVO TRANSPARENTE DE 9 X 25cm, EMPAQUE INDIVIDUAL , ESTÉRIL DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "15011": {
+    "desc_igss": "APÓSITO DE PELÍCULA TRANSPARENTE CON REFUERZO DE TELA PARA FIJACIÓN DE CATÉTER CENTRAL DE 8.5 X 10.5cm, HIPOALERGÉNICO, AUTOADHESIVO, ESTÉRIL, EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42311531",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15022": {
+    "desc_igss": "BOLSA TRANSPARENTE PARA ALIMENTACIÓN PARENTERAL EVA (ETIL-VINIL-ACETATO), CAPACIDAD 250 ml, ESCALA GRADUADA DE VOLUMEN, CON MECANISMO LUMINO PROTECTOR , UNI O BICAMERAL, DESCARTABLE, ADAPTABLE A MÁQUINA MEZCLADORA EXISTENTE EN LA UNIDAD. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE..",
+    "unspsc": "47121708",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15023": {
+    "desc_igss": "BOLSA TRANSPARENTE PARA ALIMENTACIÓN PARENTERAL EVA (ETIL-VINIL-ACETATO), CAPACIDAD 500 ml, ESCALA GRADUADA DE VOLUMEN, CON MECANISMO LUMINO PROTECTOR , UNI O BICAMERAL, DESCARTABLE, ADAPTABLE A MÁQUINA MEZCLADORA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE..",
+    "unspsc": "47121708",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15025": {
+    "desc_igss": "BRAZALETE PARA MONITOR DE PRESIÓN ARTERIAL NO INVASIVA, SIN BOLSA, DE 1 O 2 TUBOS, CON CIERRE VELCRO PARA AJUSTE. LIBRE DE LÁTEX. PARA CIRCUNFERENCIA DE BRAZO MEDIANO ADULTO DESCARTABLE.",
+    "unspsc": "53102508",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "15026": {
+    "desc_igss": "BRAZALETE PARA MONITOR DE PRESIÓN ARTERIAL NO INVASIVA, SIN BOLSA, DE 1 O 2 TUBOS, CON CIERRE VELCRO PARA AJUSTE. LIBRE DE LÁTEX. PARA CIRCUNFERENCIA DE BRAZO PEQUEÑO ADULTO DESCARTABLE.",
+    "unspsc": "53102508",
+    "level": 0,
+    "conf": 0.0,
+    "support": 2
+  },
+  "15041": {
+    "desc_igss": "CÁNULA BINASAL PARA OXÍGENO, DE MATERIAL DE SILICÒN CON SOSTENEDOR INCORPORADO, PARA ADULTOS, EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42271709",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15053": {
+    "desc_igss": "CATÉTER DE RADIOFRECUENCIA PARA ABLACIÓN, SEGMENTAL ENDOVENOSA DE 7 FR ( 2.33mm) Y 60 cm DE LARGO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "26112001",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15063": {
+    "desc_igss": "CATÉTER SUBCLAVIO DE TRIPLE LUMEN, PEDIÁTRICO DE POLIURETANO HIDROFÍLICO, DE 4FR, 5 A 8 cm. DE LONGITUD, RADIOPACO, CON DISPOSITIVO PARA FIJACIÓN A PIEL, LIBRE DE PIRÓGENOS, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "15065": {
+    "desc_igss": "CATÉTER VASCULAR UMBILICAL No. 5 FR X DE 12 A 16 \", DE TRIPLE LUMEN, TRANSPARENTE, CON ESCALA EN CENTIMETROS A PARTIR DE 5 cm., RADIOPACO, DE TEFLÓN O POLIURETANO, CON PUNTA ROMA, AGUJEROS LATERALES, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42221506",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15088": {
+    "desc_igss": "DONA DE POLÍMERO SECO PARA CABEZA DE ADULTO (8-10 X 8 - 10 X 7- 8\".)",
+    "unspsc": "42141705",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "15111": {
+    "desc_igss": "ENGRAPADORA CORTANTE CON CABEZAL CURVO Y PIN DE RESECCIÓN ANTERIOR BAJA, LÍNEA DE GRAPADO DE 4.8mm, EMPAQUE INDIVIDUAL, ESTÉRIL DESCARTABLE.",
+    "unspsc": "42312010",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15122": {
+    "desc_igss": "EXTRACTOR DE VESÍCULA, DE 10 mm, CON ROTACIÓN DE 360 GRADOS. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42291802",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15130": {
+    "desc_igss": "FIJADOR DE TUBO OROTRAQUEAL CON BANDAS ADHESIVAS PARA FIJAR A PIEL PARA NEONATOS",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15131": {
+    "desc_igss": "FIJADOR PARA TUBO OROTRAQUEAL CON BANDAS ADHESIVAS PARA FIJAR A PIEL PARA ADULTO.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "15132": {
+    "desc_igss": "FILTRO DE NITINOL PARA VENA CAVA PARA COLOCACION VÍA VENA FEMORAL O VENA YUGULAR, EMPAQUE INDIVIDUAL, ESTÉRIL,LIBRE DE PIRÓGENOS, ESTÉRIL",
+    "unspsc": "41104901",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "15136": {
+    "desc_igss": "GASA IMPREGNADA DE PETROLATO DE 3 \" X 18 \", EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 9
+  },
+  "15139": {
+    "desc_igss": "GUANTE DE NITRILO, NO ESTÉRIL TAMAÑO GRANDE (L), LIBRE DE LÁTEX, SIN TALCO.UNIDAD DE DESPACHO: CAJA DE 100 UNIDADES.",
+    "unspsc": "42132200",
+    "level": 6,
+    "conf": 1.0,
+    "support": 8
+  },
+  "15140": {
+    "desc_igss": "GUANTE DE NITRILO, NO ESTÉRIL TAMAÑO MEDIANO (M)LIBRE DE LÁTEX, SIN TALCO.UNIDAD DE DESPACHO: CAJA DE 100 UNIDADES.",
+    "unspsc": "42132200",
+    "level": 6,
+    "conf": 1.0,
+    "support": 7
+  },
+  "15141": {
+    "desc_igss": "GUANTE DE NITRILO, NO ESTÉRIL TAMAÑO PEQUEÑO (S)LIBRE DE LÁTEX, SIN TALCO.UNIDAD DE DESPACHO: CAJA DE 100 UNIDADES.",
+    "unspsc": "42132200",
+    "level": 6,
+    "conf": 0.875,
+    "support": 8
+  },
+  "15200": {
+    "desc_igss": "KIT DE HEMOSTÁTICO DE GELATINA ABSORBIBLE EN POLVO INCLUYE: 2 JERINGAS Y ADAPTADOR PARA LA MEZCLA, CÁNULA FLEXIBLE Y ESTÁNDAR.",
+    "unspsc": "42311531",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15220": {
+    "desc_igss": "MASCARILLA NASO BUCAL PROTECTORA , DESCARTABLE DE 3 CAPAS CON FILTRO ANTICONTAMINANTE INCORPORADO, CINTAS ELASTICAS, TIPO N 95.",
+    "unspsc": "42000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 6
+  },
+  "15226": {
+    "desc_igss": "MATRIZ DE HUESO DESMINERALIZADO, MEZCLADO CON HUESO ESPONJOSO, 100% HUMANA TIPO PUTTY (MASILLA) EN JERINGA DE 01 cm. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42321505",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "15229": {
+    "desc_igss": "MEDIA DE COMPRESIÓN GRADUADA DE 20-30mmHG, TAMAÑO GRANDE Y /O EXTRAGRANDE, HASTA LA RODILLA CON BANDA DE SUJECIÓN ANTIDESLIZANTE EN EL EXTREMO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15230": {
+    "desc_igss": "MEDIAS DE COMPRESIÓN GRADUADA, 20-30 mmHG, TAMAÑO GRANDE Y / O EXTRAGRANDE, TIPO PANTY . COLOR NATURAL ( USO EXCLUSIVO CLINICA DE VENAS)",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15231": {
+    "desc_igss": "MEDIAS DE COMPRESIÓN GRADUADA, 20-30 mmHG, TAMAÑO MEDIANA, TIPO PANTY . COLOR NATURAL ( USO EXCLUSIVO CLINICA DE VENAS)",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15249": {
+    "desc_igss": "ORTO-PHTHALALDEHIDO AL 0.5% - 0.6% GALÓN CON TIRAS DE PRUEBA DE CONCENTRACION MÍNIMA RECOMENDADA.",
+    "unspsc": "12141801",
+    "level": 8,
+    "conf": 0.8,
+    "support": 10
+  },
+  "15266": {
+    "desc_igss": "PINZA LAPAROSCÓPICA CON PUNTA EN FORMA DE GANCHO HOOK, COMPATIBLE CON SISTEMA DEL EQUIPO EXISTENTE EN LA UNIDAD, DE 5mm DE DIÁMETRO, ROTACIÓN DE 360 GRADOS, ACTIVACÍON MANUAL. EMPAQUE INDIVIDUAL ESTÉRIL, DESCARTABLE",
+    "unspsc": "41122404",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "15328": {
+    "desc_igss": "SONDA DE FOLEY 22FR, CON BALÓN DE 30-50ml, TRIPLE LUMEN PARA IRRIGACIÓN CONTÍNUA DESCARTABLE, ESTÉRIL EMPAQUE DOBLE",
+    "unspsc": "42142711",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "15332": {
+    "desc_igss": "SONDA LEVÍN NASOGÁSTRICA DE PVC TRANSPARENTE No. 10FR, GRADUADA DE 40 A 48\" DE LARGO CON AGUJEROS LATERALES DISTALES, LÍNEA CENTINELA RADIOPACA , PUNTA ATRAUMÁTICA, DESCARTABLE, CONECTOR CÓNICO INTEGRADO.",
+    "unspsc": "42293603",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15338": {
+    "desc_igss": "SONDA PARA GASTROSTOMÍA QUIRÚRGICA 28FR DE SILICONA GRADO MÉDICO, CON CONECTOR UNIVERSAL, RADIOPACA CON DISPOSITIVO DE RETENCIÓN EXTERNA, MÓVIL, CON PUNTA REDONDA Y BALÓN GÁSTRICO DE 20-30cc.",
+    "unspsc": "42293603",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "15339": {
+    "desc_igss": "SUJETADOR PARA CÁNULA DE TRAQUEOSTOMÍA CON BANDAS DE VELCRO LIBRES DE LÁTEX DESCARTABLE PARA ADULTO",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15355": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO NO. 3-0, AGUJA CURVA, 3/8 CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR. 2.3.3.3.1. (19 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15357": {
+    "desc_igss": "SUTURA ABSORBIBLE SINTÉTICA MULTIFILAMENTO TRENZADA CON RECUBRIMIENTO NO. 5-0, AGUJA CURVA, 3/8 CÍRCULO, PUNTA TRIANGULAR REVERSO CORTANTE, TRIANGULAR. 2.3.2.3.1. (19 mm). EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, LARGO DE HEBRA MÍNIMO 65cm.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15367": {
+    "desc_igss": "SUTURA NO ABSORBIBLE SINTÉTICA MONOFILAMENTO EXPANDIBLE No. 7-0, DOBLE AGUJA, 1/2 CÍRCULO, PUNTA CÓNICA CILÍNDRICA. 2.4.0.1.2. (13mm), EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS.",
+    "unspsc": "42312201",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15397": {
+    "desc_igss": "TUBO ENDOBRONQUIAL No. 28 GRADUADO, CON GUÍA, DE DOBLE LUMEN, PARA VENTILACIÓN SELECTIVA DE BRONQUIO DERECHO CON BALÓN RADIOPACO TRAQUEAL Y BRONQUIAL ADAPTADOR DE TUBO A CIRCUITO, LÍNEA RADIOPACA Y PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42271912",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15399": {
+    "desc_igss": "TUBO ENDOBRONQUIAL No. 32 GRADUADO, CON GUÍA, DE DOBLE LUMEN, PARA VENTILACIÓN SELECTIVA DE BRONQUIO DERECHO CON BALÓN RADIOPACO TRAQUEAL Y BRONQUIAL ADAPTADOR DE TUBO A CIRCUITO, LÍNEA RADIOPACA Y PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42271912",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15400": {
+    "desc_igss": "TUBO ENDOBRONQUIAL No. 28 GRADUADO, CON GUÍA, DE DOBLE LUMEN, PARA VENTILACIÓN SELECTIVA DE BRONQUIO IZQUIERDO CON BALÓN RADIOPACO TRAQUEAL Y BRONQUIAL ADAPTADOR DE TUBO A CIRCUITO, LÍNEA RADIOPACA Y PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42271912",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15402": {
+    "desc_igss": "TUBO ENDOBRONQUIAL No. 32 GRADUADO, CON GUÍA, DE DOBLE LUMEN, PARA VENTILACIÓN SELECTIVA DE BRONQUIO IZQUIERDO CON BALÓN RADIOPACO TRAQUEAL Y BRONQUIAL ADAPTADOR DE TUBO A CIRCUITO, LÍNEA RADIOPACA Y PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271912",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15404": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 4, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "42271902",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15405": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 4.5, CON ESCALA DE cm EN cm, SIN BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "42271900",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15406": {
+    "desc_igss": "TUBO ENDOTRAQUEAL DE PVC No. 5.5, CON ESCALA DE cm EN cm, CON BALÓN DE BAJA PRESIÓN Y ALTO VOLUMEN, CON CONECTOR DE 15 mm., LÍNEA RADIOPACA, PUNTA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL,DESCARTABLE.",
+    "unspsc": "42271900",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15445": {
+    "desc_igss": "APLICADOR DE CLIP DE 5 mm DE DIÁMETRO, CON CONTADOR DIGITAL DEL NÚMERO DE CLIPS, CON 16 A 18 CLIPS DE TITANIO CON SISTEMA DE SEGURIDAD EN EL CIERRE, PARA CIRUGÍA VIDEOLAPAROSCÓPICA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42202102",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15454": {
+    "desc_igss": "APÓSITO IMPREGNADO CON GLUCONATO DE CLORHEXIDINA, PARA USO EN PUNTO DE INSERCIÓN DE CATÉTERES ENDOVENOSOS INVASIVOS, DE 1.5 .- 2 cm DE DIÁMETRO Y ORIFICIO DE 1.2 - 2 mm. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42311506",
+    "level": 8,
+    "conf": 0.9231,
+    "support": 13
+  },
+  "15457": {
+    "desc_igss": "APÒSITO DE POLIURETANO TRANSPARENTE DE 3 - 4 cm X 5 - 6 cm, CON CORTE SUPERIOR, PARA SUJECIÓN DE CATÉTER, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42311500",
+    "level": 6,
+    "conf": 1.0,
+    "support": 57
+  },
+  "15462": {
+    "desc_igss": "BATÓN DE CINTA QUIRÚRGICA MICROPOROSA DE 1\" X 10 YARDAS",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "15463": {
+    "desc_igss": "BATÓN DE CINTA QUIRÚRGICA MICROPOROSA DE 1/2\" X 10 YARDAS",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15464": {
+    "desc_igss": "BATÓN DE CINTA QUIRÚRGICA MICROPOROSA DE 2\" X 10 YARDAS",
+    "unspsc": "42310000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15465": {
+    "desc_igss": "BATÓN DE CINTA QUIRÚRGICA MICROPOROSA DE 3\" X 10 YARDAS",
+    "unspsc": "42312005",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15470": {
+    "desc_igss": "BOQUILLA DE CARTÓN, SIN FILTRO, PARA ESPIROMETRÍA DIGITAL, COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD, EMPAQUE INDIVIDUAL, DESCARTABLE",
+    "unspsc": "60131509",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15488": {
+    "desc_igss": "CÁNULA DE MAYO PARA ADULTO TIPO GÜEDEL DE CLORURO DE POLIVINILO, LIBRE DE LÁTEX No 10 (100 mm), CON REFUERZO EN ÁREA DE MORDIDA REDONDEADO, ATRAUMÀTICO. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15490": {
+    "desc_igss": "CÁNULA BINASAL DE CLORURO DE POLIVINILO O DE SILICÓN CON DISEÑO DE PUNTA DE NARIZ CURVADA,TAMAÑO PEDIÁTRICO, PARA SISTEMAS DE ALTO FLUJO",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15503": {
+    "desc_igss": "SET DE CATÉTER PERCUTÁNEO DE INSERCIÒN PERIFÉRICA HIDRÒFILO No. 1.9 FR DE DOBLE LÚMEN DE 40 A 70 cm DE LONGITUD, RADIOPACO, CON GUÍA HIDROFÍLICA, AGUJA, JERINGA CON DISPOSITIVO DE FIJACIÒN A PIEL, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42221504",
+    "level": 8,
+    "conf": 1.0,
+    "support": 15
+  },
+  "15531": {
+    "desc_igss": "FIBRA REHUSABLE PARA PROCEDIMIENTOS LASSER 365 MICRONES, LONGITUD DE 300 cm ,COMPATIBLE CON EQUIPO LASSER EXISTENTE EN LA UNIDAD.",
+    "unspsc": "10211505",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15542": {
+    "desc_igss": "GUÍA (ESTILETE) PARA INTUBACIÓN OROTRAQUEAL, TAMAÑO PEDIÁTRICO, CON PROTECCIÓN DE PUNTA ROMA, DESCARTABLE, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "51171820",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "15562": {
+    "desc_igss": "INFUSOR ELASTOMÉRICO, RESERVORIO INFLABLE SE SILICÓN, FILTRO DE 1.2 MICRAS, TUBO NO COLAPSABLE DE 60 A 275 ml DE CAPACIDAD, FLUJOS FINOS, EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15568": {
+    "desc_igss": "JERINGA DE 20 ml FOTOPROTEGIDA PARA PERFUSOR, CON DOSIFICADOR EN EL ÉMBOLO Y LÍNEA INFUSORA FOTOPROTEGIDA CON ACOPLE LUER LOCK Y ESCALA DOSIFICADORA EN ml. EMPAQUE INDIVIDUAL ESTÉRIL DESCARTABLE",
+    "unspsc": "42142609",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15569": {
+    "desc_igss": "JERINGA DE 50 ml FOTOPROTEGIDA PARA PERFUSOR, CON DOSIFICADOR EN EL ÉMBOLO Y LÍNEA INFUSORA FOTOPROTEGIDA CON ACOPLE LUER LOCK. EMPAQUE INDIVIDUAL ESTÉRIL DESCARTABLE",
+    "unspsc": "42142609",
+    "level": 0,
+    "conf": 0.0,
+    "support": 6
+  },
+  "18850": {
+    "desc_igss": "MEMBRANA ANTIMICROBIANA, DE HIDROALGINATO DE PLATA DE 11 cm X 11cm, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "40161507",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "18861": {
+    "desc_igss": "PINZA BIPOLAR EN BAYONETA COMPATIBLE CON EQUIPO DE ELECTROCIRUGÍA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42291802",
+    "level": 0,
+    "conf": 0.0,
+    "support": 10
+  },
+  "18863": {
+    "desc_igss": "PINZA BIPOLAR PARA CIRUGÌA ABIERTA, CON VÀSTAGO DE ALUMINIO, MANDÌBULA CURVA, 17 cm LONGUITUD, SELLADO DE VASOS HASTA DE 5 mm, ROTACIÒN DE 240 GRADOS, CON HOJA ACTIVA DE 16 mm. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42291802",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "18866": {
+    "desc_igss": "PINZA BIPOLAR PARA VIDEOCIRUGÌA DE 5 mm DE DIÁMETRO CON VÀSTAGO DE 35 cm, PUNTA CURVA, QUE MIDA LA IMPEDANCIA DEL TEJIDO, SELLA VASOS DE HASTA 7 mm, EMPAQUE INDIVIDUAL ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42291802",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "18870": {
+    "desc_igss": "PINZA BIPOLAR PARA VIDEOCIRUGÌA DE 5 mm DE DIÁMETRO CON VÀSTAGO DE15 cm, PUNTA CURVA, QUE MIDA LA IMPEDANCIA DEL TEJIDO, SELLA VASOS DE HASTA 7 mm, ROTACIÒN DE 360 GRADOS. EMPAQUE INDIVIDUAL ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42291802",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "18883": {
+    "desc_igss": "RECARGA 30 mm CON CUCHILLA PROPIA, PARA ENDO ENGRAPADORA UNIVERSAL, CÓDIGO MORADO, DE TRES FILAS DE GRAPAS DE TITANIO DE CADA LADO, ESCALONADAS DE 3.0 mm LA INTERNA, 3.5 mm LA INTERMEDIA Y 4.0 mm LA EXTERNA. EMPAQUE INDIVIDUAL ESTÉRIL. DESCARTABLE",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "18884": {
+    "desc_igss": "RECARGA 30 mm CON CUCHILLA PROPIA, PARA ENDO ENGRAPADORA UNIVERSAL ARTICULABLE CÓDIGO BEIGE, CON TRES FILAS DE GRAPAS DE TITANIO DE CADA LADO, MEDIDAS DE 2.0 mm LA INTERNA, 2.5 mm LA INTERMEDIA Y 3.0 mm LA EXTERNA. EMPAQUE INDIVIDUAL, ESTÉRIL. DESCARTABLE",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "18885": {
+    "desc_igss": "RECARGA 60 mm CON CUCHILLA PROPIA PARA ENDO ENGRAPADORA UNIVERSAL ARTICULABLE, CÓDIGO MORADO CON TRES FILAS DE GRAPAS DE TITANIO DE CADA LADO, ESCALONADAS, MEDIDAS DE 3.0 mm LA INTERNA, 3.5 mm LA INTERMEDIA Y 4.0 mm LA EXTERNA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "18886": {
+    "desc_igss": "RECARGA 60 mm CON CUCHILLA PROPIA PARA ENDO ENGRAPADORA UNIVERSAL ARTICULABLE, CON TRES FILAS DE GRAPAS DE TITANIO DE CADA LADO, ESCALONADAS, MEDIDAS DE 4.3 mm LA INTERNA, 4.5 mm LA INTERMEDIA Y 5.0 mm LA EXTERNA. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "18887": {
+    "desc_igss": "RECARGA 60 mm CON CUCHILLA PROPIA PARA ENDO ENGRAPADORA UNIVERSAL, CÓDIGO MORADO CON TRES FILAS DE GRAPAS DE TITANIO DE CADA LADO, ESCALONADAS, MEDIDAS DE 4.0 mm LA INTERNA, 4.5 mm LA INTERMEDIA Y 5.0 mm LA EXTERNA. EMPAQUE INDIVIDUAL, ESTÉRIL. DESCARTABLE",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "18888": {
+    "desc_igss": "RECARGA 45 mm CON CUCHILLA PROPIA PARA ENDO ENGRAPADORA UNIVERSAL, CÓDIGO BEIGE, CON TRES FILAS DE GRAPAS DE TITANIO DE CADA LADO, MEDIDAS DE 2.0 mm INTERNO, 2.5 mm INTERMEDIA, Y 3.0 mm EXTERNA, . EMPAQUE INDIVIDUAL, ESTÉRIL. DESCARTABLE",
+    "unspsc": "42312012",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "18894": {
+    "desc_igss": "SENSOR NO INVASIVO CEREBRAL/SOMÁTICO CON ESPECTROSCOPÍA CERCANO AL INFRAROJO PARA LA MONITORIZACIÓN DE LA SATURACIÓN REGIONAL DE OXIGENO ESPECÍFICA DE CADA LOCALIZACIÓN RS02, MATERIAL LIBRE DE LÁTEX Y LIBRE DE PVC, . EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42181803",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "18895": {
+    "desc_igss": "SENSOR PARA MONITOREO DE LA PROFUNDIDAD DE LA CONCIENCIA, PARA ADULTO, FLEXIBLE DE 4 CONECTORES NUMERADOS Y ENGOMADOS, DE ADHESION QUE SOBREPASA LA EPIDERMIS, LARGO 26 - 28 cm, LIBRE DE LÁTEX, LIBRE DE PVC. PARA USO DE MODULO DE CONCIENCIA DE TECNOLOGIA DE INDICE BIESPECTRAL (BIS), EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42182311",
+    "level": 8,
+    "conf": 0.8571,
+    "support": 7
+  },
+  "18896": {
+    "desc_igss": "SENSOR PARA MONITOREO DE LA PROFUNDIDAD DE LA CONCIENCIA, FLEXIBLE DE 4 CONECTORES NUMERADOS Y ENGOMADOS, DE ADHESION QUE SOBREPASA LA EPIDERMIS, PEDIATRICO, LIBRE DE LÁTEX Y DE PVC. PARA USO DE MODULO DE CONCIENCIA DE TECNOLOGIA DE INDICE BIESPECTRAL (BIS). EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42182311",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "18908": {
+    "desc_igss": "SET DE CATÉTER SUBCLAVIO DE DOBLE LUMEN, PEDIÁTRICO/NEONATAL DE POLIURETANO HIDROFÍLICO, DE 4 FR 08 A 13 cm. DE LONGITUD, RADIOPACO, CON DISPOSITIVO PARA FIJACIÓN A PIEL, CON GUIA 22 G, EMPAQUE INDIVIDUAL, ESTÉRIL, LIBRE DE PIRÓGENOS, DESCARTABLE.",
+    "unspsc": "42142717",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "18934": {
+    "desc_igss": "SET PARA TOMA DE MUESTRA ENDO Y EXOCERVICAL, CONSISTENTE EN: UNA LÀMINA PORTAOBJETOS, UNA ESPÀTULA CERVICAL VAGINAL, UN CEPILLO ENDOCERVICAL DE POLIETILENO DE BAJA DENSIDAD Y UN FRASCO QUE CONTENGA 10 ml DE PRESERVANTES Y FIJADORES CELULARES. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "18961": {
+    "desc_igss": "VENDA DE GASA PRELAVADA 100% ALGODÓN TRENSADO, PATRÓN ACOLCHADO, BORDE REDONDEADO, ANTIDESLIZANTE, DE 4 A 5 \" X 4 A 5 YARDAS, IMPREGNADA CON AGENTE ANTIMICROBIANO. EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "42311511",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "18976": {
+    "desc_igss": "TUBO ENDOBRONQUIAL GRADUADO, No. 32, CON GUÍA PARA VENTILACIÓN SELECTIVA DE BRONQUIO IZQUIERDO, CON BALÓN RADIOPACO TRAQUEAL Y BRONQUIAL, ADAPTADOR DE TUBO Y CIRCUITO,LÍNEA RADIOPACA TIPO MURPHY, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42271912",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "18989": {
+    "desc_igss": "ESTABILIZADOR ADAPTABLE PARA AGUJA INTRAÓSEA",
+    "unspsc": "41122003",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "18992": {
+    "desc_igss": "HIDROGEL DE DEBRIDAMIENTO AUTOLÍTICO, COMPUESTO DE AGUA, PROPILENGLICOL, Y ALGINATO DE SODIO. 20-30 g",
+    "unspsc": "12161800",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "19001": {
+    "desc_igss": "MEMBRANA ANTIMICROBIANA, DE HIDROALGINATO DE PLATA DE 2.5 cm X 30.5 cm, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE",
+    "unspsc": "40161507",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "19720": {
+    "desc_igss": "ÁCIDO ACÉTICO AL 100% GALÓN",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8667": {
+    "desc_igss": "SONDA FOLEY DE LÁTEX CON RECUBIERTA DE SILICÓN No. 20 FR. CON BALÓN DE 30-50 cc, TRES VÍAS, PARA IRRIGACIÓN CONTÍNUA.DESCARTABLE, ESTÉRIL, EMPAQUE DOBLE.",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "15137": {
+    "desc_igss": "GEL INSTANTÁNEO PARA DESINFEccIÓN DE MANOS CON EMOLIENTE Y ALCOHOL ETÍLICO DEL 60 AL 70% CON EMOLIENTE HUMECTANTE LIBRE DE LAVADO Y SECADO FCO DE 500ml CON DOSIFICADOR INCORPORADO",
+    "unspsc": "12161809",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "21004": {
+    "desc_igss": "APARATO AUXILIAR AUDITIVO SEGÚN NECESIDADES DE PACIENTE.",
+    "unspsc": "42182419",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "21010": {
+    "desc_igss": "BATERIA DE LITIO 3.6 V PARA VIDEO LARINGOSCOPIO COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "40161513",
+    "level": 8,
+    "conf": 1.0,
+    "support": 7
+  },
+  "6382": {
+    "desc_igss": "BICARBONATO DE SODIO, LIBRA",
+    "unspsc": "51142001",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "14745": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), DE 18-20 X 40-42 X 4-6 cm. CON PALETÓN, SIN ADHESIVO PARA CIERRE E INDICADOR QUÍMICO, PARA ESTERILIZAR EN VAPOR Y GAS",
+    "unspsc": "24111502",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8784": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO DE 9-11 X 13-15 cm, GRADO MÉDICO (MIXTA), CON ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA ESTERILIZAR EN VAPOR Y GAS",
+    "unspsc": "24111502",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8113": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO GRADO MÉDICO (MIXTA), SIN PALETON, CON ADHESIVO PARA CIERRE E INDICADOR QUÍMICO DE ESTERILIZACIÓN, PARA ESTERILIZAR EN VAPOR Y GAS DE 30 - 33 X 35-38 cm",
+    "unspsc": "42281916",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "15018": {
+    "desc_igss": "BOLSA DE PAPEL Y PLÁSTICO, GRADO MÉDICO (MIXTA) DE 30 X 38 cm, CON ADHESIVO, CON INDICADOR QUÍMICO INCORPORADO PARA ESTERILIZACIÓN EN VAPOR Y GAS.",
+    "unspsc": "24111502",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8514": {
+    "desc_igss": "BOLSA DE POLIETILENO DE BAJA DENSIDAD CON AGREGADO DE RESINA ACRILICA AR (4150) TIPO INDUSTRIAL Y UN ESPESOR MÍNIMO DE ENTRE 300 A 350 MICRAS COLOR ROJO, CON DIMENSIONES MÁXIMAS DE 0.50 - 0.90 m., CAPACIDAD DE 25 LIBRAS. CON CIERRE HERMÉTICO O CUALQUIER OTRO DISPOSITIVO.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "10776": {
+    "desc_igss": "BOLSA DE POLIETILENO TRANSPARENTE, CON CAPACIDAD DE 1500 ml. COMPATIBLE CON SISTEMA DE ASPIRACIÓN EXISTENTE EN LA UNIDAD.DESCARTABLE.",
+    "unspsc": "42281916",
+    "level": 0,
+    "conf": 0.0,
+    "support": 9
+  },
+  "8527": {
+    "desc_igss": "BRAZALETE PARA MONITOR DE PRESIÓN ARTERIAL NO INVASIVA, SIN BOLSA, DE 1 O 2 TUBOS, CON CIERRE VELCRO PARA AJUSTE. LIBRE DE LÁTEX. PARA CIRCUNFERENCIA DE BRAZO EXTRAGRANDE (XG) ADULTO DESCARTABLE.",
+    "unspsc": "53102508",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "21044": {
+    "desc_igss": "CABLE DE INTERFACE TRONCAL, PARA OXIMETRÍA DE PULSO, COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD.",
+    "unspsc": "42181800",
+    "level": 0,
+    "conf": 0.0,
+    "support": 18
+  },
+  "14797": {
+    "desc_igss": "CABLE DE INTERFASE PARA MONITOR,PARA MEDICIÓN DE OXIMETRÍA DE PULSO.",
+    "unspsc": "31151704",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "21042": {
+    "desc_igss": "CABLE DE INTERFASE TERMINAL CON BRAZALETE PARA PRESIÓN ARTERIAL. COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "42181605",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "21045": {
+    "desc_igss": "CABLE DE INTERFASE TERMINAL DE 3 DERIVACIONES PARA TRAZO ELECTROCARDIOGRÁFICO COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD.",
+    "unspsc": "31151704",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "21046": {
+    "desc_igss": "CABLE DE INTERFASE TERMINAL PARA OXIMETRÍA DE PULSO, PARA ADULTO, QUE SE ADAPTE A MONITORES DE EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "31151704",
+    "level": 0,
+    "conf": 0.0,
+    "support": 6
+  },
+  "21048": {
+    "desc_igss": "CABLE DE INTERFASE TRONCAL PARA ELECTROCARDIOGRAMA DE 5 DERIVACIONES, QUE SE ADAPTE A EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "26121702",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "21039": {
+    "desc_igss": "CABLE DE INTERFASE TRONCAL PARA TRAZO ELECTROCARDIOGRÁFICO COMPATIBLE CON MONITOR DE SIGNOS VITALES EXISTENTE EN LA UNIDAD.",
+    "unspsc": "31151704",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "21043": {
+    "desc_igss": "CABLE DE INTERFASE TRONCAL Y TERMINAL CON SENSOR DE TEMPERATURA COMPATIBLE A EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "31151704",
+    "level": 0,
+    "conf": 0.0,
+    "support": 6
+  },
+  "21040": {
+    "desc_igss": "CABLE DE INTERFASE TRONCAL, PARA PRESIÓN ARTERIAL. COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "45111811",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "21049": {
+    "desc_igss": "CABLE PARA ELECTROCARDIÒGRAFO COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "26121620",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6920": {
+    "desc_igss": "CAL SODADA EN ENVASE HERMÉTICO DE 1 - 5 Kg",
+    "unspsc": "12352305",
+    "level": 0,
+    "conf": 0.0,
+    "support": 12
+  },
+  "8698": {
+    "desc_igss": "CEPILLO DOBLE PARA LAVADO DE MANOS, DESCARTABLE, DE CERDAS FINAS EN AMBOS LADOS Y LIMPIADOR DE UÑAS, SIN ANTISÉPTICO, EMPAQUE INDIVIDUAL, ESTÉRIL, DESCARTABLE.",
+    "unspsc": "42295408",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "6071": {
+    "desc_igss": "CINTA TESTIGO PARA ESTERILIZACIÓN CON VAPOR, ROLLO 3/4\" X 54 A 60 m., LIBRE DE PLOMO. EMPAQUE INDIVIDUAL",
+    "unspsc": "51142106",
+    "level": 0,
+    "conf": 0.0,
+    "support": 3
+  },
+  "7172": {
+    "desc_igss": "COLCHÓN DE ESPONJA (ESPUMA DE POLIETILENO), PARA APOYO DE ÁREAS DE PRESIÓN (ANTIESCARAS) EN FORMA DE CARTÓN DE HUEVOS, CON ALTURA DE 3\" A 4\", DENSIDAD 1.5, PARA ADULTO, DE 34\" X 72\" MÍNIMO, DESCARTABLE",
+    "unspsc": "42191810",
+    "level": 8,
+    "conf": 0.8065,
+    "support": 31
+  },
+  "8220": {
+    "desc_igss": "CUCHILLA DESCARTABLE, PARA RASURADORA QUIRÚRGICA",
+    "unspsc": "23241613",
+    "level": 0,
+    "conf": 0.0,
+    "support": 8
+  },
+  "6451": {
+    "desc_igss": "DISCO DE SIERRA PARA EQUIPO COMPATIBLE EN LA UNIDAD",
+    "unspsc": "27112838",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "21074": {
+    "desc_igss": "DONA DE POLÍMERO SECO, PARA CABEZA, TAMAÑO ADULTO",
+    "unspsc": "51191905",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "15095": {
+    "desc_igss": "ELECTRODO DE RETORNO (PLANCHA) DE 7 A 9 X 2 A 3 cm CON CABLE, CON SISTEMA DE SEGURIDAD PARA DESACTIVACIÓN DEL GENERADOR EN CASO DE FALLAR EL CONTACTO, DOBLE GEL, NEONATAL. EMPAQUE INDIVIDUAL, DESCARTABLE.",
+    "unspsc": "42181904",
+    "level": 0,
+    "conf": 0.0,
+    "support": 7
+  },
+  "8704": {
+    "desc_igss": "ESPONJA DE BAÑO PARA PACIENTES DE 115-120 X 75 -80 X 20 -25 mm, DESCARTABLE",
+    "unspsc": "47131603",
+    "level": 8,
+    "conf": 1.0,
+    "support": 12
+  },
+  "21093": {
+    "desc_igss": "FILTRO DE AIRE PARA VENTILADOR MECÀNICO DE ADULTO COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD. DESCARTABLE.",
+    "unspsc": "42272220",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6116": {
+    "desc_igss": "GUANTE DE HULE PARA USO DOMÉSTICO. TAMAÑO MEDIANO. PAR. NO ESTÉRIL. EMPAQUE INDIVIDUAL",
+    "unspsc": "46181504",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "10754": {
+    "desc_igss": "INDICADOR BIOLÓGICO PARA PROCESO DE ESTERILIZACIÓN EN PLASMA POR PERÓXIDO DE HIDRÓGENO. VÍAL.",
+    "unspsc": "42281803",
+    "level": 0,
+    "conf": 0.0,
+    "support": 5
+  },
+  "10752": {
+    "desc_igss": "INDICADOR QUÍMICO EN TIRA REACTIVA PARA PROCESO DE ESTERILIZACIÓN EN PLASMA POR PEROXIDO DE HIDROGENO. BOLSA O CAJA CON 250 UNIDADES.",
+    "unspsc": "41110000",
+    "level": 4,
+    "conf": 0.8333,
+    "support": 6
+  },
+  "10751": {
+    "desc_igss": "INDICADOR QUÍMICO MULTIPARAMÉTRICO EN TIRA REACTIVA, PARA PROCESO DE ESTERILIZACIÓN EN AUTOCLAVE DE VAPOR, 121 GRADOS CELSIUS MÍNIMO. ENVASE CON 100 UNIDADES.",
+    "unspsc": "41111950",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8058": {
+    "desc_igss": "JUEGO DE RESUCITADOR PARA ADULTO QUE CONTENGA: BOLSA DE 1500 cc, MASCARILLA ANATÓMICA, VÁLVULA DE LIBERACIÓN, VÁLVULA UNIDIRECCIONAL (PICO DE PATO), VÁLVULA DE PEEP, VÁLVULA POSTERIOR, BOLSA DE RESERVORIO, CONECCIÓN PARA OXÍGENO Y ADAPTADOR UNIVERSAL PARA OXÍGENO.",
+    "unspsc": "42272301",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "21116": {
+    "desc_igss": "KIT DE ACCESORIOS PARA VÁLVULA DE EXHALACIÓN DE VENTILADOR CONVENCIONAL, COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "42270000",
+    "level": 0,
+    "conf": 0.0,
+    "support": 12
+  },
+  "21119": {
+    "desc_igss": "KIT DE CABLES DE 5 DERIVACIONES, REHUSABLE, PARA TRAZO ELECTROCARDIOGRÁFICO COMPATIBLE CON MONITOR DE SIGNOS VITALES EXISTENTE EN LA UNIDAD.",
+    "unspsc": "42295512",
+    "level": 0,
+    "conf": 0.0,
+    "support": 5
+  },
+  "8798": {
+    "desc_igss": "PAÑAL DESECHABLE ANATÓMICO GRANDE PEDIÁTRICO CON POLÍMERO SUPERABSORBENTE, CON O SIN INDICADOR DE NIVEL DE SATURACIÓN, CINTAS AUTOADHESIVAS REUTILIZABLES, ELÁSTICOS EN LAS PIERNAS, DESCARTABLE.",
+    "unspsc": "53102305",
+    "level": 8,
+    "conf": 1.0,
+    "support": 7
+  },
+  "8797": {
+    "desc_igss": "PAÑAL DESECHABLE ANATÓMICO MEDIANO, PEDIÁTRICO, CON POLÍMERO SUPERABSORBENTE, CON O SIN INDICADOR DE NIVEL DE SATURACIÓN, CINTAS AUTOADHESIVAS REUTILIZABLES, ELÁSTICOS EN LAS PIERNAS, DESCARTABLE.",
+    "unspsc": "53102305",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6629": {
+    "desc_igss": "PAÑAL DESECHABLE ANATÓMICO PARA ADULTO, CON POLÍMERO SUPERABSORBENTE, CON INDICADOR DE NIVEL DE SATURACIÓN, CINTAS AUTOADHESIVAS REUTILIZABLES, ELÁSTICOS EN LAS PIERNAS, TAMAÑO MEDIANO, DESCARTABLE.",
+    "unspsc": "53102306",
+    "level": 8,
+    "conf": 1.0,
+    "support": 7
+  },
+  "8564": {
+    "desc_igss": "PAÑAL DESECHABLE ANATÓMICO PARA ADULTO, CON POLÍMERO, CON INDICADOR DE NIVEL DE SATURACIÓN, CINTAS AUTOADHESIVAS REUTILIZABLES, ELÁSTICOS EN LAS PIERNAS, MÁXIMA ABSORCIÓN, TAMAÑO EXTRAGRANDE (30\"- 34\" ANCHO POSTERIOR, 32\"- 36\" ANCHO ANTERIOR, 38 - 42\" DE",
+    "unspsc": "53102306",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "9931": {
+    "desc_igss": "PAÑAL DESECHABLE ANATÓMICO PARA RECIEN NACIDO PREMATURO, CON POLÍMERO SUPERABSORBENTE, CON O SIN INDICADOR DE NIVEL DE SATURACIÓN, CINTAS AUTOADHESIVAS REUTILIZABLES, ELÁSTICOS EN LAS PIERNAS, DESCARTABLE.",
+    "unspsc": "53102305",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8796": {
+    "desc_igss": "PAÑAL DESECHABLE ANATÓMICO PEQUEÑO PEDIÁTRICO, CON POLÍMERO SUPERABSORBENTE, CON O SIN INDICADOR DE NIVEL DE SATURACIÓN, CINTAS AUTOADHESIVAS REUTILIZABLES, ELÁSTICOS EN LAS PIERNAS, DESCARTABLE.",
+    "unspsc": "53102305",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "8563": {
+    "desc_igss": "PAÑAL DESECHABLE ANATÓMICO PARA ADULTO, CON POLÍMERO SUPERABSORBENTE, CON INDICADOR DE NIVEL DE SATURACIÓN, CINTAS AUTOADHESIVAS REUTILIZABLES, ELÁSTICOS EN LAS PIERNAS, MÁXIMA ABSORCIÓN, TAMAÑO GRANDE (28\" ANCHO POSTERIOR, 30\" ANCHO ANTERIOR, 37\" DE LARGO), DESCARTABLE.",
+    "unspsc": "53102306",
+    "level": 8,
+    "conf": 1.0,
+    "support": 37
+  },
+  "8787": {
+    "desc_igss": "PAPEL CREPADO PARA PROCESO DE ESTERILIZACIÓN EN VAPOR Y GAS. GRADO MÉDICO, BOBINA DE 110 cm X 270 yd (240 A 250 m) DE LONGITUD. POROSIDAD 50 MICRAS MÁXIMO, CON INDICADOR QUÍMICO DE ESTERILIZACIÓN.",
+    "unspsc": "14111606",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8786": {
+    "desc_igss": "PAPEL CREPADO PARA PROCESOS DE ESTERILIZACÓN EN VAPOR Y GAS, GRADO MÉDICO, BOBINA DE 75 cm X 270 yd (240 A 250 m ) DE LONGITUD, POROSIDAD 50 MICRAS MÁXIMO,CON INDICADOR QUÍMICO DE ESTERILIZACIÓN,",
+    "unspsc": "14111606",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6330": {
+    "desc_igss": "PAPEL KRAFT PARA MESA DE EXÁMENES, CALIBRE 30, BOBINA DE 200 A 210 yd, ANCHO DE 18\" A 20\".",
+    "unspsc": "14111606",
+    "level": 8,
+    "conf": 1.0,
+    "support": 10
+  },
+  "21133": {
+    "desc_igss": "PAPEL PARA EL CONTROL DE TEMPERATURA",
+    "unspsc": "14111510",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "21131": {
+    "desc_igss": "PAPEL PARA ELECTROCARDIOGRAMA, COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "14110000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 4
+  },
+  "21135": {
+    "desc_igss": "PAPEL TÉRMICO PARA ELECTROCARDIÓGRAFO, COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD",
+    "unspsc": "14110000",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8771": {
+    "desc_igss": "PAPEL TERMOSENSIBLE MILIMETRADO PARA TRAZO ELECTROCARDIOGRÁFICO.COMPATIBLE CON EQUIPO EXISTENTE EN LA UNIDAD ROLLO O FORMA CONTINUA.",
+    "unspsc": "14111818",
+    "level": 0,
+    "conf": 0.0,
+    "support": 2
+  },
+  "10745": {
+    "desc_igss": "PAPEL Y PLÁSTICO GRADO MÉDICO 70 mt X 100 mm CON INDICADOR QUÍMICO PARA PROCESO DE ESTERILIZACIÓN CON PERÓXIDO DE HIDRÓGENO. BOBINA",
+    "unspsc": "14111606",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10746": {
+    "desc_igss": "PAPEL Y PLÁSTICO GRADO MÉDICO DE 70 m X 150 mm. CON INDICADOR QUÍMICO PARA PROCESO DE ESTERILIZACIÓN CON PERÓXIDO DE HIDRÓGENO. BOBINA",
+    "unspsc": "14111606",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10747": {
+    "desc_igss": "PAPEL Y PLÁSTICO GRADO MÉDICO DE 70 m X 200 mm, CON INDICADOR QUÍMICO PARA PROCESO DE ESTERILIZACIÓN CON PERÓXIDO DE HIDRÓGENO. BOBINA",
+    "unspsc": "14111606",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10748": {
+    "desc_igss": "PAPEL Y PLÁSTICO GRADO MÉDICO DE 70 m X 250 mm. CON INDICADOR QUÍMICO PARA PROCESO DE ESTERILIZACIÓN CON PERÓXIDO DE HIDRÓGENO. BOBINA",
+    "unspsc": "14111606",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10750": {
+    "desc_igss": "PAPEL Y PLÁSTICO GRADO MÉDICO DE 70 m X 500 mm CON INDICADOR QUÍMICO PARA PROCESO DE ESTERILIZACIÓN CON PERÓXIDO DE HIDRÓGENO. . BOBINA",
+    "unspsc": "42281915",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "10744": {
+    "desc_igss": "PAPEL Y PLÁSTICO GRADO MÉDICO DE 70 m X 70 mm, CON INDICADOR QUÍMICO PARA PROCESO DE ESTERILIZACIÓN CON PERÓXIDO DE HIDRÓGENO. BOBINA",
+    "unspsc": "14111606",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "10749": {
+    "desc_igss": "PAPEL Y PLÁSTICO GRADO MÉDICO, DE 70 m X 350 mm CON INDICADOR QUÍMICO PARA PROCESO DE ESTERILIZACIÓN CON PERÓXIDO DE HIDRÓGENO. . BOBINA",
+    "unspsc": "42281915",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6579": {
+    "desc_igss": "RASURADORA DESCARTABLE, DOBLE HOJA, EMPAQUE INDIVIDUAL",
+    "unspsc": "53131603",
+    "level": 8,
+    "conf": 1.0,
+    "support": 8
+  },
+  "8685": {
+    "desc_igss": "RECIPIENTE PARA DESCARTAR MATERIAL PUNZO CORTANTE, CAPACIDAD DE 5 A 8 LTS., COLOR ROJO, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 0,
+    "conf": 0.0,
+    "support": 5
+  },
+  "8683": {
+    "desc_igss": "RECIPIENTE PARA DESCARTAR MATERIAL PUNZO CORTANTE, CAPACIDAD DE 10 A 12 LTS., COLOR ROJO, DESCARTABLE.",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "8684": {
+    "desc_igss": "RECIPIENTE PARA DESCARTAR MATERIAL PUNZO CORTANTE, CAPACIDAD DE 30 A 32 LTS., COLOR ROJO, DESCARTABLE.",
+    "unspsc": "42142531",
+    "level": 0,
+    "conf": 0.0,
+    "support": 5
+  },
+  "8468": {
+    "desc_igss": "SUJETADORES DE TELA ENGUATADA, CON CIERRE VELCRO PARA AJUSTE, PARA EXTREMIDADES, DESCARTABLES, PARA ADULTOS",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "6317": {
+    "desc_igss": "TACO DE HULE VULCANIZADO PARA ANDADOR",
+    "unspsc": "42251706",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "21170": {
+    "desc_igss": "TOALLAS HÙMEDAS PARA LIMPIEZA DE PACIENTES, TEXTURIZADA DE 19 - 20 cm X 23 - 24 cm HIPOALERGÉNICAS QUE CONTENGA VITAMINA E Y ALOE VERA, LIBRE DE ALCOHOL, INODORA, PAQUETE DE 600 -650 g, EMPAQUE PLÀSTICO.",
+    "unspsc": "42131704",
+    "level": 0,
+    "conf": 0.0,
+    "support": 17
+  },
+  "1066": {
+    "desc_igss": "FENOBARBITAL, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.8,
+    "support": 5
+  },
+  "1084": {
+    "desc_igss": "GENERADOR DE MICROAEROFILIA PARA JARRA DE 3.5 L",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 9
+  },
+  "10865": {
+    "desc_igss": "ANTICUERPOS",
+    "unspsc": "41116015",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "11002": {
+    "desc_igss": "ACEITE DE INMERSIÓN PARA MICROSCOPÍA",
+    "unspsc": "41116015",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "11003": {
+    "desc_igss": "ACETONA GRADO REACTIVO",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 5
+  },
+  "11089": {
+    "desc_igss": "ANAEROBIOSIS INDICADOR PARA",
+    "unspsc": "41116000",
+    "level": 6,
+    "conf": 1.0,
+    "support": 3
+  },
+  "11133": {
+    "desc_igss": "ANTISUERO HUMANO RH-D",
+    "unspsc": "51142106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "11166": {
+    "desc_igss": "AZUL DE METILENO PARA MICROSCOPÍA",
+    "unspsc": "41116010",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "11272": {
+    "desc_igss": "DI-SODIO HIDROGENOFOSFATO ANHIDRO PARA ANÁLISIS",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "11338": {
+    "desc_igss": "FACTOR ANTIMUSCULO LISO REACTIVO PARA INVESTIGAR",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.9231,
+    "support": 13
+  },
+  "11380": {
+    "desc_igss": "GLUCOSA PREPARADA PARA CURVA DE TOLERANCIA",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "11397": {
+    "desc_igss": "CAMARA DE NEUBAUER",
+    "unspsc": "41116111",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "11402": {
+    "desc_igss": "ALBÚMINA BOVINA SOLUCIÓN AL 30/100 DE",
+    "unspsc": "41116015",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "11456": {
+    "desc_igss": "MEDIO DE CULTIVO AGAR MANITOL SAL",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.875,
+    "support": 8
+  },
+  "11458": {
+    "desc_igss": "MEDIO DE CULTIVO AGAR MUELLER HINTON",
+    "unspsc": "41116015",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "11483": {
+    "desc_igss": "MEDIO DE CULTIVO DE LOWENSTEIN JENSEN, BASE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "11487": {
+    "desc_igss": "MEDIO DE CULTIVO SABOURAUD",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.8333,
+    "support": 6
+  },
+  "11493": {
+    "desc_igss": "MEDIO DE TRANSPORTE AMIES CON CARBÓN ACTIVADO",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "11519": {
+    "desc_igss": "AGUA OXIGENADA AL 30/100 PARA ANÁLISIS",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 7
+  },
+  "11567": {
+    "desc_igss": "PROTEINA C REACTIVA",
+    "unspsc": "41110000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 2
+  },
+  "11604": {
+    "desc_igss": "SODIO DIHIDROGENOFOSFATO MONOHIDRATO",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 8
+  },
+  "1180": {
+    "desc_igss": "SUPLEMENTO SELECTIVO PARA GARDNERELLA",
+    "unspsc": "41116011",
+    "level": 8,
+    "conf": 1.0,
+    "support": 68
+  },
+  "11853": {
+    "desc_igss": "LÁMINA CUBRE-OBJETOS DE VIDRIO NO. 1 DE 22 X 22 MM",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 3
+  },
+  "11862": {
+    "desc_igss": "LAMINA PORTAOBJETOS DE VIDRIO DE 3X2 PULGADAS",
+    "unspsc": "42181501",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "1191": {
+    "desc_igss": "MEDIO DE CULTIVO AGAR BASE SANGRE DE CARNERO",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "1193": {
+    "desc_igss": "MEDIO DE CULTIVO AGAR CROMOGÉNICO PARA CANDIDA",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "11960": {
+    "desc_igss": "ERLENMEYER DE VIDRIO RESISTENTE AL CALOR DE 1,000 ML",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.8,
+    "support": 5
+  },
+  "11961": {
+    "desc_igss": "ERLENMEYER DE VIDRIO RESISTENTE AL CALOR DE 2,000 ML",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.8,
+    "support": 5
+  },
+  "11962": {
+    "desc_igss": "ERLENMEYER DE VIDRIO RESISTENTE AL CALOR DE 4,000 ML",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.8,
+    "support": 5
+  },
+  "12078": {
+    "desc_igss": "LÍQUIDO PARA SOLTAR MOLDES DE HISTOLOGÍA",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 15
+  },
+  "12082": {
+    "desc_igss": "MIOGLOBINA",
+    "unspsc": "41116010",
+    "level": 8,
+    "conf": 1.0,
+    "support": 18
+  },
+  "12187": {
+    "desc_igss": "PAPEL DE ALUMINIO",
+    "unspsc": "41116004",
+    "level": 8,
+    "conf": 1.0,
+    "support": 6
+  },
+  "12259": {
+    "desc_igss": "ANILLOS DE PLÁSTICO PARA INCLUSIÓN EN PARAFINA",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "12506": {
+    "desc_igss": "FORMALDEHIDO SOLUCIÓN AL 37-40%",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "12547": {
+    "desc_igss": "ÁCIDO ACÉTICO GLACIAL, GRADO INDUSTRIAL",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 5
+  },
+  "12549": {
+    "desc_igss": "ÁCIDO CLORHÍDRICO AL 37 % GRADO INDUSTRIAL",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.8889,
+    "support": 9
+  },
+  "1255": {
+    "desc_igss": "SODIO",
+    "unspsc": "41116004",
+    "level": 8,
+    "conf": 1.0,
+    "support": 91
+  },
+  "12551": {
+    "desc_igss": "ÁCIDO OXÁLICO",
+    "unspsc": "12352106",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "12555": {
+    "desc_igss": "ACIDO ÚRICO, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 5
+  },
+  "12556": {
+    "desc_igss": "ÁCIDO VALPROICO, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 8
+  },
+  "12563": {
+    "desc_igss": "ALCOHOL ISOPROPÍLICO 95%, GRADO INDUSTRIAL",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 5
+  },
+  "12565": {
+    "desc_igss": "ALFAFETOPROTEÍNA, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 9
+  },
+  "12570": {
+    "desc_igss": "AMILASA, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 6
+  },
+  "12571": {
+    "desc_igss": "AMONIO, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 20
+  },
+  "12657": {
+    "desc_igss": "BICARBONATO DE SODIO",
+    "unspsc": "51171504",
+    "level": 8,
+    "conf": 0.9702,
+    "support": 336
+  },
+  "12658": {
+    "desc_igss": "BILIRRUBINA DIRECTA, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 8
+  },
+  "12662": {
+    "desc_igss": "CA 19-9, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 22
+  },
+  "12668": {
+    "desc_igss": "CA 19-9, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 22
+  },
+  "12672": {
+    "desc_igss": "CALCIO, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 12
+  },
+  "12674": {
+    "desc_igss": "LAMINAS",
+    "unspsc": "30102304",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "12690": {
+    "desc_igss": "CLORURO DE ORO",
+    "unspsc": "41116105",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "12691": {
+    "desc_igss": "CLORURO FÉRRICO",
+    "unspsc": "12352302",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "12699": {
+    "desc_igss": "TARJETA ABD/AHG PARA RECIÉN NACIDO, MONOCLONAL",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "12703": {
+    "desc_igss": "COMPLEMENTO 4 (C4), REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 9
+  },
+  "12706": {
+    "desc_igss": "TARJETA BUFFER GEL NEUTRAL",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 6
+  },
+  "12761": {
+    "desc_igss": "ESTRADIOL, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 5
+  },
+  "12769": {
+    "desc_igss": "FENITOÍNA, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 8
+  },
+  "12774": {
+    "desc_igss": "FIBRINÓGENO, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 7
+  },
+  "12831": {
+    "desc_igss": "HIDRÓXIDO DE ALUMINIO",
+    "unspsc": "51171511",
+    "level": 8,
+    "conf": 1.0,
+    "support": 10
+  },
+  "12857": {
+    "desc_igss": "INSULINA, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 6
+  },
+  "12863": {
+    "desc_igss": "LIPASA, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 9
+  },
+  "12865": {
+    "desc_igss": "MAGNESIO, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 17
+  },
+  "12872": {
+    "desc_igss": "MEDIO DE CULTIVO AGAR COLUMBIA",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 2
+  },
+  "13382": {
+    "desc_igss": "FOLATOS, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 11
+  },
+  "13385": {
+    "desc_igss": "HEPATITIS C ANTICUERPOS TOTALES",
+    "unspsc": "12352203",
+    "level": 8,
+    "conf": 1.0,
+    "support": 7
+  },
+  "13455": {
+    "desc_igss": "MICROPROTEINA, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "13499": {
+    "desc_igss": "PRUEBA SUSCEPTIBILIDAD AUTOMATIZADA GRAM POSITIVO",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.875,
+    "support": 8
+  },
+  "13500": {
+    "desc_igss": "PRUEBA SUSCEPTIBILIDAD AUTOMATIZADA GRAM NEGATIVO",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 19
+  },
+  "13533": {
+    "desc_igss": "ANTICOAGULANTE",
+    "unspsc": "51131605",
+    "level": 8,
+    "conf": 1.0,
+    "support": 17
+  },
+  "13537": {
+    "desc_igss": "FÓSFORO, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 22
+  },
+  "13696": {
+    "desc_igss": "NITRÓGENO DE UREA REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41116004",
+    "level": 8,
+    "conf": 0.8,
+    "support": 10
+  },
+  "13723": {
+    "desc_igss": "PRUEBA DE EMBARAZO",
+    "unspsc": "41116105",
+    "level": 8,
+    "conf": 1.0,
+    "support": 108
+  },
+  "13744": {
+    "desc_igss": "ROJO DE METILO",
+    "unspsc": "41116130",
+    "level": 8,
+    "conf": 1.0,
+    "support": 2
+  },
+  "13752": {
+    "desc_igss": "TARJETA ABD/ABD CONFIRMACIÓN MONOCLONAL",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 17
+  },
+  "13760": {
+    "desc_igss": "BILIRRUBINA TOTAL , REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.8,
+    "support": 5
+  },
+  "13770": {
+    "desc_igss": "POTENCIÓMETRO",
+    "unspsc": "41113633",
+    "level": 8,
+    "conf": 0.9643,
+    "support": 28
+  },
+  "13771": {
+    "desc_igss": "POTENCIÓMETRO",
+    "unspsc": "41113633",
+    "level": 8,
+    "conf": 0.9643,
+    "support": 28
+  },
+  "13777": {
+    "desc_igss": "SULFATO DE ALUMINIO",
+    "unspsc": "41116105",
+    "level": 0,
+    "conf": 0.0,
+    "support": 41
+  },
+  "13782": {
+    "desc_igss": "TACROLIMUS, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "13795": {
+    "desc_igss": "TOXOPLASMA IGG, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 10
+  },
+  "13797": {
+    "desc_igss": "TOXOPLASMA IGM, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 9
+  },
+  "13798": {
+    "desc_igss": "TRANSFERRINA, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "13807": {
+    "desc_igss": "COMPATIBILIDADES",
+    "unspsc": "85121801",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "13817": {
+    "desc_igss": "VITAMINA B 12, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 15
+  },
+  "13818": {
+    "desc_igss": "XILOL, GRADO INDUSTRIAL",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 5
+  },
+  "13822": {
+    "desc_igss": "ADN PROVIRAL, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 6
+  },
+  "1412": {
+    "desc_igss": "REACTIVO PARA ELUCIÓN ACIDA",
+    "unspsc": "41116010",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "1453": {
+    "desc_igss": "RUBEOLA IGG",
+    "unspsc": "41116010",
+    "level": 8,
+    "conf": 1.0,
+    "support": 36
+  },
+  "14730": {
+    "desc_igss": "CRISTAL VIOLETA",
+    "unspsc": "41116011",
+    "level": 8,
+    "conf": 1.0,
+    "support": 39
+  },
+  "1506": {
+    "desc_igss": "SOLUCIÓN DE LUGOL",
+    "unspsc": "41116011",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "1509": {
+    "desc_igss": "SOLUCIÓN DE LUGOL CONCENTRADO",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "1523": {
+    "desc_igss": "TERMÓMETRO SEGÚN ESPECIFICACIONES",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 4
+  },
+  "1618": {
+    "desc_igss": "TUBO PLÁSTICO AL VACÍO 13X75 E.D.T.A. CON HEMOGARD",
+    "unspsc": "41000000",
+    "level": 0,
+    "conf": 0.0,
+    "support": 4
+  },
+  "1628": {
+    "desc_igss": "UROCULTIVO",
+    "unspsc": "85121804",
+    "level": 8,
+    "conf": 1.0,
+    "support": 9
+  },
+  "1774": {
+    "desc_igss": "COLORANTE PARA TINCIÓN DE PAS",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "1776": {
+    "desc_igss": "COLORANTES PREPARADOS PARA ZIELH-NEELSEN",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 5
+  },
+  "1828": {
+    "desc_igss": "PRUEBA RAPIDA",
+    "unspsc": "41110000",
+    "level": 4,
+    "conf": 1.0,
+    "support": 99
+  },
+  "1881": {
+    "desc_igss": "VITAMINA D, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 26
+  },
+  "1907": {
+    "desc_igss": "REACTIVO PARA RECUENTO DE RETICULOCITOS",
+    "unspsc": "41116008",
+    "level": 8,
+    "conf": 1.0,
+    "support": 16
+  },
+  "1909": {
+    "desc_igss": "REACTIVOS COMPLEMENTARIOS PARA CARGA VIRAL",
+    "unspsc": "41116010",
+    "level": 8,
+    "conf": 1.0,
+    "support": 6
+  },
+  "1912": {
+    "desc_igss": "REACTIVO PARA ELUCIÓN ACIDA",
+    "unspsc": "41116010",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  },
+  "2160": {
+    "desc_igss": "TORNIQUETE ELÁSTICO LIBRE DE LATEX",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "2190": {
+    "desc_igss": "REACTIVO HEMOCLASIFICADOR ANTI-D",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.9,
+    "support": 10
+  },
+  "2202": {
+    "desc_igss": "KINYOUN, COLORACIÓN 500 ML",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.8333,
+    "support": 6
+  },
+  "2298": {
+    "desc_igss": "CD13 ANTICUERPO DE CONEJO CLON SP187, AUTOMATIZADO",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "2971": {
+    "desc_igss": "NT-PRO BNP, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.8,
+    "support": 5
+  },
+  "2977": {
+    "desc_igss": "TARJETA COOMBS IGG MONOESPECÍFICA",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "2987": {
+    "desc_igss": "GIEMSA, TINCIÓN PARA TEJIDOS",
+    "unspsc": "41116004",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "351": {
+    "desc_igss": "SEGURIDAD",
+    "unspsc": "92000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "36409": {
+    "desc_igss": "ENSAYO INMUNOENZIMÁTICO",
+    "unspsc": "41116126",
+    "level": 8,
+    "conf": 1.0,
+    "support": 63
+  },
+  "7070": {
+    "desc_igss": "CERA",
+    "unspsc": "47121605",
+    "level": 8,
+    "conf": 0.8636,
+    "support": 286
+  },
+  "73830": {
+    "desc_igss": "LAMINAS",
+    "unspsc": "30102304",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "8171": {
+    "desc_igss": "EXTRACTOR DE PLASMA",
+    "unspsc": "42292102",
+    "level": 8,
+    "conf": 1.0,
+    "support": 9
+  },
+  "904": {
+    "desc_igss": "AFERESIS",
+    "unspsc": "41116102",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "96138": {
+    "desc_igss": "LISANTE PARA ANALIZADOR HEMATOLÓGICO",
+    "unspsc": "41116008",
+    "level": 8,
+    "conf": 1.0,
+    "support": 10
+  },
+  "96341": {
+    "desc_igss": "TINCIÓN TRICROMICO DE GOMORI",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 2
+  },
+  "96349": {
+    "desc_igss": "TINCIÓN DE ELASTINA",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 0.9,
+    "support": 10
+  },
+  "96367": {
+    "desc_igss": "TINCIÓN DE GRIMELIUS",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 3
+  },
+  "96408": {
+    "desc_igss": "PRUEBA PARA DETECCIÓN DE ANTÍGENO GALACTOMANANO",
+    "unspsc": "41116010",
+    "level": 8,
+    "conf": 1.0,
+    "support": 28
+  },
+  "96435": {
+    "desc_igss": "CONTROL NORMAL PARA QUÍMICA CLÍNICA",
+    "unspsc": "41116107",
+    "level": 8,
+    "conf": 1.0,
+    "support": 7
+  },
+  "96580": {
+    "desc_igss": "PRUEBA PARA DETECCIÓN DE GENES VAN A Y VAN B",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 7
+  },
+  "96584": {
+    "desc_igss": "PRUEBA PARA DETECCIÓN DE LEISHMANIA",
+    "unspsc": "41121706",
+    "level": 8,
+    "conf": 1.0,
+    "support": 1
+  },
+  "96642": {
+    "desc_igss": "CD3/CD4/CD8/CD45, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 440
+  },
+  "96656": {
+    "desc_igss": "FACTOR XIII ANTIGENO, REACTIVO PARA DETERMINACIÓN DE",
+    "unspsc": "41000000",
+    "level": 2,
+    "conf": 1.0,
+    "support": 4
+  },
+  "96683": {
+    "desc_igss": "LAMINAS PORTAOBJETOS",
+    "unspsc": "41121814",
+    "level": 8,
+    "conf": 0.92,
+    "support": 1
+  }
+}

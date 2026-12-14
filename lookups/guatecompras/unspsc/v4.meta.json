@@ -1,0 +1,12 @@
+{
+  "version": "unspsc-v3",
+  "generado": "2026-12-14T12:38:06.264824",
+  "v2n": 59827,
+  "v2p": 59819,
+  "v3_embeddings": 173605,
+  "nuevas_en_n": 168490,
+  "total_n": 228317,
+  "total_p": 59819,
+  "umbral_similitud": 0.92,
+  "modelo_embeddings": "baai/bge-m3"
+}
