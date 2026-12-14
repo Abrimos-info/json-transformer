@@ -36,7 +36,7 @@ with open(args.ref_jsonl, encoding="utf-8") as f:
     for line in f:
         obj = json.loads(line)
         ref_norms.append(obj["norm"])
-        ref_unspsc.append(obj["unspsc"])
+        ref_unspsc.append(obj.get("unspsc") or obj.get("cod"))
 
 print(f"  {len(ref_norms):,} entradas de referencia", flush=True)
 

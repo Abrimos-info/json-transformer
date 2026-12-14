@@ -22,7 +22,7 @@ DATOS = sys.argv[1]
 RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
 FIX = os.path.join(RAIZ, "test", "fixtures")
 os.makedirs(FIX, exist_ok=True)
-with open(os.path.join(RAIZ, "lookups", "guatecompras", "unspsc", "v4.json"), encoding="utf-8") as f:
+with open(os.path.join(RAIZ, "lookups", "guatecompras", "unspsc", "v5.json"), encoding="utf-8") as f:
     LOOKUP = json.load(f)
 
 rnd = random.Random(51)
